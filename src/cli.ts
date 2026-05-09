@@ -4,6 +4,7 @@ import { search, formatResults } from "./search.ts";
 import { readJson, pathExists } from "./fs-utils.ts";
 import { notionSync } from "./notion.ts";
 import { syncGit } from "./git-sync.ts";
+import { reinforceQuery, formatQueryReinforceSummary } from "./query-reinforce.ts";
 import type { CommandName, SearchIndex } from "./types.ts";
 
 async function main(): Promise<void> {
@@ -17,6 +18,9 @@ async function main(): Promise<void> {
       return;
     case "reinforce":
       await runReinforce();
+      return;
+    case "reinforce:query":
+      await runReinforceQuery(args);
       return;
     case "notion:sync":
       console.log(await notionSync());
@@ -66,17 +70,35 @@ async function runSearch(args: readonly string[]): Promise<void> {
   });
 
   if (json) {
+    if (args.includes("--reinforce") || args.includes("--capture")) {
+      const summary = await reinforceQuery(reinforceOptions(args, query));
+      console.log(JSON.stringify({ results, reinforce: summary }, null, 2));
+      return;
+    }
     console.log(JSON.stringify(results, null, 2));
     return;
   }
 
   console.log(formatResults(results));
+  if (args.includes("--reinforce") || args.includes("--capture")) {
+    const summary = await reinforceQuery(reinforceOptions(args, query));
+    console.log(formatQueryReinforceSummary(summary));
+  }
 }
 
 async function runReinforce(): Promise<void> {
   const index = await readJson<SearchIndex>(SEARCH_INDEX_PATH);
   await reinforceFromIndex(index);
   console.log("Wiki/Graph/Policy 갱신 완료");
+}
+
+async function runReinforceQuery(args: readonly string[]): Promise<void> {
+  const query = args.find((arg) => !arg.startsWith("--")) || "";
+  if (!query) {
+    throw new Error('검색어가 필요합니다. 예: npm run reinforce:query -- "정보보안"');
+  }
+  const summary = await reinforceQuery(reinforceOptions(args, query));
+  console.log(formatQueryReinforceSummary(summary));
 }
 
 async function runCheck(): Promise<void> {
@@ -92,11 +114,26 @@ function printHelp(): void {
 명령:
   npm run ingest -- [--limit 100] [--institutions 한국철도공사,한국수자원공사]
   npm run search -- "검색어" [--limit 20] [--institution 기관명] [--year 2024] [--full-text]
+  npm run search -- "검색어" -- --reinforce [--topic IT_감사사례] [--min-score 10]
   npm run reinforce
+  npm run reinforce:query -- "검색어" [--topic IT_감사사례] [--min-score 10]
   npm run notion:sync
   npm run sync
   npm run check
 `);
+}
+
+function reinforceOptions(args: readonly string[], query: string) {
+  return {
+    query,
+    limit: readNumberOption(args, "--limit") ?? 20,
+    institution: readStringOption(args, "--institution"),
+    year: readStringOption(args, "--year"),
+    disposition: readStringOption(args, "--disposition"),
+    fullText: args.includes("--full-text"),
+    minScore: readNumberOption(args, "--min-score") ?? 10,
+    topic: readStringOption(args, "--topic"),
+  };
 }
 
 function readStringOption(args: readonly string[], name: string): string {

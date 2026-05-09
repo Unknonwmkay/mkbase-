@@ -2,6 +2,7 @@ export type CommandName =
   | "ingest"
   | "search"
   | "reinforce"
+  | "reinforce:query"
   | "notion:sync"
   | "sync"
   | "check";
@@ -80,4 +81,42 @@ export interface Graph {
   readonly generatedAt: string;
   readonly nodes: readonly GraphNode[];
   readonly edges: readonly GraphEdge[];
+}
+
+export interface QueryReinforceOptions {
+  readonly query: string;
+  readonly limit: number;
+  readonly institution: string;
+  readonly year: string;
+  readonly disposition: string;
+  readonly fullText: boolean;
+  readonly minScore: number;
+  readonly topic: string;
+}
+
+export interface QueryReinforceSummary {
+  readonly query: string;
+  readonly topicName: string;
+  readonly searchLogPath: string;
+  readonly topicWikiPath: string;
+  readonly totalResults: number;
+  readonly selectedResults: number;
+  readonly newlyCaptured: number;
+  readonly skippedDuplicates: number;
+}
+
+export interface CaptureEntry {
+  readonly key: string;
+  readonly recordId: string;
+  readonly topicName: string;
+  readonly query: string;
+  readonly score: number;
+  readonly capturedAt: string;
+  readonly searchLogPath: string;
+  readonly topicWikiPath: string;
+}
+
+export interface CaptureLog {
+  readonly generatedAt: string;
+  readonly captures: readonly CaptureEntry[];
 }

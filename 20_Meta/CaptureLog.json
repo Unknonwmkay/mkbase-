@@ -1,0 +1,35 @@
+{
+  "generatedAt": "2026-05-09T06:26:39.580Z",
+  "captures": [
+    {
+      "key": "IT_감사사례:dfccf375ca80d01f",
+      "recordId": "dfccf375ca80d01f",
+      "topicName": "IT_감사사례",
+      "query": "정보보안",
+      "score": 30,
+      "capturedAt": "2026-05-09T15:26:30",
+      "searchLogPath": "10_Wiki/검색기록/2026-05-09/152630_정보보안.md",
+      "topicWikiPath": "10_Wiki/주제/IT_감사사례.md"
+    },
+    {
+      "key": "IT_감사사례:89475e9d6dd4bc36",
+      "recordId": "89475e9d6dd4bc36",
+      "topicName": "IT_감사사례",
+      "query": "정보보안",
+      "score": 30,
+      "capturedAt": "2026-05-09T15:26:30",
+      "searchLogPath": "10_Wiki/검색기록/2026-05-09/152630_정보보안.md",
+      "topicWikiPath": "10_Wiki/주제/IT_감사사례.md"
+    },
+    {
+      "key": "IT_감사사례:6a61233cf6435d87",
+      "recordId": "6a61233cf6435d87",
+      "topicName": "IT_감사사례",
+      "query": "정보보안",
+      "score": 30,
+      "capturedAt": "2026-05-09T15:26:30",
+      "searchLogPath": "10_Wiki/검색기록/2026-05-09/152630_정보보안.md",
+      "topicWikiPath": "10_Wiki/주제/IT_감사사례.md"
+    }
+  ]
+}

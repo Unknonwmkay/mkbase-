@@ -8,6 +8,7 @@
     "ingest": "node --experimental-strip-types src/cli.ts ingest",
     "search": "node --experimental-strip-types src/cli.ts search",
     "reinforce": "node --experimental-strip-types src/cli.ts reinforce",
+    "reinforce:query": "node --experimental-strip-types src/cli.ts reinforce:query",
     "notion:sync": "node --experimental-strip-types src/cli.ts notion:sync",
     "sync": "node --experimental-strip-types src/cli.ts sync",
     "check": "node --experimental-strip-types src/cli.ts check",

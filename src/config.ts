@@ -15,6 +15,7 @@ export const SEARCH_INDEX_PATH = join(META_DIR, "search-index.json");
 export const GRAPH_PATH = join(META_DIR, "Graph.json");
 export const META_INDEX_PATH = join(META_DIR, "Index.md");
 export const POLICY_PATH = join(META_DIR, "Policy.md");
+export const CAPTURE_LOG_PATH = join(META_DIR, "CaptureLog.json");
 export const RAW_MANIFEST_PATH = join(RAW_DIR, "manifest.json");
 export const NOTION_EXPORT_PATH = join(META_DIR, "notion-catalog.json");
 export const NOTION_CSV_PATH = join(META_DIR, "notion-catalog.csv");
