@@ -41,7 +41,7 @@ export function formatResults(results: readonly SearchResult[]): string {
         `   - 키워드: ${record.keywords.join(", ") || "-"}`,
         `   - 원출처 링크: ${record.sourceUrl || "-"}`,
         `   - 원본 Markdown 경로: ${record.markdownPath}`,
-        `   - GitHub 백업 링크: ${record.githubUrl || "-"}`,
+        `   - GitHub 백업 링크(설정 시): ${record.githubUrl || "-"}`,
         `   - 매칭 필드: ${result.matchedFields.join(", ")}`,
       ].join("\n");
     })

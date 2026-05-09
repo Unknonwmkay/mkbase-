@@ -134,7 +134,7 @@ function buildPolicy(): string {
 ## 상세 설명
 
 - 원문 전문 검색은 로컬 CLI와 Markdown 원본에서 수행합니다.
-- GitHub 백업 링크는 원출처 접근 실패 또는 심층 분석이 필요할 때 보조 링크로 사용합니다.
+- GitHub 백업 링크는 관리자가 별도로 설정한 경우에만 보조 링크로 사용합니다.
 `;
 }
 
@@ -198,7 +198,7 @@ npm run search -- "법인카드" -- --full-text
 
 ## 상세 설명
 
-CLI 결과에는 원출처 링크, 원본 Markdown 파일 경로, GitHub 백업 링크가 함께 표시됩니다.
+CLI 결과에는 원출처 링크와 원본 Markdown 파일 경로가 함께 표시됩니다. GitHub 백업 링크는 설정된 경우에만 표시됩니다.
 `;
 }
 
@@ -217,7 +217,7 @@ function buildSkillDoc(): string {
 
 ## 상세 설명
 
-노션용 요약은 만들지 않습니다. 원문 전문은 로컬 Markdown과 private GitHub 백업에서 확인합니다.
+노션용 요약은 만들지 않습니다. 원문 전문은 로컬 Markdown에서 확인합니다. GitHub 백업 링크는 관리자가 별도로 설정한 경우에만 사용합니다.
 `;
 }
 

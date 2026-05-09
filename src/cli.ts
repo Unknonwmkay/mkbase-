@@ -3,7 +3,6 @@ import { ingest, reinforceFromIndex } from "./ingest.ts";
 import { search, formatResults } from "./search.ts";
 import { readJson, pathExists } from "./fs-utils.ts";
 import { notionSync } from "./notion.ts";
-import { syncGit } from "./git-sync.ts";
 import { reinforceQuery, formatQueryReinforceSummary } from "./query-reinforce.ts";
 import type { CommandName, SearchIndex } from "./types.ts";
 
@@ -24,9 +23,6 @@ async function main(): Promise<void> {
       return;
     case "notion:sync":
       console.log(await notionSync());
-      return;
-    case "sync":
-      console.log(await syncGit());
       return;
     case "check":
       await runCheck();
@@ -118,7 +114,6 @@ function printHelp(): void {
   npm run reinforce
   npm run reinforce:query -- "검색어" [--topic IT_감사사례] [--min-score 10]
   npm run notion:sync
-  npm run sync
   npm run check
 `);
 }
