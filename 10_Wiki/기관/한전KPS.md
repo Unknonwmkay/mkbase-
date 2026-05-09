@@ -1,0 +1,104 @@
+# 한전KPS
+
+## 감사사례
+
+- 2022 | 경징계 | 남부기술지원실 취업규칙 및 임직원행동강령 위반 건 | https://pap.go.kr/api/fdadPlanRslt/11eeecdb-360b-310e-929e-c57470de9a22
+- 2022 | 경고 | 남부기술지원실 취업규칙 및 임직원행동강령 위반 건 | https://pap.go.kr/api/fdadPlanRslt/11eeecdb-360b-310e-929e-c57470de9a22
+- 2022 | 시정(기타) | 합작법인 KCC 운영 관련 부적정한 업무처리 제보 관련 점검 | https://pap.go.kr/api/fdadPlanRslt/unvw1111-0310-ck3l-2528-m0oe7580wgqn
+- 2022 | - | 합작법인 KCC 운영 관련 부적정한 업무처리 제보 관련 점검 | https://pap.go.kr/api/fdadPlanRslt/unvw1111-0310-ck3l-2528-m0oe7580wgqn
+- 2023 | 모범사례 | (승격·인사이동 시기 상임감사 지시사항 이행 등)  청렴인사 구현을 위한  공직기강 확립 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11ee8a65-3d40-54b2-9576-5723b313b4e0
+- 2023 | 모범사례 | (승격·인사이동 시기 상임감사 지시사항 이행 등)  청렴인사 구현을 위한  공직기강 확립 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11ee8a65-3d40-54b2-9576-5723b313b4e0
+- 2023 | 모범사례 | (승격·인사이동 시기 상임감사 지시사항 이행 등)  청렴인사 구현을 위한  공직기강 확립 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11ee8a65-3d40-54b2-9576-5723b313b4e0
+- 2023 | 통보-일반 | (특정조사)당진사업처 시간외근무 수당 부적정 수령의 건 | https://pap.go.kr/api/fdadPlanRslt/dcfp1111-0310-b95b-2544-jj7n057777v3
+- 2023 | 회수 | (특정조사)당진사업처 시간외근무 수당 부적정 수령의 건 | https://pap.go.kr/api/fdadPlanRslt/dcfp1111-0310-b95b-2544-jj7n057777v3
+- 2023 | 개선요구 | (특정조사)당진사업처 시간외근무 수당 부적정 수령의 건 | https://pap.go.kr/api/fdadPlanRslt/dcfp1111-0310-b95b-2544-jj7n057777v3
+- 2023 | 경고ㆍ권고ㆍ징계·문책요구 | (특정조사)당진사업처 시간외근무 수당 부적정 수령의 건 | https://pap.go.kr/api/fdadPlanRslt/dcfp1111-0310-b95b-2544-jj7n057777v3
+- 2023 | 주의ㆍ회수 | (특정조사)당진사업처 시간외근무 수당 부적정 수령의 건 | https://pap.go.kr/api/fdadPlanRslt/dcfp1111-0310-b95b-2544-jj7n057777v3
+- 2023 | 권고ㆍ개선요구ㆍ시정(기타)ㆍ통보-기타 | (특정조사)당진사업처 시간외근무 수당 부적정 수령의 건 | https://pap.go.kr/api/fdadPlanRslt/dcfp1111-0310-b95b-2544-jj7n057777v3
+- 2023 | 개선요구ㆍ통보-일반ㆍ시정(기타) | (특정조사)당진사업처 시간외근무 수당 부적정 수령의 건 | https://pap.go.kr/api/fdadPlanRslt/dcfp1111-0310-b95b-2544-jj7n057777v3
+- 2023 | 권고ㆍ개선요구 | (특정조사)당진사업처 시간외근무 수당 부적정 수령의 건 | https://pap.go.kr/api/fdadPlanRslt/dcfp1111-0310-b95b-2544-jj7n057777v3
+- 2023 | 개선요구-기타ㆍ개선요구 | 내부통제시스템 설계·운영 효과성 평가 | https://pap.go.kr/api/fdadPlanRslt/11ee9e01-ff0a-aeb1-a267-235281bd0ce0
+- 2023 | 개선요구-기타ㆍ개선요구 | 내부통제시스템 설계·운영 효과성 평가 | https://pap.go.kr/api/fdadPlanRslt/11ee9e01-ff0a-aeb1-a267-235281bd0ce0
+- 2023 | 시정(기타) | 동탄사업소 수의계약 체결 적정성 | https://pap.go.kr/api/fdadPlanRslt/jz971111-0310-kylw-2542-ip6k89208715
+- 2023 | 모범사례 | 취약시기(연말) 공직기강 및 행동강령(이해충돌방지) 확립 특별점검 시행 계획 | https://pap.go.kr/api/fdadPlanRslt/11ee9977-ffa5-add3-93ee-056e6126c4a3
+- 2023 | 현지시정 | 취약시기(연말) 공직기강 및 행동강령(이해충돌방지) 확립 특별점검 시행 계획 | https://pap.go.kr/api/fdadPlanRslt/11ee9977-ffa5-add3-93ee-056e6126c4a3
+- 2023 | 현지시정 | 취약시기(연말) 공직기강 및 행동강령(이해충돌방지) 확립 특별점검 시행 계획 | https://pap.go.kr/api/fdadPlanRslt/11ee9977-ffa5-add3-93ee-056e6126c4a3
+- 2023 | 현지시정 | 취약시기(연말) 공직기강 및 행동강령(이해충돌방지) 확립 특별점검 시행 계획 | https://pap.go.kr/api/fdadPlanRslt/11ee9977-ffa5-add3-93ee-056e6126c4a3
+- 2024 | 권고 | (특정조사)신한울1호기 여자 전원 상실에 의한 발전 정지건 | https://pap.go.kr/api/fdadPlanRslt/11eea9de-6879-f182-b382-512fcf0bde71
+- 2024 | 주의요구-기타 | (특정조사)신한울1호기 여자 전원 상실에 의한 발전 정지건 | https://pap.go.kr/api/fdadPlanRslt/11eea9de-6879-f182-b382-512fcf0bde71
+- 2024 | 개선요구 | (특정조사)신한울1호기 여자 전원 상실에 의한 발전 정지건 | https://pap.go.kr/api/fdadPlanRslt/11eea9de-6879-f182-b382-512fcf0bde71
+- 2024 | 시정(기타) | (특정조사)신한울1호기 여자 전원 상실에 의한 발전 정지건 | https://pap.go.kr/api/fdadPlanRslt/11eea9de-6879-f182-b382-512fcf0bde71
+- 2024 | 권고ㆍ중징계 | (특정조사)신한울1호기 여자 전원 상실에 의한 발전 정지건 | https://pap.go.kr/api/fdadPlanRslt/11eea9de-6879-f182-b382-512fcf0bde71
+- 2024 | 시정(기타)ㆍ징계·문책요구 | (특정조사)신한울1호기 여자 전원 상실에 의한 발전 정지건 | https://pap.go.kr/api/fdadPlanRslt/11eea9de-6879-f182-b382-512fcf0bde71
+- 2024 | 개선요구 | (특정조사)신한울1호기 여자 전원 상실에 의한 발전 정지건 | https://pap.go.kr/api/fdadPlanRslt/11eea9de-6879-f182-b382-512fcf0bde71
+- 2024 | 개선요구 | (특정조사)신한울1호기 여자 전원 상실에 의한 발전 정지건 | https://pap.go.kr/api/fdadPlanRslt/11eea9de-6879-f182-b382-512fcf0bde71
+- 2024 | 시정(기타)ㆍ징계·문책요구 | (특정조사)신한울1호기 여자 전원 상실에 의한 발전 정지건 | https://pap.go.kr/api/fdadPlanRslt/11eea9de-6879-f182-b382-512fcf0bde71
+- 2024 | 시정(기타) | (특정조사)신한울1호기 여자 전원 상실에 의한 발전 정지건 | https://pap.go.kr/api/fdadPlanRslt/11eea9de-6879-f182-b382-512fcf0bde71
+- 2024 | 시정(기타) | 2023 회계연도 결산감사 | https://pap.go.kr/api/fdadPlanRslt/11eed125-05d9-f87b-b9c4-d31b01f657da
+- 2024 | 시정(기타) | 2023 회계연도 결산감사 | https://pap.go.kr/api/fdadPlanRslt/11eed125-05d9-f87b-b9c4-d31b01f657da
+- 2024 | 개선요구ㆍ회수 | 2023 회계연도 결산감사 | https://pap.go.kr/api/fdadPlanRslt/11eed125-05d9-f87b-b9c4-d31b01f657da
+- 2024 | 시정(기타) | 2023 회계연도 결산감사 | https://pap.go.kr/api/fdadPlanRslt/11eed125-05d9-f87b-b9c4-d31b01f657da
+- 2024 | 시정(기타) | 2023 회계연도 결산감사 | https://pap.go.kr/api/fdadPlanRslt/11eed125-05d9-f87b-b9c4-d31b01f657da
+- 2024 | 개선요구-기타ㆍ시정(기타) | IT시스템 내부통제 운영 실태 점검 | https://pap.go.kr/api/fdadPlanRslt/11ef9656-d5f6-cd7a-a1c8-91c5f58cbb8b
+- 2024 | 시정(기타) | IT시스템 내부통제 운영 실태 점검 | https://pap.go.kr/api/fdadPlanRslt/11ef9656-d5f6-cd7a-a1c8-91c5f58cbb8b
+- 2024 | 시정(기타) | IT시스템 내부통제 운영 실태 점검 | https://pap.go.kr/api/fdadPlanRslt/11ef9656-d5f6-cd7a-a1c8-91c5f58cbb8b
+- 2024 | 개선요구ㆍ주의요구-기타ㆍ시정(기타)ㆍ징계·문책요구ㆍ회수 | UAE본부 게스트하우스 부적정 사용 관련 건 | https://pap.go.kr/api/fdadPlanRslt/11eee1de-a48c-95c0-bf41-7593c99f2bd7
+- 2024 | 개선요구 | 공정거래 관련 규정 및 운영체계 효과성 평가 | https://pap.go.kr/api/fdadPlanRslt/11ef295f-b250-182e-8d41-6f89e21dce8e
+- 2024 | 개선요구 | 공정거래 관련 규정 및 운영체계 효과성 평가 | https://pap.go.kr/api/fdadPlanRslt/11ef295f-b250-182e-8d41-6f89e21dce8e
+- 2024 | 개선요구 | 공정거래 관련 규정 및 운영체계 효과성 평가 | https://pap.go.kr/api/fdadPlanRslt/11ef295f-b250-182e-8d41-6f89e21dce8e
+- 2024 | 주의ㆍ시정(기타) | 공직기강 확립 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11ef0394-4c3b-b80a-8635-318479d3f2cb
+- 2024 | 주의ㆍ시정(기타) | 공직기강 확립 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11ef0394-4c3b-b80a-8635-318479d3f2cb
+- 2024 | 주의ㆍ시정(기타) | 공직기강 확립 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11ef0394-4c3b-b80a-8635-318479d3f2cb
+- 2024 | 현지시정 | 공직기강 확립 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11ef0394-4c3b-b80a-8635-318479d3f2cb
+- 2024 | 현지시정 | 공직기강 확립 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11ef0394-4c3b-b80a-8635-318479d3f2cb
+- 2024 | 현지시정 | 공직기강 확립 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11ef0394-4c3b-b80a-8635-318479d3f2cb
+- 2024 | 현지시정 | 공직기강 확립 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11ef0394-4c3b-b80a-8635-318479d3f2cb
+- 2024 | 현지시정 | 공직기강 확립 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11ef0394-4c3b-b80a-8635-318479d3f2cb
+- 2024 | 현지시정 | 공직기강 확립 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11ef0394-4c3b-b80a-8635-318479d3f2cb
+- 2024 | 현지시정 | 공직기강 확립 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11ef0394-4c3b-b80a-8635-318479d3f2cb
+- 2024 | 현지시정 | 공직기강 확립 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11ef0394-4c3b-b80a-8635-318479d3f2cb
+- 2024 | - | 광주전남전력지사 해남지점 복무규율 위반 건 | https://pap.go.kr/api/fdadPlanRslt/11ef1e20-1b54-2291-b576-99151d05f94a
+- 2024 | 권고ㆍ개선요구ㆍ신분상ㆍ징계·문책요구ㆍ회수 | 광주전남전력지사 해남지점 복무규율 위반 건 | https://pap.go.kr/api/fdadPlanRslt/11ef1e20-1b54-2291-b576-99151d05f94a
+- 2024 | 권고ㆍ통보-일반ㆍ징계·문책요구 | 김포사업소 수의계약 관련 민원신고 건 | https://pap.go.kr/api/fdadPlanRslt/11ef951a-9f0f-6818-a1c8-b1805099c0eb
+- 2024 | 주의ㆍ권고ㆍ시정(기타) | 김포사업소 수의계약 관련 민원신고 건 | https://pap.go.kr/api/fdadPlanRslt/11ef951a-9f0f-6818-a1c8-b1805099c0eb
+- 2024 | 시정(기타) | 본사 전 처(실) 및 종합기술원 공직기강(행동강령) 확립 특별감찰 | https://pap.go.kr/api/fdadPlanRslt/11ef1be8-41db-04de-b923-6b95adc15263
+- 2024 | - | 본사 전 처(실) 및 종합기술원 공직기강(행동강령) 확립 특별감찰 | https://pap.go.kr/api/fdadPlanRslt/11ef7717-e67a-1c29-80cc-5d312e9e6e24
+- 2024 | 시정(기타) | 본사 전 처(실) 및 종합기술원 공직기강(행동강령) 확립 특별감찰 | https://pap.go.kr/api/fdadPlanRslt/11ef7717-e67a-1c29-80cc-5d312e9e6e24
+- 2024 | 시정(기타) | 본사 전 처(실) 및 종합기술원 공직기강(행동강령) 확립 특별감찰 | https://pap.go.kr/api/fdadPlanRslt/11eecc5d-8b21-8a9c-abea-91ce9bdf583d
+- 2024 | 시정(기타) | 본사 전 처(실) 및 종합기술원 공직기강 확립 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11efbc41-dbcf-0b8a-893a-154d3509ee1e
+- 2024 | - | 부산사업소 인권 진정 관련 건 | https://pap.go.kr/api/fdadPlanRslt/11ef4aea-1119-c995-8bab-0b702b6ab926
+- 2024 | - | 부산사업소 인권 진정 관련 건 | https://pap.go.kr/api/fdadPlanRslt/11ef4aea-1119-c995-8bab-0b702b6ab926
+- 2024 | 징계·문책요구 | 부산사업소 인권 진정 관련 건 | https://pap.go.kr/api/fdadPlanRslt/11ef4aea-1119-c995-8bab-0b702b6ab926
+- 2024 | 주의요구-기타ㆍ징계·문책요구 | 삼천포사업처 취업규칙 위반 관련 건 | https://pap.go.kr/api/fdadPlanRslt/11ef8f41-2483-d3ed-b524-bfe990c430f2
+- 2024 | 주의ㆍ시정(기타) | 설명절 계기 공직기강 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11eebe3e-2fe1-a1d3-b6ef-01b07a02e2e3
+- 2024 | 주의ㆍ시정(기타) | 설명절 계기 공직기강 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11eebe3e-2fe1-a1d3-b6ef-01b07a02e2e3
+- 2024 | 주의ㆍ시정(기타) | 설명절 계기 공직기강 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11eebe3e-2fe1-a1d3-b6ef-01b07a02e2e3
+- 2024 | 주의ㆍ시정(기타) | 설명절 계기 공직기강 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11eebe3e-2fe1-a1d3-b6ef-01b07a02e2e3
+- 2024 | 주의ㆍ시정(기타) | 설명절 계기 공직기강 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11eebe3e-2fe1-a1d3-b6ef-01b07a02e2e3
+- 2024 | 현지시정 | 설명절 계기 공직기강 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11eebe3e-2fe1-a1d3-b6ef-01b07a02e2e3
+- 2024 | 현지시정 | 설명절 계기 공직기강 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11eebe3e-2fe1-a1d3-b6ef-01b07a02e2e3
+- 2024 | 현지시정 | 설명절 계기 공직기강 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11eebe3e-2fe1-a1d3-b6ef-01b07a02e2e3
+- 2024 | 현지시정 | 설명절 계기 공직기강 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11eebe3e-2fe1-a1d3-b6ef-01b07a02e2e3
+- 2024 | 현지시정 | 설명절 계기 공직기강 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11eebe3e-2fe1-a1d3-b6ef-01b07a02e2e3
+- 2024 | 현지시정 | 설명절 계기 공직기강 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11eebe3e-2fe1-a1d3-b6ef-01b07a02e2e3
+- 2024 | 현지시정 | 설명절 계기 공직기강 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11eebe3e-2fe1-a1d3-b6ef-01b07a02e2e3
+- 2024 | 현지시정 | 설명절 계기 공직기강 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11eebe3e-2fe1-a1d3-b6ef-01b07a02e2e3
+- 2024 | 개선요구 | 안전관리 제도 및 운영실태 점검 | https://pap.go.kr/api/fdadPlanRslt/11ef9cd3-afd3-a3be-a39d-3524892ca0e7
+- 2024 | 개선요구 | 안전관리 제도 및 운영실태 점검 | https://pap.go.kr/api/fdadPlanRslt/11ef9cd3-afd3-a3be-a39d-3524892ca0e7
+- 2024 | 개선요구ㆍ통보-일반 | 안전관리 제도 및 운영실태 점검 | https://pap.go.kr/api/fdadPlanRslt/11ef9cd3-afd3-a3be-a39d-3524892ca0e7
+- 2024 | 개선요구 | 안전관리 제도 및 운영실태 점검 | https://pap.go.kr/api/fdadPlanRslt/11ef9cd3-afd3-a3be-a39d-3524892ca0e7
+- 2024 | 개선요구ㆍ통보-일반 | 안전관리 제도 및 운영실태 점검 | https://pap.go.kr/api/fdadPlanRslt/11ef9cd3-afd3-a3be-a39d-3524892ca0e7
+- 2024 | 개선요구ㆍ통보-일반 | 안전관리 제도 및 운영실태 점검 | https://pap.go.kr/api/fdadPlanRslt/11ef9cd3-afd3-a3be-a39d-3524892ca0e7
+- 2024 | 개선요구 | 안전관리 제도 및 운영실태 점검 | https://pap.go.kr/api/fdadPlanRslt/11ef9cd3-afd3-a3be-a39d-3524892ca0e7
+- 2024 | 권고ㆍ개선요구ㆍ시정(기타)ㆍ징계·문책요구 | 영흥사업처 직원 감전 사고 건 | https://pap.go.kr/api/fdadPlanRslt/11efb36c-f67f-b886-a27e-2b1047ada56c
+- 2024 | 모범사례 | 을지연습 기간 공직기강 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11ef5a13-f0c6-7176-8bab-1d712ba02cd9
+- 2024 | 현지시정 | 을지연습 기간 공직기강 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11ef5a13-f0c6-7176-8bab-1d712ba02cd9
+- 2024 | 현지시정 | 을지연습 기간 공직기강 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11ef5a13-f0c6-7176-8bab-1d712ba02cd9
+- 2024 | 현지시정 | 을지연습 기간 공직기강 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11ef5a13-f0c6-7176-8bab-1d712ba02cd9
+- 2024 | 개선요구 | 일가정양립, 양성평등 관련 제도 운영 적정성 점검 | https://pap.go.kr/api/fdadPlanRslt/11ef8ad2-8b10-bd55-b514-b11a09ac90d0
+- 2024 | 권고ㆍ개선요구 | 일가정양립, 양성평등 관련 제도 운영 적정성 점검 | https://pap.go.kr/api/fdadPlanRslt/11ef8ad2-8b10-bd55-b514-b11a09ac90d0
+- 2024 | 개선요구 | 일가정양립, 양성평등 관련 제도 운영 적정성 점검 | https://pap.go.kr/api/fdadPlanRslt/11ef8ad2-8b10-bd55-b514-b11a09ac90d0
+- 2024 | 개선요구ㆍ통보-일반ㆍ시정(기타)ㆍ회수 | 일가정양립, 양성평등 관련 제도 운영 적정성 점검 | https://pap.go.kr/api/fdadPlanRslt/11ef8ad2-8b10-bd55-b514-b11a09ac90d0
+- 2024 | 신분상ㆍ시정(기타) | 추석명절 계기 공직기강 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11ef6e83-6372-6ff5-b429-87aa47ca619a
+- 2024 | 신분상ㆍ회수 | 추석명절 계기 공직기강 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11ef6e83-6372-6ff5-b429-87aa47ca619a
+- 2024 | 현지시정 | 추석명절 계기 공직기강 특별점검 | https://pap.go.kr/api/fdadPlanRslt/11ef6e83-6372-6ff5-b429-87aa47ca619a

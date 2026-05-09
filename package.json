@@ -1,0 +1,24 @@
+{
+  "name": "audit-case-knowledge-base",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "감사사례 Markdown을 로컬 지식베이스, CLI 검색, 노션 카탈로그, GitHub 백업으로 연결하는 도구",
+  "scripts": {
+    "ingest": "node --experimental-strip-types src/cli.ts ingest",
+    "search": "node --experimental-strip-types src/cli.ts search",
+    "reinforce": "node --experimental-strip-types src/cli.ts reinforce",
+    "notion:sync": "node --experimental-strip-types src/cli.ts notion:sync",
+    "sync": "node --experimental-strip-types src/cli.ts sync",
+    "check": "node --experimental-strip-types src/cli.ts check",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test test/*.test.ts"
+  },
+  "engines": {
+    "node": ">=25.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.0",
+    "typescript": "^5.9.0"
+  }
+}

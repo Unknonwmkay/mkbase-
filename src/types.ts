@@ -1,0 +1,83 @@
+export type CommandName =
+  | "ingest"
+  | "search"
+  | "reinforce"
+  | "notion:sync"
+  | "sync"
+  | "check";
+
+export type FrontmatterValue = string | number | boolean | null;
+
+export interface Frontmatter {
+  readonly [key: string]: FrontmatterValue;
+}
+
+export interface AuditRecord {
+  readonly id: string;
+  readonly title: string;
+  readonly institution: string;
+  readonly year: string;
+  readonly source: string;
+  readonly auditType: string;
+  readonly auditField: string;
+  readonly disposition: string;
+  readonly issueTitle: string;
+  readonly keywords: readonly string[];
+  readonly sourceUrl: string;
+  readonly githubUrl: string;
+  readonly markdownPath: string;
+  readonly relativePath: string;
+  readonly fileName: string;
+  readonly localDeepSearchGuide: string;
+  readonly auditStartDate: string;
+  readonly auditEndDate: string;
+  readonly registeredDate: string;
+}
+
+export interface SearchIndex {
+  readonly generatedAt: string;
+  readonly sourceRoot: string;
+  readonly recordCount: number;
+  readonly records: readonly AuditRecord[];
+}
+
+export interface IngestOptions {
+  readonly sourceRoot: string;
+  readonly githubBaseUrl: string;
+  readonly limit: number | null;
+  readonly institutions: readonly string[];
+}
+
+export interface SearchOptions {
+  readonly query: string;
+  readonly limit: number;
+  readonly institution: string;
+  readonly year: string;
+  readonly disposition: string;
+  readonly json: boolean;
+  readonly fullText: boolean;
+}
+
+export interface SearchResult {
+  readonly record: AuditRecord;
+  readonly score: number;
+  readonly matchedFields: readonly string[];
+}
+
+export interface GraphNode {
+  readonly id: string;
+  readonly label: string;
+  readonly type: "case" | "institution" | "year" | "disposition" | "keyword";
+}
+
+export interface GraphEdge {
+  readonly from: string;
+  readonly to: string;
+  readonly type: "belongs_to" | "year" | "has_disposition" | "tagged";
+}
+
+export interface Graph {
+  readonly generatedAt: string;
+  readonly nodes: readonly GraphNode[];
+  readonly edges: readonly GraphEdge[];
+}
