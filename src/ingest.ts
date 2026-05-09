@@ -1,4 +1,5 @@
 import { join, relative } from "node:path";
+import { rm } from "node:fs/promises";
 import { findMarkdownFiles, writeJson } from "./fs-utils.ts";
 import { GRAPH_PATH, META_INDEX_PATH, NOTION_CSV_PATH, NOTION_EXPORT_PATH, POLICY_PATH, RAW_MANIFEST_PATH, SEARCH_INDEX_PATH, WIKI_DIR } from "./config.ts";
 import { parseAuditMarkdown } from "./markdown.ts";
@@ -138,6 +139,7 @@ function buildPolicy(): string {
 }
 
 async function writeWikiDocuments(records: readonly AuditRecord[]): Promise<void> {
+  await cleanGeneratedWikiDirectories();
   await writeText(join(WIKI_DIR, "검색_가이드.md"), buildSearchGuide());
 
   const byInstitution = groupBy(records, (record) => record.institution || "미상");
@@ -171,6 +173,11 @@ async function writeWikiDocuments(records: readonly AuditRecord[]): Promise<void
   }
 
   await writeText(join(WIKI_DIR, "스킬.md"), buildSkillDoc());
+}
+
+async function cleanGeneratedWikiDirectories(): Promise<void> {
+  await rm(join(WIKI_DIR, "기관"), { recursive: true, force: true });
+  await rm(join(WIKI_DIR, "처분"), { recursive: true, force: true });
 }
 
 function buildSearchGuide(): string {
