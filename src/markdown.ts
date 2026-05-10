@@ -32,6 +32,8 @@ const STOP_WORDS = new Set([
   "마스킹",
 ]);
 
+const TEXT_MISSING_MARKER = "[텍스트 추출 결과 없음]";
+
 export async function parseAuditMarkdown(path: string, sourceRoot: string, githubBaseUrl: string): Promise<AuditRecord> {
   const markdown = await readFile(path, "utf8");
   const frontmatter = parseFrontmatter(markdown);
@@ -63,6 +65,7 @@ export async function parseAuditMarkdown(path: string, sourceRoot: string, githu
     markdownPath: repositoryPath,
     relativePath,
     fileName,
+    hasFileText: hasExtractedFileText(markdown),
     localDeepSearchGuide: `로컬 전문 검색: npm run search -- "${title}"`,
     auditStartDate: extractBullet(markdown, "감사 기간").split(" ~ ")[0] || "",
     auditEndDate: extractBullet(markdown, "감사 기간").split(" ~ ")[1] || "",
@@ -73,6 +76,11 @@ export async function parseAuditMarkdown(path: string, sourceRoot: string, githu
     ...baseRecord,
     keywords: extractKeywords(baseRecord),
   };
+}
+
+export function hasExtractedFileText(markdown: string): boolean {
+  const fileText = extractFileText(markdown);
+  return fileText.length > 0 && fileText !== TEXT_MISSING_MARKER;
 }
 
 export function parseFrontmatter(markdown: string): Frontmatter {
@@ -184,6 +192,15 @@ function extractSourceUrl(markdown: string): string {
 
   const url = markdown.match(/https?:\/\/[^\s)]+/);
   return url?.[0] ? toHumanSourceUrl(url[0]) : "";
+}
+
+function extractFileText(markdown: string): string {
+  const bodyStart = markdown.indexOf("## 파일 전문");
+  const content = bodyStart >= 0 ? markdown.slice(bodyStart) : markdown.replace(/^---\n[\s\S]*?\n---\n?/, "");
+  return content
+    .replace(/^## 파일 전문\s*/m, "")
+    .replace(/```(?:text)?/g, "")
+    .trim();
 }
 
 function firstPathSegment(relativePath: string): string {

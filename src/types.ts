@@ -30,6 +30,7 @@ export interface AuditRecord {
   readonly markdownPath: string;
   readonly relativePath: string;
   readonly fileName: string;
+  readonly hasFileText: boolean;
   readonly localDeepSearchGuide: string;
   readonly auditStartDate: string;
   readonly auditEndDate: string;

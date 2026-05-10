@@ -90,6 +90,8 @@ function buildGraph(records: readonly AuditRecord[]): Graph {
 
 function buildMetaIndex(index: SearchIndex): string {
   const byInstitution = countBy(index.records, (record) => record.institution || "미상");
+  const searchableRecords = index.records.filter((record) => record.hasFileText !== false);
+  const missingTextCount = index.recordCount - searchableRecords.length;
   const topInstitutions = [...byInstitution.entries()]
     .sort((a, b) => b[1] - a[1])
     .slice(0, 20)
@@ -100,7 +102,7 @@ function buildMetaIndex(index: SearchIndex): string {
 
 ## 결론
 
-총 ${index.recordCount}건의 감사사례가 인덱싱되어 있습니다.
+총 ${index.recordCount}건의 감사사례가 인덱싱되어 있고, 이 중 ${searchableRecords.length}건이 검색 대상입니다.
 
 ## 코드
 
@@ -113,6 +115,7 @@ npm run search -- "법인카드" -- --institution 한국철도공사
 
 - 생성 시각: ${index.generatedAt}
 - 원본 루트: ${index.sourceRoot}
+- 텍스트 추출 실패 제외: ${missingTextCount}건
 
 ## 기관별 상위 건수
 
@@ -135,6 +138,7 @@ function buildPolicy(): string {
 ## 상세 설명
 
 - 원문 전문 검색은 로컬 CLI와 Markdown 원본에서 수행합니다.
+- 원본 Markdown의 파일 전문이 '[텍스트 추출 결과 없음]'인 건은 검색 결과에서 제외합니다.
 - GitHub 백업 링크는 관리자가 별도로 설정한 경우에만 보조 링크로 사용합니다.
 `;
 }

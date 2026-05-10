@@ -326,7 +326,13 @@ def write_report(report_path: Path, rows: list[dict[str, Any]], repair_stats: di
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="건별 MD의 텍스트 추출 실패 건만 재다운로드하여 보수합니다.")
+    parser = argparse.ArgumentParser(
+        description=(
+            "건별 MD의 텍스트 추출 실패 건만 재다운로드하여 보수합니다. "
+            "'[텍스트 추출 결과 없음]' 상태의 MD는 지식베이스 검색에서 제외되므로, "
+            "보수 후 npm run ingest를 다시 실행해야 검색 대상에 포함됩니다."
+        )
+    )
     parser.add_argument("--output-dir", default=str(DEFAULT_OUTPUT_DIR), help="건별 MD 출력 폴더")
     parser.add_argument("--moeum-dir", default=str(DEFAULT_MOEUM_DIR), help="통합 MD 폴더")
     parser.add_argument("--institutions", default="all", help="대상 기관명. 여러 기관은 쉼표로 구분, 기본값 all")

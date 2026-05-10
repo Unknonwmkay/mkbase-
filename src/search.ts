@@ -9,6 +9,10 @@ export async function search(options: SearchOptions): Promise<readonly SearchRes
   const results: SearchResult[] = [];
 
   for (const record of index.records) {
+    if (record.hasFileText === false) {
+      continue;
+    }
+
     if (!matchesFilters(record, options)) {
       continue;
     }

@@ -42,6 +42,7 @@ function auditRecord(sequence: number): AuditRecord {
     markdownPath: `00_Raw/sample/${id}.md`,
     relativePath: `sample/${id}.md`,
     fileName: `${id}.md`,
+    hasFileText: true,
     localDeepSearchGuide: "",
     auditStartDate: "",
     auditEndDate: "",

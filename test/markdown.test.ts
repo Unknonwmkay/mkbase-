@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { parseFrontmatter, extractKeywords } from "../src/markdown.ts";
+import { parseFrontmatter, extractKeywords, hasExtractedFileText } from "../src/markdown.ts";
 import { sanitizeMarkdownPathContent } from "../src/sanitize-paths.ts";
 import { toHumanSourceUrl } from "../src/source-links.ts";
 
@@ -35,6 +35,7 @@ test("검색용 키워드를 중복 없이 추출한다", () => {
     markdownPath: "",
     relativePath: "",
     fileName: "인장관리.hwpx",
+    hasFileText: true,
     localDeepSearchGuide: "",
     auditStartDate: "",
     auditEndDate: "",
@@ -71,4 +72,30 @@ test("감사원 상세 API 링크를 사람이 보는 웹 상세 링크로 변�
   const sourceUrl = toHumanSourceUrl("https://www.bai.go.kr/api/bak/dar/AWUBAKDAR001E/2470");
 
   assert.equal(sourceUrl, "https://www.bai.go.kr/bai/result/branch/detail/?srno=2470");
+});
+
+test("텍스트 추출 결과가 없는 Raw Markdown을 검색 제외 대상으로 판정한다", () => {
+  const markdown = `# 테스트
+
+## 파일 전문
+
+\`\`\`text
+[텍스트 추출 결과 없음]
+\`\`\`
+`;
+
+  assert.equal(hasExtractedFileText(markdown), false);
+});
+
+test("파일 전문이 있는 Raw Markdown을 검색 대상으로 판정한다", () => {
+  const markdown = `# 테스트
+
+## 파일 전문
+
+\`\`\`text
+개인정보보호 관리가 미흡하다.
+\`\`\`
+`;
+
+  assert.equal(hasExtractedFileText(markdown), true);
 });

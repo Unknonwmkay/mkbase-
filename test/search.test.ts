@@ -51,6 +51,7 @@ function searchResult(overrides: Partial<AuditRecord> & { snippets?: readonly st
       markdownPath: "00_Raw/MD_건별_신규크롤링/기관/파일.md",
       relativePath: "",
       fileName: "파일.md",
+      hasFileText: true,
       localDeepSearchGuide: "",
       auditStartDate: "",
       auditEndDate: "",

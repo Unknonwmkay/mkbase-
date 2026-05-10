@@ -3,6 +3,7 @@ import { basename, join, relative } from "node:path";
 import { CAPTURE_LOG_PATH, WIKI_DIR } from "./config.ts";
 import { pathExists, readJson, writeJson, writeText } from "./fs-utils.ts";
 import { search } from "./search.ts";
+import { toHumanSourceUrl } from "./source-links.ts";
 import type { AuditRecord, CaptureEntry, CaptureLog, QueryReinforceOptions, QueryReinforceSummary, SearchResult } from "./types.ts";
 
 interface TopicDefinition {
@@ -257,9 +258,10 @@ function topicCaseLine(result: SearchResult): string {
   const record = result.record;
   return [
     `- ${record.year || "-"} | ${record.institution || "-"} | ${record.disposition || "-"} | ${record.issueTitle || record.title}`,
-    `  - 원출처: ${record.sourceUrl || "-"}`,
-    `  - GitHub: ${record.githubUrl || "-"}`,
+    `  - 원출처: ${humanSourceUrl(record.sourceUrl) || "-"}`,
+    ...optionalLine("GitHub", record.githubUrl),
     `  - 원본: \`${workspaceRelativePath(record.markdownPath)}\``,
+    ...snippetLines(result.snippets),
     `  - 검색점수: ${result.score}`,
   ].join("\n");
 }
@@ -268,8 +270,8 @@ function resultTable(results: readonly SearchResult[]): string {
   if (results.length === 0) {
     return "검색 결과가 없습니다.";
   }
-  const header = "| 기관 | 연도 | 처분 | 지적사항 | 원출처 | GitHub | 원본 |";
-  const divider = "|---|---:|---|---|---|---|---|";
+  const header = "| 기관 | 연도 | 처분 | 지적사항 | 원출처 | 원본 |";
+  const divider = "|---|---:|---|---|---|---|";
   const rows = results.map((result) => {
     const record = result.record;
     return [
@@ -277,8 +279,7 @@ function resultTable(results: readonly SearchResult[]): string {
       tableCell(record.year || "-"),
       tableCell(record.disposition || "-"),
       tableCell(record.issueTitle || record.title),
-      linkCell("원출처", record.sourceUrl),
-      linkCell("GitHub", record.githubUrl),
+      linkCell("원출처", humanSourceUrl(record.sourceUrl)),
       tableCell(workspaceRelativePath(record.markdownPath)),
     ].join(" | ");
   });
@@ -325,7 +326,8 @@ function keywordScore(target: string, keyword: string): number {
 
 function workspaceRelativePath(path: string): string {
   const relativePath = relative(process.cwd(), path);
-  return relativePath.startsWith("..") ? path : relativePath;
+  const displayPath = relativePath.startsWith("..") ? path : relativePath;
+  return displayPath.replace(/\\/g, "/").normalize("NFC");
 }
 
 function wikiTarget(path: string): string {
@@ -334,6 +336,25 @@ function wikiTarget(path: string): string {
 
 function linkCell(label: string, url: string): string {
   return url ? `[${label}](${url})` : "-";
+}
+
+function humanSourceUrl(url: string): string {
+  return url ? toHumanSourceUrl(url) : "";
+}
+
+function optionalLine(label: string, value: string): string[] {
+  return value ? [`  - ${label}: ${value}`] : [];
+}
+
+function snippetLines(snippets: readonly string[]): string[] {
+  if (snippets.length === 0) {
+    return [];
+  }
+
+  return [
+    "  - 본문 미리보기:",
+    ...snippets.map((snippet) => `    · ${snippet}`),
+  ];
 }
 
 function tableCell(value: string): string {

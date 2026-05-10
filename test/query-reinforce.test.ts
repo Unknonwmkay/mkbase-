@@ -44,6 +44,7 @@ function makeRecord(overrides: Partial<AuditRecord>): AuditRecord {
     markdownPath: "",
     relativePath: "",
     fileName: "",
+    hasFileText: true,
     localDeepSearchGuide: "",
     auditStartDate: "",
     auditEndDate: "",

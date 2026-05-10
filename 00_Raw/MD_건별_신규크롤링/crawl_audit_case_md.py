@@ -53,7 +53,8 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description=(
             "공공감사포털/감사원 자료를 새로 크롤링하고, 업로드 첨부파일 1개당 "
-            "MD 파일 1개를 생성합니다. HWP/HWPX/PDF 본문 추출을 포함합니다."
+            "MD 파일 1개를 생성합니다. HWP/HWPX/PDF 본문 추출을 포함합니다. "
+            "본문 추출 실패로 '[텍스트 추출 결과 없음]'만 남은 MD는 지식베이스 검색에서 제외됩니다."
         )
     )
     parser.add_argument(
