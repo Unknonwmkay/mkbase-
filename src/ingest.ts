@@ -1,8 +1,9 @@
 import { isAbsolute, join, relative } from "node:path";
 import { rm } from "node:fs/promises";
 import { findMarkdownFiles, writeJson } from "./fs-utils.ts";
-import { GRAPH_PATH, META_INDEX_PATH, NOTION_CSV_PATH, NOTION_EXPORT_PATH, POLICY_PATH, RAW_MANIFEST_PATH, SEARCH_INDEX_PATH, WIKI_DIR } from "./config.ts";
+import { GRAPH_PATH, META_INDEX_PATH, NOTION_CSV_PATH, NOTION_EXPORT_PATH, POLICY_PATH, RAW_MANIFEST_PATH, WIKI_DIR } from "./config.ts";
 import { parseAuditMarkdown } from "./markdown.ts";
+import { writeSearchIndex } from "./search-index.ts";
 import type { AuditRecord, Graph, GraphEdge, GraphNode, IngestOptions, SearchIndex } from "./types.ts";
 import { writeText } from "./fs-utils.ts";
 
@@ -21,7 +22,7 @@ export async function ingest(options: IngestOptions): Promise<SearchIndex> {
     records,
   };
 
-  await writeJson(SEARCH_INDEX_PATH, index);
+  await writeSearchIndex(index);
   await writeJson(RAW_MANIFEST_PATH, {
     generatedAt: index.generatedAt,
     sourceRoot: index.sourceRoot,

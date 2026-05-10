@@ -7,7 +7,10 @@ export const META_DIR = "20_Meta";
 
 export const RAW_MARKDOWN_DIR = join(RAW_DIR, "MD_건별_신규크롤링");
 
-export const SEARCH_INDEX_PATH = join(META_DIR, "search-index.json");
+export const SEARCH_INDEX_LEGACY_PATH = join(META_DIR, "search-index.json");
+export const SEARCH_INDEX_MANIFEST_PATH = join(META_DIR, "search-index.manifest.json");
+export const SEARCH_INDEX_SHARD_DIR = join(META_DIR, "search-index");
+export const SEARCH_INDEX_SHARD_MAX_BYTES = 40 * 1024 * 1024;
 export const GRAPH_PATH = join(META_DIR, "Graph.json");
 export const META_INDEX_PATH = join(META_DIR, "Index.md");
 export const POLICY_PATH = join(META_DIR, "Policy.md");

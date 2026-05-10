@@ -1,12 +1,13 @@
-import { sourceRoot, githubBaseUrl, SEARCH_INDEX_PATH } from "./config.ts";
+import { sourceRoot, githubBaseUrl, SEARCH_INDEX_LEGACY_PATH, SEARCH_INDEX_MANIFEST_PATH } from "./config.ts";
 import { ingest, reinforceFromIndex } from "./ingest.ts";
 import { search, formatResults } from "./search.ts";
-import { readJson, pathExists } from "./fs-utils.ts";
+import { pathExists } from "./fs-utils.ts";
 import { notionSync } from "./notion.ts";
 import { reinforceQuery, formatQueryReinforceSummary } from "./query-reinforce.ts";
 import { sanitizeRawMarkdownPaths } from "./sanitize-paths.ts";
+import { readSearchIndex } from "./search-index.ts";
 import { checkShareReadiness, formatShareCheckResult } from "./share-check.ts";
-import type { CommandName, SearchIndex } from "./types.ts";
+import type { CommandName } from "./types.ts";
 
 async function main(): Promise<void> {
   const [command, ...args] = process.argv.slice(2);
@@ -91,7 +92,7 @@ async function runSearch(args: readonly string[]): Promise<void> {
 }
 
 async function runReinforce(): Promise<void> {
-  const index = await readJson<SearchIndex>(SEARCH_INDEX_PATH);
+  const index = await readSearchIndex();
   await reinforceFromIndex(index);
   console.log("Wiki/Graph/Policy 갱신 완료");
 }
@@ -106,7 +107,7 @@ async function runReinforceQuery(args: readonly string[]): Promise<void> {
 }
 
 async function runCheck(): Promise<void> {
-  const exists = await pathExists(SEARCH_INDEX_PATH);
+  const exists = await pathExists(SEARCH_INDEX_MANIFEST_PATH) || await pathExists(SEARCH_INDEX_LEGACY_PATH);
   console.log(`검색 인덱스: ${exists ? "있음" : "없음"}`);
   console.log(`원본 루트: ${sourceRoot()}`);
   console.log(`GitHub base URL: ${githubBaseUrl() || "미설정"}`);

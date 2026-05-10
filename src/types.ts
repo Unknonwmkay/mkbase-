@@ -43,6 +43,27 @@ export interface SearchIndex {
   readonly records: readonly AuditRecord[];
 }
 
+export interface SearchIndexShard extends SearchIndex {
+  readonly shardId: string;
+}
+
+export interface SearchIndexShardSummary {
+  readonly id: string;
+  readonly path: string;
+  readonly recordCount: number;
+  readonly byteSize: number;
+  readonly firstRecordId: string;
+  readonly lastRecordId: string;
+}
+
+export interface SearchIndexManifest {
+  readonly generatedAt: string;
+  readonly sourceRoot: string;
+  readonly recordCount: number;
+  readonly shardSizeLimitBytes: number;
+  readonly shards: readonly SearchIndexShardSummary[];
+}
+
 export interface IngestOptions {
   readonly sourceRoot: string;
   readonly githubBaseUrl: string;

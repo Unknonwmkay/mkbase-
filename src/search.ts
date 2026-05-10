@@ -1,11 +1,10 @@
 import { readFile } from "node:fs/promises";
 import { isAbsolute, join } from "node:path";
-import { SEARCH_INDEX_PATH } from "./config.ts";
-import { readJson } from "./fs-utils.ts";
-import type { AuditRecord, SearchIndex, SearchOptions, SearchResult } from "./types.ts";
+import { readSearchIndex } from "./search-index.ts";
+import type { AuditRecord, SearchOptions, SearchResult } from "./types.ts";
 
 export async function search(options: SearchOptions): Promise<readonly SearchResult[]> {
-  const index = await readJson<SearchIndex>(SEARCH_INDEX_PATH);
+  const index = await readSearchIndex();
   const queryTokens = tokenize(options.query);
   const results: SearchResult[] = [];
 

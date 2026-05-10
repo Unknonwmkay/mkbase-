@@ -87,15 +87,15 @@ export function formatShareCheckResult(result: ShareCheckResult): string {
 }
 
 async function sharedFiles(): Promise<string[]> {
-  const tracked = await gitLsFiles([]);
-  if (tracked.length > 0) {
-    return tracked;
+  const gitFiles = await gitLsFiles(["--cached", "--others", "--exclude-standard"], []);
+  if (gitFiles.length > 0) {
+    return gitFiles;
   }
   return walk(".");
 }
 
 async function trackedPersonalIssues(): Promise<ShareCheckIssue[]> {
-  const tracked = await gitLsFiles([...PERSONAL_PATHS]);
+  const tracked = await gitLsFiles([], [...PERSONAL_PATHS]);
   return tracked.map((filePath) => ({
     filePath,
     reason: "개인 검색기록/주제 파일이 Git 추적 대상입니다",
@@ -103,9 +103,10 @@ async function trackedPersonalIssues(): Promise<ShareCheckIssue[]> {
   }));
 }
 
-async function gitLsFiles(paths: readonly string[]): Promise<string[]> {
+async function gitLsFiles(args: readonly string[], paths: readonly string[]): Promise<string[]> {
   try {
-    const { stdout } = await execFileAsync("git", ["ls-files", ...paths]);
+    const pathArgs = paths.length > 0 ? ["--", ...paths] : [];
+    const { stdout } = await execFileAsync("git", ["ls-files", ...args, ...pathArgs]);
     return stdout
       .split("\n")
       .map((line) => line.trim())

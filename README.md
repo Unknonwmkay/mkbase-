@@ -74,7 +74,8 @@ npm run reinforce:query -- "수의계약" -- --topic 계약_감사사례
 │   └── 감사인_사용_가이드.md
 │
 ├── 20_Meta/
-│   ├── search-index.json        # CLI 검색 인덱스
+│   ├── search-index.manifest.json
+│   ├── search-index/            # 40MB 이하로 분할된 CLI 검색 인덱스
 │   ├── Graph.json               # 사례-기관-연도-처분-키워드 연결 그래프
 │   ├── notion-catalog.csv       # 노션 업로드용 카탈로그
 │   ├── notion-catalog.json
