@@ -1,4 +1,4 @@
-import { join, relative } from "node:path";
+import { isAbsolute, join, relative } from "node:path";
 import { rm } from "node:fs/promises";
 import { findMarkdownFiles, writeJson } from "./fs-utils.ts";
 import { GRAPH_PATH, META_INDEX_PATH, NOTION_CSV_PATH, NOTION_EXPORT_PATH, POLICY_PATH, RAW_MANIFEST_PATH, SEARCH_INDEX_PATH, WIKI_DIR } from "./config.ts";
@@ -16,7 +16,7 @@ export async function ingest(options: IngestOptions): Promise<SearchIndex> {
 
   const index: SearchIndex = {
     generatedAt: new Date().toISOString(),
-    sourceRoot: options.sourceRoot,
+    sourceRoot: workspaceRelativePath(options.sourceRoot),
     recordCount: records.length,
     records,
   };
@@ -24,7 +24,7 @@ export async function ingest(options: IngestOptions): Promise<SearchIndex> {
   await writeJson(SEARCH_INDEX_PATH, index);
   await writeJson(RAW_MANIFEST_PATH, {
     generatedAt: index.generatedAt,
-    sourceRoot: options.sourceRoot,
+    sourceRoot: index.sourceRoot,
     fileCount: files.length,
     files: files.map((file) => relative(options.sourceRoot, file)),
   });
@@ -185,20 +185,20 @@ function buildSearchGuide(): string {
 
 ## 결론
 
-일반 감사인은 노션에서 메타데이터와 키워드로 먼저 찾고, 심층 분석 사용자는 CLI에서 원출처 링크와 원본 Markdown 경로를 함께 확인합니다.
+검색 방법과 검색 결과 해석은 루트의 \`README.md\`로 통합했습니다.
 
 ## 코드
 
 \`\`\`bash
 npm run search -- "개인정보보호"
-npm run search -- "일상감사" -- --institution 한국방송광고진흥공사
-npm run search -- "주의" -- --year 2024
 npm run search -- "법인카드" -- --full-text
 \`\`\`
 
 ## 상세 설명
 
-CLI 결과에는 원출처 링크와 원본 Markdown 파일 경로가 함께 표시됩니다. GitHub 백업 링크는 설정된 경우에만 표시됩니다.
+이 문서는 Wiki 안에서 기존 링크가 끊기지 않도록 남겨둔 안내문입니다.
+
+일반 검색, 본문 검색, 기관/연도/처분 필터, 검색 결과를 Wiki에 축적하는 방법은 \`README.md\`를 기준으로 확인합니다.
 `;
 }
 
@@ -247,6 +247,17 @@ function safeFileName(value: string): string {
     .replace(/[/:*?"<>|\\]/g, "_")
     .replace(/\s+/g, "_")
     .slice(0, 120) || "미상";
+}
+
+function workspaceRelativePath(path: string): string {
+  if (!isAbsolute(path)) {
+    return path;
+  }
+  const relativePath = relative(process.cwd(), path);
+  if (!relativePath.startsWith("..") && !isAbsolute(relativePath)) {
+    return relativePath;
+  }
+  return relativePath;
 }
 
 async function writeNotionExports(records: readonly AuditRecord[]): Promise<void> {

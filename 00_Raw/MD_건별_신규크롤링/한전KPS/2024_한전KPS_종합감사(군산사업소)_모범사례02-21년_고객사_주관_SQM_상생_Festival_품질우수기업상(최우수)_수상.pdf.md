@@ -8,7 +8,7 @@ plan_year: "2024"
 file_id: "11ef47ef-986a-16f6-8bab-cbbe6d4a6f5d"
 file_sn: "1"
 file_name: "모범사례02-21년 고객사 주관 SQM 상생 Festival 품질우수기업상(최우수) 수상.pdf"
-local_file: "/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한전KPS_20200101_20260331/files/11ef47ef-986a-16f6-8bab-cbbe6d4a6f5d_1.pdf"
+local_file: "crawl_runs_file_md/한전KPS_20200101_20260331/files/11ef47ef-986a-16f6-8bab-cbbe6d4a6f5d_1.pdf"
 original_file_retained: false
 record_count: 1
 ---
@@ -20,7 +20,7 @@ record_count: 1
 - 원천: 공공감사포털
 - 기관: 한전KPS
 - 업로드 파일명: 모범사례02-21년 고객사 주관 SQM 상생 Festival 품질우수기업상(최우수) 수상.pdf
-- 로컬 파일: `/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한전KPS_20200101_20260331/files/11ef47ef-986a-16f6-8bab-cbbe6d4a6f5d_1.pdf`
+- 로컬 파일: `crawl_runs_file_md/한전KPS_20200101_20260331/files/11ef47ef-986a-16f6-8bab-cbbe6d4a6f5d_1.pdf`
 - 원본 첨부 보관: 아니오 (본문 추출 후 삭제됨)
 - 파일 ID/SN: `11ef47ef-986a-16f6-8bab-cbbe6d4a6f5d / 1`
 - 생성된 md: `MD_건별_신규크롤링/한전KPS/2024_한전KPS_종합감사(군산사업소)_모범사례02-21년_고객사_주관_SQM_상생_Festival_품질우수기업상(최우수)_수상.pdf.md`

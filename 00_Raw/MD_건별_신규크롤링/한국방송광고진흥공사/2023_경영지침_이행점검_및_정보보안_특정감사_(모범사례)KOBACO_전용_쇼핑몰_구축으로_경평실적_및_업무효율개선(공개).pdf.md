@@ -8,7 +8,7 @@ plan_year: "2023"
 file_id: "11ee89c0-10ee-4238-bedd-1d76250a5072"
 file_sn: "1"
 file_name: "(모범사례)KOBACO 전용 쇼핑몰 구축으로 경평실적 및 업무효율개선(공개).pdf"
-local_file: "/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국방송광고진흥공사_20200101_20260331/files/11ee89c0-10ee-4238-bedd-1d76250a5072_1.pdf"
+local_file: "crawl_runs_file_md/한국방송광고진흥공사_20200101_20260331/files/11ee89c0-10ee-4238-bedd-1d76250a5072_1.pdf"
 original_file_retained: false
 record_count: 1
 ---
@@ -20,7 +20,7 @@ record_count: 1
 - 원천: 공공감사포털
 - 기관: 한국방송광고진흥공사
 - 업로드 파일명: (모범사례)KOBACO 전용 쇼핑몰 구축으로 경평실적 및 업무효율개선(공개).pdf
-- 로컬 파일: `/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국방송광고진흥공사_20200101_20260331/files/11ee89c0-10ee-4238-bedd-1d76250a5072_1.pdf`
+- 로컬 파일: `crawl_runs_file_md/한국방송광고진흥공사_20200101_20260331/files/11ee89c0-10ee-4238-bedd-1d76250a5072_1.pdf`
 - 원본 첨부 보관: 아니오 (본문 추출 후 삭제됨)
 - 파일 ID/SN: `11ee89c0-10ee-4238-bedd-1d76250a5072 / 1`
 - 생성된 md: `MD_건별_신규크롤링/한국방송광고진흥공사/2023_경영지침_이행점검_및_정보보안_특정감사_(모범사례)KOBACO_전용_쇼핑몰_구축으로_경평실적_및_업무효율개선(공개).pdf.md`

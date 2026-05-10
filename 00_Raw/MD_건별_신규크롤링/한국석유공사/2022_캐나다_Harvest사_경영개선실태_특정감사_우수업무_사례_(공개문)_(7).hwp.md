@@ -8,7 +8,7 @@ plan_year: "2022"
 file_id: "arvx1110-2310-ghnf-0106-1mdy97970wyk"
 file_sn: "1"
 file_name: "우수업무 사례 (공개문) (7).hwp"
-local_file: "/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국석유공사_20200101_20260331/files/arvx1110-2310-ghnf-0106-1mdy97970wyk_1.hwp"
+local_file: "crawl_runs_file_md/한국석유공사_20200101_20260331/files/arvx1110-2310-ghnf-0106-1mdy97970wyk_1.hwp"
 original_file_retained: false
 record_count: 1
 ---
@@ -20,7 +20,7 @@ record_count: 1
 - 원천: 공공감사포털
 - 기관: 한국석유공사
 - 업로드 파일명: 우수업무 사례 (공개문) (7).hwp
-- 로컬 파일: `/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국석유공사_20200101_20260331/files/arvx1110-2310-ghnf-0106-1mdy97970wyk_1.hwp`
+- 로컬 파일: `crawl_runs_file_md/한국석유공사_20200101_20260331/files/arvx1110-2310-ghnf-0106-1mdy97970wyk_1.hwp`
 - 원본 첨부 보관: 아니오 (본문 추출 후 삭제됨)
 - 파일 ID/SN: `arvx1110-2310-ghnf-0106-1mdy97970wyk / 1`
 - 생성된 md: `MD_건별_신규크롤링/한국석유공사/2022_캐나다_Harvest사_경영개선실태_특정감사_우수업무_사례_(공개문)_(7).hwp.md`

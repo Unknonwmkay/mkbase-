@@ -8,7 +8,7 @@ plan_year: "2024"
 file_id: "11ef4033-889a-ca4e-b2b5-09a218687066"
 file_sn: "1"
 file_name: "경영지원처&ICT운영처 종합감사 - 우수사례5 전치수.pdf"
-local_file: "/Volumes/P31 2TB/타사 감사사례/한국전력공사/crawl_runs_file_md/한국전력공사_20200101_20260331/files/11ef4033-889a-ca4e-b2b5-09a218687066_1.pdf"
+local_file: "한국전력공사/crawl_runs_file_md/한국전력공사_20200101_20260331/files/11ef4033-889a-ca4e-b2b5-09a218687066_1.pdf"
 record_count: 1
 ---
 
@@ -19,7 +19,7 @@ record_count: 1
 - 원천: 공공감사포털
 - 기관: 한국전력공사
 - 업로드 파일명: 경영지원처&ICT운영처 종합감사 - 우수사례5 전치수.pdf
-- 로컬 파일: `/Volumes/P31 2TB/타사 감사사례/한국전력공사/crawl_runs_file_md/한국전력공사_20200101_20260331/files/11ef4033-889a-ca4e-b2b5-09a218687066_1.pdf`
+- 로컬 파일: `한국전력공사/crawl_runs_file_md/한국전력공사_20200101_20260331/files/11ef4033-889a-ca4e-b2b5-09a218687066_1.pdf`
 - 파일 ID/SN: `11ef4033-889a-ca4e-b2b5-09a218687066 / 1`
 - 생성된 md: `한국전력공사/MD_건별_신규크롤링/한국전력공사/2024_경영지원처_ICT운영처_종합감사_경영지원처&ICT운영처_종합감사_-_우수사례5_전치수.pdf.md`
 

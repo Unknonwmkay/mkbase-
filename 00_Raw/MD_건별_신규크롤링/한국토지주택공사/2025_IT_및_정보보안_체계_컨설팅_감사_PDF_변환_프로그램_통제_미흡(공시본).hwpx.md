@@ -8,7 +8,7 @@ plan_year: "2025"
 file_id: "11f088a3-5956-9b1e-9e8f-2d9fcb24ff93"
 file_sn: "1"
 file_name: "PDF 변환 프로그램 통제 미흡(공시본).hwpx"
-local_file: "/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국토지주택공사_20200101_20260331/files/11f088a3-5956-9b1e-9e8f-2d9fcb24ff93_1.hwpx"
+local_file: "crawl_runs_file_md/한국토지주택공사_20200101_20260331/files/11f088a3-5956-9b1e-9e8f-2d9fcb24ff93_1.hwpx"
 original_file_retained: false
 record_count: 1
 ---
@@ -20,7 +20,7 @@ record_count: 1
 - 원천: 공공감사포털
 - 기관: 한국토지주택공사
 - 업로드 파일명: PDF 변환 프로그램 통제 미흡(공시본).hwpx
-- 로컬 파일: `/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국토지주택공사_20200101_20260331/files/11f088a3-5956-9b1e-9e8f-2d9fcb24ff93_1.hwpx`
+- 로컬 파일: `crawl_runs_file_md/한국토지주택공사_20200101_20260331/files/11f088a3-5956-9b1e-9e8f-2d9fcb24ff93_1.hwpx`
 - 원본 첨부 보관: 아니오 (본문 추출 후 삭제됨)
 - 파일 ID/SN: `11f088a3-5956-9b1e-9e8f-2d9fcb24ff93 / 1`
 - 생성된 md: `MD_건별_신규크롤링/한국토지주택공사/2025_IT_및_정보보안_체계_컨설팅_감사_PDF_변환_프로그램_통제_미흡(공시본).hwpx.md`

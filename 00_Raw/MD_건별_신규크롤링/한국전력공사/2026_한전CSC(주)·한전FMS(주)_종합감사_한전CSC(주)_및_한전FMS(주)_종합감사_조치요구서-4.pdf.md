@@ -8,7 +8,7 @@ plan_year: "2026"
 file_id: "11f13fa4-e3d0-4699-b365-e5eef2bd570c"
 file_sn: "1"
 file_name: "한전CSC(주) 및 한전FMS(주) 종합감사 조치요구서-4.pdf"
-local_file: "/Volumes/P31 2TB/타사 감사사례/한국전력공사/crawl_runs_file_md/한국전력공사_20200101_20260331/files/11f13fa4-e3d0-4699-b365-e5eef2bd570c_1.pdf"
+local_file: "한국전력공사/crawl_runs_file_md/한국전력공사_20200101_20260331/files/11f13fa4-e3d0-4699-b365-e5eef2bd570c_1.pdf"
 record_count: 1
 ---
 
@@ -19,7 +19,7 @@ record_count: 1
 - 원천: 공공감사포털
 - 기관: 한국전력공사
 - 업로드 파일명: 한전CSC(주) 및 한전FMS(주) 종합감사 조치요구서-4.pdf
-- 로컬 파일: `/Volumes/P31 2TB/타사 감사사례/한국전력공사/crawl_runs_file_md/한국전력공사_20200101_20260331/files/11f13fa4-e3d0-4699-b365-e5eef2bd570c_1.pdf`
+- 로컬 파일: `한국전력공사/crawl_runs_file_md/한국전력공사_20200101_20260331/files/11f13fa4-e3d0-4699-b365-e5eef2bd570c_1.pdf`
 - 파일 ID/SN: `11f13fa4-e3d0-4699-b365-e5eef2bd570c / 1`
 - 생성된 md: `한국전력공사/MD_건별_신규크롤링/한국전력공사/2026_한전CSC(주)·한전FMS(주)_종합감사_한전CSC(주)_및_한전FMS(주)_종합감사_조치요구서-4.pdf.md`
 

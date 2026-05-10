@@ -8,7 +8,7 @@ plan_year: "2024"
 file_id: "11efcc00-2f88-b7c7-b1a9-73b19dee1a43"
 file_sn: "1"
 file_name: "(알리오)컨설팅감사(ESG경영) 감사보고서_공시용.pdf"
-local_file: "/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/강원랜드_20200101_20260331/files/11efcc00-2f88-b7c7-b1a9-73b19dee1a43_1.pdf"
+local_file: "crawl_runs_file_md/강원랜드_20200101_20260331/files/11efcc00-2f88-b7c7-b1a9-73b19dee1a43_1.pdf"
 record_count: 1
 ---
 
@@ -19,7 +19,7 @@ record_count: 1
 - 원천: 공공감사포털
 - 기관: 강원랜드
 - 업로드 파일명: (알리오)컨설팅감사(ESG경영) 감사보고서_공시용.pdf
-- 로컬 파일: `/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/강원랜드_20200101_20260331/files/11efcc00-2f88-b7c7-b1a9-73b19dee1a43_1.pdf`
+- 로컬 파일: `crawl_runs_file_md/강원랜드_20200101_20260331/files/11efcc00-2f88-b7c7-b1a9-73b19dee1a43_1.pdf`
 - 파일 ID/SN: `11efcc00-2f88-b7c7-b1a9-73b19dee1a43 / 1`
 - 생성된 md: `MD_건별_신규크롤링/강원랜드/2024_ESG_경영_(알리오)컨설팅감사(ESG경영)_감사보고서_공시용.pdf_3.md`
 

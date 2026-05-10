@@ -11,6 +11,8 @@
     "reinforce:query": "node --experimental-strip-types src/cli.ts reinforce:query",
     "notion:sync": "node --experimental-strip-types src/cli.ts notion:sync",
     "check": "node --experimental-strip-types src/cli.ts check",
+    "check:share": "node --experimental-strip-types src/cli.ts check:share",
+    "sanitize:paths": "node --experimental-strip-types src/cli.ts sanitize:paths",
     "typecheck": "tsc --noEmit",
     "test": "node --experimental-strip-types --test test/*.test.ts"
   },

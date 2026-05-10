@@ -8,7 +8,7 @@ plan_year: "2023"
 file_id: "uxtf1110-2304-3ktj-2432-sxgu9505onax"
 file_sn: "1"
 file_name: "조치요구서_사업관리팀_Libor 이자율 대체 벤치마킹 이율 확정 필요.hwp"
-local_file: "/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국광해광업공단_20200101_20260331/files/uxtf1110-2304-3ktj-2432-sxgu9505onax_1.hwp"
+local_file: "crawl_runs_file_md/한국광해광업공단_20200101_20260331/files/uxtf1110-2304-3ktj-2432-sxgu9505onax_1.hwp"
 original_file_retained: false
 record_count: 1
 ---
@@ -20,7 +20,7 @@ record_count: 1
 - 원천: 공공감사포털
 - 기관: 한국광해광업공단
 - 업로드 파일명: 조치요구서_사업관리팀_Libor 이자율 대체 벤치마킹 이율 확정 필요.hwp
-- 로컬 파일: `/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국광해광업공단_20200101_20260331/files/uxtf1110-2304-3ktj-2432-sxgu9505onax_1.hwp`
+- 로컬 파일: `crawl_runs_file_md/한국광해광업공단_20200101_20260331/files/uxtf1110-2304-3ktj-2432-sxgu9505onax_1.hwp`
 - 원본 첨부 보관: 아니오 (본문 추출 후 삭제됨)
 - 파일 ID/SN: `uxtf1110-2304-3ktj-2432-sxgu9505onax / 1`
 - 생성된 md: `MD_건별_신규크롤링/한국광해광업공단/2023_핵심광물대응처_및_암바토비사업처_종합감사_조치요구서_사업관리팀_Libor_이자율_대체_벤치마킹_이율_확정_필요.hwp.md`

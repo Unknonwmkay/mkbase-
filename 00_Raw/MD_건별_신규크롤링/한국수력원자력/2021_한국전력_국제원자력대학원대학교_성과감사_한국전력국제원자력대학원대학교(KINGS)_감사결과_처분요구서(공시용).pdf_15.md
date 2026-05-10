@@ -8,7 +8,7 @@ plan_year: "2021"
 file_id: "w0a51110-2317-w93q-5171-r4wf6723wto3"
 file_sn: "1"
 file_name: "한국전력국제원자력대학원대학교(KINGS) 감사결과 처분요구서(공시용).pdf"
-local_file: "/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국수력원자력_20200101_20260331/files/w0a51110-2317-w93q-5171-r4wf6723wto3_1.pdf"
+local_file: "crawl_runs_file_md/한국수력원자력_20200101_20260331/files/w0a51110-2317-w93q-5171-r4wf6723wto3_1.pdf"
 original_file_retained: false
 record_count: 1
 ---
@@ -20,7 +20,7 @@ record_count: 1
 - 원천: 공공감사포털
 - 기관: 한국수력원자력
 - 업로드 파일명: 한국전력국제원자력대학원대학교(KINGS) 감사결과 처분요구서(공시용).pdf
-- 로컬 파일: `/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국수력원자력_20200101_20260331/files/w0a51110-2317-w93q-5171-r4wf6723wto3_1.pdf`
+- 로컬 파일: `crawl_runs_file_md/한국수력원자력_20200101_20260331/files/w0a51110-2317-w93q-5171-r4wf6723wto3_1.pdf`
 - 원본 첨부 보관: 아니오 (본문 추출 후 삭제됨)
 - 파일 ID/SN: `w0a51110-2317-w93q-5171-r4wf6723wto3 / 1`
 - 생성된 md: `MD_건별_신규크롤링/한국수력원자력/2021_한국전력_국제원자력대학원대학교_성과감사_한국전력국제원자력대학원대학교(KINGS)_감사결과_처분요구서(공시용).pdf_15.md`

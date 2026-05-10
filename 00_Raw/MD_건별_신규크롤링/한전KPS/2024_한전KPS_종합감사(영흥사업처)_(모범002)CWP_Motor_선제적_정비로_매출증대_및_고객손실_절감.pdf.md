@@ -8,7 +8,7 @@ plan_year: "2024"
 file_id: "11ef061c-b5b0-5dbd-9384-af8977c8c718"
 file_sn: "1"
 file_name: "(모범002)CWP Motor 선제적 정비로 매출증대 및 고객손실 절감.pdf"
-local_file: "/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한전KPS_20200101_20260331/files/11ef061c-b5b0-5dbd-9384-af8977c8c718_1.pdf"
+local_file: "crawl_runs_file_md/한전KPS_20200101_20260331/files/11ef061c-b5b0-5dbd-9384-af8977c8c718_1.pdf"
 original_file_retained: false
 record_count: 1
 ---
@@ -20,7 +20,7 @@ record_count: 1
 - 원천: 공공감사포털
 - 기관: 한전KPS
 - 업로드 파일명: (모범002)CWP Motor 선제적 정비로 매출증대 및 고객손실 절감.pdf
-- 로컬 파일: `/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한전KPS_20200101_20260331/files/11ef061c-b5b0-5dbd-9384-af8977c8c718_1.pdf`
+- 로컬 파일: `crawl_runs_file_md/한전KPS_20200101_20260331/files/11ef061c-b5b0-5dbd-9384-af8977c8c718_1.pdf`
 - 원본 첨부 보관: 아니오 (본문 추출 후 삭제됨)
 - 파일 ID/SN: `11ef061c-b5b0-5dbd-9384-af8977c8c718 / 1`
 - 생성된 md: `MD_건별_신규크롤링/한전KPS/2024_한전KPS_종합감사(영흥사업처)_(모범002)CWP_Motor_선제적_정비로_매출증대_및_고객손실_절감.pdf.md`

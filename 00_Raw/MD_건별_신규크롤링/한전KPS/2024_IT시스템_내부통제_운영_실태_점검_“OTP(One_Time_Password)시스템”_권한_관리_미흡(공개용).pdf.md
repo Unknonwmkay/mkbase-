@@ -8,7 +8,7 @@ plan_year: "2024"
 file_id: "11efc698-3bb2-1592-b1a9-a948447bd7ff"
 file_sn: "1"
 file_name: "“OTP(One Time Password)시스템” 권한 관리 미흡(공개용).pdf"
-local_file: "/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한전KPS_20200101_20260331/files/11efc698-3bb2-1592-b1a9-a948447bd7ff_1.pdf"
+local_file: "crawl_runs_file_md/한전KPS_20200101_20260331/files/11efc698-3bb2-1592-b1a9-a948447bd7ff_1.pdf"
 original_file_retained: false
 record_count: 1
 ---
@@ -20,7 +20,7 @@ record_count: 1
 - 원천: 공공감사포털
 - 기관: 한전KPS
 - 업로드 파일명: “OTP(One Time Password)시스템” 권한 관리 미흡(공개용).pdf
-- 로컬 파일: `/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한전KPS_20200101_20260331/files/11efc698-3bb2-1592-b1a9-a948447bd7ff_1.pdf`
+- 로컬 파일: `crawl_runs_file_md/한전KPS_20200101_20260331/files/11efc698-3bb2-1592-b1a9-a948447bd7ff_1.pdf`
 - 원본 첨부 보관: 아니오 (본문 추출 후 삭제됨)
 - 파일 ID/SN: `11efc698-3bb2-1592-b1a9-a948447bd7ff / 1`
 - 생성된 md: `MD_건별_신규크롤링/한전KPS/2024_IT시스템_내부통제_운영_실태_점검_“OTP(One_Time_Password)시스템”_권한_관리_미흡(공개용).pdf.md`

@@ -4,6 +4,8 @@ import { search, formatResults } from "./search.ts";
 import { readJson, pathExists } from "./fs-utils.ts";
 import { notionSync } from "./notion.ts";
 import { reinforceQuery, formatQueryReinforceSummary } from "./query-reinforce.ts";
+import { sanitizeRawMarkdownPaths } from "./sanitize-paths.ts";
+import { checkShareReadiness, formatShareCheckResult } from "./share-check.ts";
 import type { CommandName, SearchIndex } from "./types.ts";
 
 async function main(): Promise<void> {
@@ -26,6 +28,12 @@ async function main(): Promise<void> {
       return;
     case "check":
       await runCheck();
+      return;
+    case "check:share":
+      await runShareCheck();
+      return;
+    case "sanitize:paths":
+      await runSanitizePaths();
       return;
     default:
       printHelp();
@@ -104,6 +112,19 @@ async function runCheck(): Promise<void> {
   console.log(`GitHub base URL: ${githubBaseUrl() || "미설정"}`);
 }
 
+async function runShareCheck(): Promise<void> {
+  const result = await checkShareReadiness();
+  console.log(formatShareCheckResult(result));
+  if (result.issues.length > 0) {
+    process.exitCode = 1;
+  }
+}
+
+async function runSanitizePaths(): Promise<void> {
+  const summary = await sanitizeRawMarkdownPaths(sourceRoot());
+  console.log(`Raw Markdown 경로 정리 완료: ${summary.changedFiles}/${summary.scannedFiles}개 파일 변경`);
+}
+
 function printHelp(): void {
   console.log(`감사사례 지식베이스 CLI
 
@@ -115,6 +136,8 @@ function printHelp(): void {
   npm run reinforce:query -- "검색어" [--topic IT_감사사례] [--min-score 10]
   npm run notion:sync
   npm run check
+  npm run check:share
+  npm run sanitize:paths
 `);
 }
 

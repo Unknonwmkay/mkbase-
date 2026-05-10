@@ -8,7 +8,7 @@ plan_year: "2020"
 file_id: "sg591110-2329-nb7i-1022-0f2b4166hvy9"
 file_sn: "1"
 file_name: "원유 입출하 배관 Tie-in공법 변경(공시용).pdf"
-local_file: "/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국석유공사_20200101_20260331/files/sg591110-2329-nb7i-1022-0f2b4166hvy9_1.pdf"
+local_file: "crawl_runs_file_md/한국석유공사_20200101_20260331/files/sg591110-2329-nb7i-1022-0f2b4166hvy9_1.pdf"
 original_file_retained: false
 record_count: 1
 ---
@@ -20,7 +20,7 @@ record_count: 1
 - 원천: 공공감사포털
 - 기관: 한국석유공사
 - 업로드 파일명: 원유 입출하 배관 Tie-in공법 변경(공시용).pdf
-- 로컬 파일: `/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국석유공사_20200101_20260331/files/sg591110-2329-nb7i-1022-0f2b4166hvy9_1.pdf`
+- 로컬 파일: `crawl_runs_file_md/한국석유공사_20200101_20260331/files/sg591110-2329-nb7i-1022-0f2b4166hvy9_1.pdf`
 - 원본 첨부 보관: 아니오 (본문 추출 후 삭제됨)
 - 파일 ID/SN: `sg591110-2329-nb7i-1022-0f2b4166hvy9 / 1`
 - 생성된 md: `MD_건별_신규크롤링/한국석유공사/2020_비축시설처(울산건설출장소_포함)_종합감사_원유_입출하_배관_Tie-in공법_변경(공시용).pdf.md`

@@ -8,7 +8,7 @@ plan_year: "2021"
 file_id: "5ykk1110-2321-qfoq-1084-hqu41485q0dx"
 file_sn: "1"
 file_name: "2 비대면 학습과 소통활성화를 위한 EX-tube 교육 실시.hwp"
-local_file: "/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국도로공사_20200101_20260331/files/5ykk1110-2321-qfoq-1084-hqu41485q0dx_1.hwp"
+local_file: "crawl_runs_file_md/한국도로공사_20200101_20260331/files/5ykk1110-2321-qfoq-1084-hqu41485q0dx_1.hwp"
 original_file_retained: false
 record_count: 1
 ---
@@ -20,7 +20,7 @@ record_count: 1
 - 원천: 공공감사포털
 - 기관: 한국도로공사
 - 업로드 파일명: 2 비대면 학습과 소통활성화를 위한 EX-tube 교육 실시.hwp
-- 로컬 파일: `/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국도로공사_20200101_20260331/files/5ykk1110-2321-qfoq-1084-hqu41485q0dx_1.hwp`
+- 로컬 파일: `crawl_runs_file_md/한국도로공사_20200101_20260331/files/5ykk1110-2321-qfoq-1084-hqu41485q0dx_1.hwp`
 - 원본 첨부 보관: 아니오 (본문 추출 후 삭제됨)
 - 파일 ID/SN: `5ykk1110-2321-qfoq-1084-hqu41485q0dx / 1`
 - 생성된 md: `MD_건별_신규크롤링/한국도로공사/2021_직할기관_종합감사_2_비대면_학습과_소통활성화를_위한_EX-tube_교육_실시.hwp.md`

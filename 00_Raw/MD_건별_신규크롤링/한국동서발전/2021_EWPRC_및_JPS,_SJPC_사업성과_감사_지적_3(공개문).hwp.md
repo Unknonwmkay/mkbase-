@@ -8,7 +8,7 @@ plan_year: "2021"
 file_id: "6ge61110-2318-7sgl-3340-wwa34229wzsy"
 file_sn: "1"
 file_name: "지적 3(공개문).hwp"
-local_file: "/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국동서발전_20200101_20260331/files/6ge61110-2318-7sgl-3340-wwa34229wzsy_1.hwp"
+local_file: "crawl_runs_file_md/한국동서발전_20200101_20260331/files/6ge61110-2318-7sgl-3340-wwa34229wzsy_1.hwp"
 original_file_retained: false
 record_count: 1
 ---
@@ -20,7 +20,7 @@ record_count: 1
 - 원천: 공공감사포털
 - 기관: 한국동서발전
 - 업로드 파일명: 지적 3(공개문).hwp
-- 로컬 파일: `/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국동서발전_20200101_20260331/files/6ge61110-2318-7sgl-3340-wwa34229wzsy_1.hwp`
+- 로컬 파일: `crawl_runs_file_md/한국동서발전_20200101_20260331/files/6ge61110-2318-7sgl-3340-wwa34229wzsy_1.hwp`
 - 원본 첨부 보관: 아니오 (본문 추출 후 삭제됨)
 - 파일 ID/SN: `6ge61110-2318-7sgl-3340-wwa34229wzsy / 1`
 - 생성된 md: `MD_건별_신규크롤링/한국동서발전/2021_EWPRC_및_JPS,_SJPC_사업성과_감사_지적_3(공개문).hwp.md`

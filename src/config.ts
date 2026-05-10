@@ -7,9 +7,6 @@ export const META_DIR = "20_Meta";
 
 export const RAW_MARKDOWN_DIR = join(RAW_DIR, "MD_건별_신규크롤링");
 
-const EXTERNAL_SOURCE_ROOT =
-  "/Volumes/P31 2TB/타사 감사사례/MD_건별_신규크롤링";
-
 export const SEARCH_INDEX_PATH = join(META_DIR, "search-index.json");
 export const GRAPH_PATH = join(META_DIR, "Graph.json");
 export const META_INDEX_PATH = join(META_DIR, "Index.md");
@@ -27,7 +24,7 @@ export function sourceRoot(): string {
   if (existsSync(RAW_MARKDOWN_DIR)) {
     return resolve(RAW_MARKDOWN_DIR);
   }
-  return EXTERNAL_SOURCE_ROOT;
+  return resolve(RAW_MARKDOWN_DIR);
 }
 
 export function githubBaseUrl(): string {

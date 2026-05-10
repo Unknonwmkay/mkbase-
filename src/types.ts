@@ -4,7 +4,9 @@ export type CommandName =
   | "reinforce"
   | "reinforce:query"
   | "notion:sync"
-  | "check";
+  | "check"
+  | "check:share"
+  | "sanitize:paths";
 
 export type FrontmatterValue = string | number | boolean | null;
 

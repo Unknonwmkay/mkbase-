@@ -8,7 +8,7 @@ plan_year: "2025"
 file_id: "11f07c1b-41e8-001b-995c-2d3f3660e4d8"
 file_sn: "2"
 file_name: "(16) K-water GPT 활용도 제고(공감)F.pdf"
-local_file: "/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국수자원공사_20200101_20260331/files/11f07c1b-41e8-001b-995c-2d3f3660e4d8_2.pdf"
+local_file: "crawl_runs_file_md/한국수자원공사_20200101_20260331/files/11f07c1b-41e8-001b-995c-2d3f3660e4d8_2.pdf"
 original_file_retained: false
 record_count: 1
 ---
@@ -20,7 +20,7 @@ record_count: 1
 - 원천: 공공감사포털
 - 기관: 한국수자원공사
 - 업로드 파일명: (16) K-water GPT 활용도 제고(공감)F.pdf
-- 로컬 파일: `/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국수자원공사_20200101_20260331/files/11f07c1b-41e8-001b-995c-2d3f3660e4d8_2.pdf`
+- 로컬 파일: `crawl_runs_file_md/한국수자원공사_20200101_20260331/files/11f07c1b-41e8-001b-995c-2d3f3660e4d8_2.pdf`
 - 원본 첨부 보관: 아니오 (본문 추출 후 삭제됨)
 - 파일 ID/SN: `11f07c1b-41e8-001b-995c-2d3f3660e4d8 / 2`
 - 생성된 md: `MD_건별_신규크롤링/한국수자원공사/2025_DT·AI_등_디지털_전환_추진실태_성과감사(2)_(16)_K-water_GPT_활용도_제고(공감)F.pdf.md`

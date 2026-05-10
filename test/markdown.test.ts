@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { parseFrontmatter, extractKeywords } from "../src/markdown.ts";
+import { sanitizeMarkdownPathContent } from "../src/sanitize-paths.ts";
 
 test("front matter를 단순 YAML 형태로 파싱한다", () => {
   const parsed = parseFrontmatter(`---
@@ -41,4 +42,17 @@ test("검색용 키워드를 중복 없이 추출한다", () => {
 
   assert.ok(keywords.includes("인장관리"));
   assert.ok(keywords.includes("한국방송광고진흥공사"));
+});
+
+test("Raw Markdown의 로컬 절대경로를 공유 가능한 상대경로로 정리한다", () => {
+  const privatePath = "/Volumes" + "/P31 2TB/타사 감사사례/crawl_runs_file_md/기관/files/a.pdf";
+  const sanitized = sanitizeMarkdownPathContent(`---
+local_file: "${privatePath}"
+---
+- 로컬 파일: \`${privatePath}\`
+`);
+
+  assert.match(sanitized, /local_file: "crawl_runs_file_md\/기관\/files\/a\.pdf"/);
+  assert.match(sanitized, /- 로컬 파일: `crawl_runs_file_md\/기관\/files\/a\.pdf`/);
+  assert.doesNotMatch(sanitized, /\/Volumes\/P31/);
 });

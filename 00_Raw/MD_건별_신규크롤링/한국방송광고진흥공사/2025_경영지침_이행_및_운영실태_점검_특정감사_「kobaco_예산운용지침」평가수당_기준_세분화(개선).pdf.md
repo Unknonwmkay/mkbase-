@@ -8,7 +8,7 @@ plan_year: "2025"
 file_id: "11f0c516-8226-5d8e-ac5c-eddef93bba66"
 file_sn: "1"
 file_name: "「kobaco 예산운용지침」평가수당 기준 세분화(개선).pdf"
-local_file: "/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국방송광고진흥공사_20200101_20260331/files/11f0c516-8226-5d8e-ac5c-eddef93bba66_1.pdf"
+local_file: "crawl_runs_file_md/한국방송광고진흥공사_20200101_20260331/files/11f0c516-8226-5d8e-ac5c-eddef93bba66_1.pdf"
 original_file_retained: false
 record_count: 1
 ---
@@ -20,7 +20,7 @@ record_count: 1
 - 원천: 공공감사포털
 - 기관: 한국방송광고진흥공사
 - 업로드 파일명: 「kobaco 예산운용지침」평가수당 기준 세분화(개선).pdf
-- 로컬 파일: `/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국방송광고진흥공사_20200101_20260331/files/11f0c516-8226-5d8e-ac5c-eddef93bba66_1.pdf`
+- 로컬 파일: `crawl_runs_file_md/한국방송광고진흥공사_20200101_20260331/files/11f0c516-8226-5d8e-ac5c-eddef93bba66_1.pdf`
 - 원본 첨부 보관: 아니오 (본문 추출 후 삭제됨)
 - 파일 ID/SN: `11f0c516-8226-5d8e-ac5c-eddef93bba66 / 1`
 - 생성된 md: `MD_건별_신규크롤링/한국방송광고진흥공사/2025_경영지침_이행_및_운영실태_점검_특정감사_「kobaco_예산운용지침」평가수당_기준_세분화(개선).pdf.md`

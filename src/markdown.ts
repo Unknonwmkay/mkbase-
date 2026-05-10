@@ -45,7 +45,8 @@ export async function parseAuditMarkdown(path: string, sourceRoot: string, githu
   const issueTitle = extractIssueTitle(markdown);
   const sourceUrl = extractSourceUrl(markdown);
   const fileName = fieldAsString(frontmatter, "file_name") || extractBullet(markdown, "업로드 파일명") || basename(path);
-  const githubUrl = githubFileUrl(githubBaseUrl, repositoryRelativePath(path, relativePath));
+  const repositoryPath = repositoryRelativePath(path, relativePath);
+  const githubUrl = githubFileUrl(githubBaseUrl, repositoryPath);
   const baseRecord = {
     id: stableId(relativePath),
     title,
@@ -58,7 +59,7 @@ export async function parseAuditMarkdown(path: string, sourceRoot: string, githu
     issueTitle,
     sourceUrl,
     githubUrl,
-    markdownPath: path,
+    markdownPath: repositoryPath,
     relativePath,
     fileName,
     localDeepSearchGuide: `로컬 전문 검색: npm run search -- "${title}"`,

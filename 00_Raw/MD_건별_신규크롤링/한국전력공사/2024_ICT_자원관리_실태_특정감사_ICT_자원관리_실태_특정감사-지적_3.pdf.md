@@ -8,7 +8,7 @@ plan_year: "2024"
 file_id: "11ef7ae1-181a-bb16-80cc-25446817fc36"
 file_sn: "1"
 file_name: "ICT 자원관리 실태 특정감사-지적 3.pdf"
-local_file: "/Volumes/P31 2TB/타사 감사사례/한국전력공사/crawl_runs_file_md/한국전력공사_20200101_20260331/files/11ef7ae1-181a-bb16-80cc-25446817fc36_1.pdf"
+local_file: "한국전력공사/crawl_runs_file_md/한국전력공사_20200101_20260331/files/11ef7ae1-181a-bb16-80cc-25446817fc36_1.pdf"
 record_count: 1
 ---
 
@@ -19,7 +19,7 @@ record_count: 1
 - 원천: 공공감사포털
 - 기관: 한국전력공사
 - 업로드 파일명: ICT 자원관리 실태 특정감사-지적 3.pdf
-- 로컬 파일: `/Volumes/P31 2TB/타사 감사사례/한국전력공사/crawl_runs_file_md/한국전력공사_20200101_20260331/files/11ef7ae1-181a-bb16-80cc-25446817fc36_1.pdf`
+- 로컬 파일: `한국전력공사/crawl_runs_file_md/한국전력공사_20200101_20260331/files/11ef7ae1-181a-bb16-80cc-25446817fc36_1.pdf`
 - 파일 ID/SN: `11ef7ae1-181a-bb16-80cc-25446817fc36 / 1`
 - 생성된 md: `한국전력공사/MD_건별_신규크롤링/한국전력공사/2024_ICT_자원관리_실태_특정감사_ICT_자원관리_실태_특정감사-지적_3.pdf.md`
 

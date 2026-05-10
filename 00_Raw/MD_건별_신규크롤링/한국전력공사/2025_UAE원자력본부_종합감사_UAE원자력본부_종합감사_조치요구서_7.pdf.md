@@ -8,7 +8,7 @@ plan_year: "2025"
 file_id: "11f11b54-a912-cc0d-a5ee-8f322391cdeb"
 file_sn: "1"
 file_name: "UAE원자력본부 종합감사 조치요구서_7.pdf"
-local_file: "/Volumes/P31 2TB/타사 감사사례/한국전력공사/crawl_runs_file_md/한국전력공사_20200101_20260331/files/11f11b54-a912-cc0d-a5ee-8f322391cdeb_1.pdf"
+local_file: "한국전력공사/crawl_runs_file_md/한국전력공사_20200101_20260331/files/11f11b54-a912-cc0d-a5ee-8f322391cdeb_1.pdf"
 record_count: 1
 ---
 
@@ -19,7 +19,7 @@ record_count: 1
 - 원천: 공공감사포털
 - 기관: 한국전력공사
 - 업로드 파일명: UAE원자력본부 종합감사 조치요구서_7.pdf
-- 로컬 파일: `/Volumes/P31 2TB/타사 감사사례/한국전력공사/crawl_runs_file_md/한국전력공사_20200101_20260331/files/11f11b54-a912-cc0d-a5ee-8f322391cdeb_1.pdf`
+- 로컬 파일: `한국전력공사/crawl_runs_file_md/한국전력공사_20200101_20260331/files/11f11b54-a912-cc0d-a5ee-8f322391cdeb_1.pdf`
 - 파일 ID/SN: `11f11b54-a912-cc0d-a5ee-8f322391cdeb / 1`
 - 생성된 md: `한국전력공사/MD_건별_신규크롤링/한국전력공사/2025_UAE원자력본부_종합감사_UAE원자력본부_종합감사_조치요구서_7.pdf.md`
 

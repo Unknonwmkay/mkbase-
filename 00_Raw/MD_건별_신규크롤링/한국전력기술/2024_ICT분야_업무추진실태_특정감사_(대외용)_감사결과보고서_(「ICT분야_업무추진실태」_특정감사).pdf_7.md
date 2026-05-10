@@ -8,7 +8,7 @@ plan_year: "2024"
 file_id: "11efa19b-1060-8bae-a39d-e7e52f0019e8"
 file_sn: "1"
 file_name: "(대외용) 감사결과보고서 (「ICT분야 업무추진실태」 특정감사).pdf"
-local_file: "/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국전력기술_20200101_20260331/files/11efa19b-1060-8bae-a39d-e7e52f0019e8_1.pdf"
+local_file: "crawl_runs_file_md/한국전력기술_20200101_20260331/files/11efa19b-1060-8bae-a39d-e7e52f0019e8_1.pdf"
 original_file_retained: false
 record_count: 1
 ---
@@ -20,7 +20,7 @@ record_count: 1
 - 원천: 공공감사포털
 - 기관: 한국전력기술
 - 업로드 파일명: (대외용) 감사결과보고서 (「ICT분야 업무추진실태」 특정감사).pdf
-- 로컬 파일: `/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국전력기술_20200101_20260331/files/11efa19b-1060-8bae-a39d-e7e52f0019e8_1.pdf`
+- 로컬 파일: `crawl_runs_file_md/한국전력기술_20200101_20260331/files/11efa19b-1060-8bae-a39d-e7e52f0019e8_1.pdf`
 - 원본 첨부 보관: 아니오 (본문 추출 후 삭제됨)
 - 파일 ID/SN: `11efa19b-1060-8bae-a39d-e7e52f0019e8 / 1`
 - 생성된 md: `MD_건별_신규크롤링/한국전력기술/2024_ICT분야_업무추진실태_특정감사_(대외용)_감사결과보고서_(「ICT분야_업무추진실태」_특정감사).pdf_7.md`

@@ -8,7 +8,7 @@ plan_year: "2025"
 file_id: "11f0c5df-0cc3-25a2-b154-c57d96a1a8c4"
 file_sn: "1"
 file_name: "공개_모범_001_기기사랑 Clean Day 활동계획 수립 및 시행.pdf"
-local_file: "/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한전KPS_20200101_20260331/files/11f0c5df-0cc3-25a2-b154-c57d96a1a8c4_1.pdf"
+local_file: "crawl_runs_file_md/한전KPS_20200101_20260331/files/11f0c5df-0cc3-25a2-b154-c57d96a1a8c4_1.pdf"
 original_file_retained: false
 record_count: 1
 ---
@@ -20,7 +20,7 @@ record_count: 1
 - 원천: 공공감사포털
 - 기관: 한전KPS
 - 업로드 파일명: 공개_모범_001_기기사랑 Clean Day 활동계획 수립 및 시행.pdf
-- 로컬 파일: `/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한전KPS_20200101_20260331/files/11f0c5df-0cc3-25a2-b154-c57d96a1a8c4_1.pdf`
+- 로컬 파일: `crawl_runs_file_md/한전KPS_20200101_20260331/files/11f0c5df-0cc3-25a2-b154-c57d96a1a8c4_1.pdf`
 - 원본 첨부 보관: 아니오 (본문 추출 후 삭제됨)
 - 파일 ID/SN: `11f0c5df-0cc3-25a2-b154-c57d96a1a8c4 / 1`
 - 생성된 md: `MD_건별_신규크롤링/한전KPS/2025_한전KPS_종합감사(발전정비기술센터)_공개_모범_001_기기사랑_Clean_Day_활동계획_수립_및_시행.pdf.md`

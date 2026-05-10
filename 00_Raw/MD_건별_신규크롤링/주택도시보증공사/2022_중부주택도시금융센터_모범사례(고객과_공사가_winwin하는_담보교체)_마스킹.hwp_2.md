@@ -8,7 +8,7 @@ plan_year: "2022"
 file_id: "t9vx1110-2314-xqm4-3342-ghmi8957z0lx"
 file_sn: "1"
 file_name: "모범사례(고객과 공사가 winwin하는 담보교체)_마스킹.hwp"
-local_file: "/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/주택도시보증공사_20200101_20260331/files/t9vx1110-2314-xqm4-3342-ghmi8957z0lx_1.hwp"
+local_file: "crawl_runs_file_md/주택도시보증공사_20200101_20260331/files/t9vx1110-2314-xqm4-3342-ghmi8957z0lx_1.hwp"
 original_file_retained: false
 record_count: 1
 ---
@@ -20,7 +20,7 @@ record_count: 1
 - 원천: 공공감사포털
 - 기관: 주택도시보증공사
 - 업로드 파일명: 모범사례(고객과 공사가 winwin하는 담보교체)_마스킹.hwp
-- 로컬 파일: `/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/주택도시보증공사_20200101_20260331/files/t9vx1110-2314-xqm4-3342-ghmi8957z0lx_1.hwp`
+- 로컬 파일: `crawl_runs_file_md/주택도시보증공사_20200101_20260331/files/t9vx1110-2314-xqm4-3342-ghmi8957z0lx_1.hwp`
 - 원본 첨부 보관: 아니오 (본문 추출 후 삭제됨)
 - 파일 ID/SN: `t9vx1110-2314-xqm4-3342-ghmi8957z0lx / 1`
 - 생성된 md: `MD_건별_신규크롤링/주택도시보증공사/2022_중부주택도시금융센터_모범사례(고객과_공사가_winwin하는_담보교체)_마스킹.hwp_2.md`

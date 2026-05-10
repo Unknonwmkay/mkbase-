@@ -1,6 +1,7 @@
 .DS_Store
 node_modules/
 .env
+90_Operator_Private/
 
 # 개인 검색 흐름과 관심 주제는 로컬에만 보관합니다.
 10_Wiki/검색기록/

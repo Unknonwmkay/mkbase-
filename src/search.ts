@@ -1,4 +1,5 @@
 import { readFile } from "node:fs/promises";
+import { isAbsolute, join } from "node:path";
 import { SEARCH_INDEX_PATH } from "./config.ts";
 import { readJson } from "./fs-utils.ts";
 import type { AuditRecord, SearchIndex, SearchOptions, SearchResult } from "./types.ts";
@@ -13,7 +14,7 @@ export async function search(options: SearchOptions): Promise<readonly SearchRes
       continue;
     }
 
-    const scored = await scoreRecord(record, queryTokens, options.fullText);
+    const scored = await scoreRecord(record, queryTokens, options.fullText, index.sourceRoot);
     if (scored.score > 0) {
       results.push(scored);
     }
@@ -62,7 +63,12 @@ function matchesFilters(record: AuditRecord, options: SearchOptions): boolean {
   return true;
 }
 
-async function scoreRecord(record: AuditRecord, queryTokens: readonly string[], fullText: boolean): Promise<SearchResult> {
+async function scoreRecord(
+  record: AuditRecord,
+  queryTokens: readonly string[],
+  fullText: boolean,
+  sourceRoot: string,
+): Promise<SearchResult> {
   const fields = [
     { name: "제목", value: record.title, weight: 10 },
     { name: "지적사항", value: record.issueTitle, weight: 8 },
@@ -86,7 +92,7 @@ async function scoreRecord(record: AuditRecord, queryTokens: readonly string[], 
   }
 
   if (fullText) {
-    const body = await readBody(record.markdownPath);
+    const body = await readBody(resolveMarkdownPath(record, sourceRoot));
     for (const token of queryTokens) {
       if (body.toLowerCase().includes(token.toLowerCase())) {
         score += 1;
@@ -108,6 +114,19 @@ async function readBody(path: string): Promise<string> {
   } catch {
     return "";
   }
+}
+
+function resolveMarkdownPath(record: AuditRecord, sourceRoot: string): string {
+  if (isAbsolute(record.markdownPath)) {
+    return record.markdownPath;
+  }
+  if (record.markdownPath.startsWith("00_Raw/") || record.markdownPath.startsWith("00_Raw\\")) {
+    return record.markdownPath;
+  }
+  if (!sourceRoot) {
+    return record.markdownPath;
+  }
+  return join(sourceRoot, record.markdownPath || record.relativePath);
 }
 
 function tokenize(query: string): string[] {

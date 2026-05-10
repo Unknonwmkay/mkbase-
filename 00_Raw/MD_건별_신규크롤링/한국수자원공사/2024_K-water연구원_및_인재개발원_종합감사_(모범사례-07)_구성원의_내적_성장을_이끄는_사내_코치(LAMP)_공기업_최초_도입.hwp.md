@@ -8,7 +8,7 @@ plan_year: "2024"
 file_id: "11ef3f7b-0240-c0f1-b2b5-ab729e14d392"
 file_sn: "1"
 file_name: "(모범사례-07) 구성원의 내적 성장을 이끄는 사내 코치(LAMP) 공기업 최초 도입.hwp"
-local_file: "/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국수자원공사_20200101_20260331/files/11ef3f7b-0240-c0f1-b2b5-ab729e14d392_1.hwp"
+local_file: "crawl_runs_file_md/한국수자원공사_20200101_20260331/files/11ef3f7b-0240-c0f1-b2b5-ab729e14d392_1.hwp"
 original_file_retained: false
 record_count: 1
 ---
@@ -20,7 +20,7 @@ record_count: 1
 - 원천: 공공감사포털
 - 기관: 한국수자원공사
 - 업로드 파일명: (모범사례-07) 구성원의 내적 성장을 이끄는 사내 코치(LAMP) 공기업 최초 도입.hwp
-- 로컬 파일: `/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국수자원공사_20200101_20260331/files/11ef3f7b-0240-c0f1-b2b5-ab729e14d392_1.hwp`
+- 로컬 파일: `crawl_runs_file_md/한국수자원공사_20200101_20260331/files/11ef3f7b-0240-c0f1-b2b5-ab729e14d392_1.hwp`
 - 원본 첨부 보관: 아니오 (본문 추출 후 삭제됨)
 - 파일 ID/SN: `11ef3f7b-0240-c0f1-b2b5-ab729e14d392 / 1`
 - 생성된 md: `MD_건별_신규크롤링/한국수자원공사/2024_K-water연구원_및_인재개발원_종합감사_(모범사례-07)_구성원의_내적_성장을_이끄는_사내_코치(LAMP)_공기업_최초_도입.hwp.md`

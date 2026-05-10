@@ -8,7 +8,7 @@ plan_year: "2026"
 file_id: "11f0f13a-e4fd-7c36-a5bc-8d4beb90a0f2"
 file_sn: "1"
 file_name: "OO팀 휴게시간 운영실태 감사결과보고서_공시용.hwpx"
-local_file: "/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국철도공사_20200101_20260331/files/11f0f13a-e4fd-7c36-a5bc-8d4beb90a0f2_1.hwpx"
+local_file: "crawl_runs_file_md/한국철도공사_20200101_20260331/files/11f0f13a-e4fd-7c36-a5bc-8d4beb90a0f2_1.hwpx"
 original_file_retained: false
 record_count: 1
 ---
@@ -20,7 +20,7 @@ record_count: 1
 - 원천: 공공감사포털
 - 기관: 한국철도공사
 - 업로드 파일명: OO팀 휴게시간 운영실태 감사결과보고서_공시용.hwpx
-- 로컬 파일: `/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국철도공사_20200101_20260331/files/11f0f13a-e4fd-7c36-a5bc-8d4beb90a0f2_1.hwpx`
+- 로컬 파일: `crawl_runs_file_md/한국철도공사_20200101_20260331/files/11f0f13a-e4fd-7c36-a5bc-8d4beb90a0f2_1.hwpx`
 - 원본 첨부 보관: 아니오 (본문 추출 후 삭제됨)
 - 파일 ID/SN: `11f0f13a-e4fd-7c36-a5bc-8d4beb90a0f2 / 1`
 - 생성된 md: `MD_건별_신규크롤링/한국철도공사/2026_PSD_휴게시간_운영실태_OO팀_휴게시간_운영실태_감사결과보고서_공시용.hwpx.md`

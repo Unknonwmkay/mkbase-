@@ -8,7 +8,7 @@ plan_year: "2023"
 file_id: "11eedb6a-d628-5dc0-9630-7583f972c249"
 file_sn: "1"
 file_name: "감사 결과 보고서(AML 운영실태 점검)_공개문.pdf"
-local_file: "/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/강원랜드_20200101_20260331/files/11eedb6a-d628-5dc0-9630-7583f972c249_1.pdf"
+local_file: "crawl_runs_file_md/강원랜드_20200101_20260331/files/11eedb6a-d628-5dc0-9630-7583f972c249_1.pdf"
 record_count: 1
 ---
 
@@ -19,7 +19,7 @@ record_count: 1
 - 원천: 공공감사포털
 - 기관: 강원랜드
 - 업로드 파일명: 감사 결과 보고서(AML 운영실태 점검)_공개문.pdf
-- 로컬 파일: `/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/강원랜드_20200101_20260331/files/11eedb6a-d628-5dc0-9630-7583f972c249_1.pdf`
+- 로컬 파일: `crawl_runs_file_md/강원랜드_20200101_20260331/files/11eedb6a-d628-5dc0-9630-7583f972c249_1.pdf`
 - 파일 ID/SN: `11eedb6a-d628-5dc0-9630-7583f972c249 / 1`
 - 생성된 md: `MD_건별_신규크롤링/강원랜드/2023_AML(자금세탁방지)_감사_결과_보고서(AML_운영실태_점검)_공개문.pdf_2.md`
 

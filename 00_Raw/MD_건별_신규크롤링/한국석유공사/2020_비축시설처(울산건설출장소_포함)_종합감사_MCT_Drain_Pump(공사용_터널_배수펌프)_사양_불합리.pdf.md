@@ -8,7 +8,7 @@ plan_year: "2020"
 file_id: "vvwu1110-2329-9qmd-1056-t8vo27047gvz"
 file_sn: "1"
 file_name: "MCT Drain Pump(공사용 터널 배수펌프) 사양 불합리.pdf"
-local_file: "/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국석유공사_20200101_20260331/files/vvwu1110-2329-9qmd-1056-t8vo27047gvz_1.pdf"
+local_file: "crawl_runs_file_md/한국석유공사_20200101_20260331/files/vvwu1110-2329-9qmd-1056-t8vo27047gvz_1.pdf"
 original_file_retained: false
 record_count: 1
 ---
@@ -20,7 +20,7 @@ record_count: 1
 - 원천: 공공감사포털
 - 기관: 한국석유공사
 - 업로드 파일명: MCT Drain Pump(공사용 터널 배수펌프) 사양 불합리.pdf
-- 로컬 파일: `/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국석유공사_20200101_20260331/files/vvwu1110-2329-9qmd-1056-t8vo27047gvz_1.pdf`
+- 로컬 파일: `crawl_runs_file_md/한국석유공사_20200101_20260331/files/vvwu1110-2329-9qmd-1056-t8vo27047gvz_1.pdf`
 - 원본 첨부 보관: 아니오 (본문 추출 후 삭제됨)
 - 파일 ID/SN: `vvwu1110-2329-9qmd-1056-t8vo27047gvz / 1`
 - 생성된 md: `MD_건별_신규크롤링/한국석유공사/2020_비축시설처(울산건설출장소_포함)_종합감사_MCT_Drain_Pump(공사용_터널_배수펌프)_사양_불합리.pdf.md`

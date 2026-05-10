@@ -8,7 +8,7 @@ plan_year: "2020"
 file_id: "0y9e1110-2329-kub1-3280-qoi18545ogft"
 file_sn: "1"
 file_name: "처분요구서 - 익명처리.hwp"
-local_file: "/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국마사회_20200101_20260331/files/0y9e1110-2329-kub1-3280-qoi18545ogft_1.hwp"
+local_file: "crawl_runs_file_md/한국마사회_20200101_20260331/files/0y9e1110-2329-kub1-3280-qoi18545ogft_1.hwp"
 original_file_retained: false
 record_count: 1
 ---
@@ -20,7 +20,7 @@ record_count: 1
 - 원천: 공공감사포털
 - 기관: 한국마사회
 - 업로드 파일명: 처분요구서 - 익명처리.hwp
-- 로컬 파일: `/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국마사회_20200101_20260331/files/0y9e1110-2329-kub1-3280-qoi18545ogft_1.hwp`
+- 로컬 파일: `crawl_runs_file_md/한국마사회_20200101_20260331/files/0y9e1110-2329-kub1-3280-qoi18545ogft_1.hwp`
 - 원본 첨부 보관: 아니오 (본문 추출 후 삭제됨)
 - 파일 ID/SN: `0y9e1110-2329-kub1-3280-qoi18545ogft / 1`
 - 생성된 md: `MD_건별_신규크롤링/한국마사회/2020_OOOOOO센터_부당한_업무지시_신고_관련_조사_처분요구서_-_익명처리.hwp.md`

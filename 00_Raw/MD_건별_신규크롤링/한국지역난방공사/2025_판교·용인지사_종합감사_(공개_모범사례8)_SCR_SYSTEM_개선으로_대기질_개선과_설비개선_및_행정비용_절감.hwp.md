@@ -8,7 +8,7 @@ plan_year: "2025"
 file_id: "11f0ea99-0ccc-3248-b359-c79f96d408f0"
 file_sn: "1"
 file_name: "(공개_모범사례8) SCR SYSTEM 개선으로 대기질 개선과 설비개선 및 행정비용 절감.hwp"
-local_file: "/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국지역난방공사_20200101_20251231/files/11f0ea99-0ccc-3248-b359-c79f96d408f0_1.hwp"
+local_file: "crawl_runs_file_md/한국지역난방공사_20200101_20251231/files/11f0ea99-0ccc-3248-b359-c79f96d408f0_1.hwp"
 record_count: 1
 ---
 
@@ -19,7 +19,7 @@ record_count: 1
 - 원천: 공공감사포털
 - 기관: 한국지역난방공사
 - 업로드 파일명: (공개_모범사례8) SCR SYSTEM 개선으로 대기질 개선과 설비개선 및 행정비용 절감.hwp
-- 로컬 파일: `/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국지역난방공사_20200101_20251231/files/11f0ea99-0ccc-3248-b359-c79f96d408f0_1.hwp`
+- 로컬 파일: `crawl_runs_file_md/한국지역난방공사_20200101_20251231/files/11f0ea99-0ccc-3248-b359-c79f96d408f0_1.hwp`
 - 파일 ID/SN: `11f0ea99-0ccc-3248-b359-c79f96d408f0 / 1`
 - 생성된 md: `MD_건별_신규크롤링_테스트/한국지역난방공사/2025_판교·용인지사_종합감사_(공개_모범사례8)_SCR_SYSTEM_개선으로_대기질_개선과_설비개선_및_행정비용_절감.hwp.md`
 

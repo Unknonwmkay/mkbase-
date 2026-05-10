@@ -8,7 +8,7 @@ plan_year: "2025"
 file_id: "11f058a2-3089-0ef2-89e1-c72a951aa46b"
 file_sn: "1"
 file_name: "모범사례(종합감사) 로커스맵(Locus-Map) 활용을 통한 광해실태조사 신뢰성 제고 및 안전조사체계 구축_공개.hwpx"
-local_file: "/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국광해광업공단_20200101_20260331/files/11f058a2-3089-0ef2-89e1-c72a951aa46b_1.hwpx"
+local_file: "crawl_runs_file_md/한국광해광업공단_20200101_20260331/files/11f058a2-3089-0ef2-89e1-c72a951aa46b_1.hwpx"
 original_file_retained: false
 record_count: 1
 ---
@@ -20,7 +20,7 @@ record_count: 1
 - 원천: 공공감사포털
 - 기관: 한국광해광업공단
 - 업로드 파일명: 모범사례(종합감사) 로커스맵(Locus-Map) 활용을 통한 광해실태조사 신뢰성 제고 및 안전조사체계 구축_공개.hwpx
-- 로컬 파일: `/Volumes/P31 2TB/타사 감사사례/crawl_runs_file_md/한국광해광업공단_20200101_20260331/files/11f058a2-3089-0ef2-89e1-c72a951aa46b_1.hwpx`
+- 로컬 파일: `crawl_runs_file_md/한국광해광업공단_20200101_20260331/files/11f058a2-3089-0ef2-89e1-c72a951aa46b_1.hwpx`
 - 원본 첨부 보관: 아니오 (본문 추출 후 삭제됨)
 - 파일 ID/SN: `11f058a2-3089-0ef2-89e1-c72a951aa46b / 1`
 - 생성된 md: `MD_건별_신규크롤링/한국광해광업공단/2025_광해기획처_종합감사_모범사례(종합감사)_로커스맵(Locus-Map)_활용을_통한_광해실태조사_신뢰성_제고_및_안전조사체계_구축.md`
