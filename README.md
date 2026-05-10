@@ -98,11 +98,13 @@ npm run reinforce:query -- "수의계약" -- --topic 계약_감사사례
 - 지적사항
 - 키워드
 - 원출처 링크
-- 원본 Markdown 경로
+- 원본 Markdown 폴더
+- 원본 Markdown 파일
+- 본문 미리보기(`--full-text` 사용 시)
 - GitHub 백업 링크(설정된 경우)
 - 매칭 필드
 
-`원출처 링크`는 공공감사포털 또는 감사원 원문 주소입니다. `원본 Markdown 경로`는 이 저장소 안의 상대경로입니다.
+`원출처 링크`는 가능한 경우 공공감사포털의 웹 상세 화면처럼 사람이 브라우저에서 볼 수 있는 주소입니다. `원본 Markdown 폴더`와 `원본 Markdown 파일`은 이 저장소 안의 상대경로입니다.
 
 ### 4. 검색 방식
 
@@ -112,7 +114,7 @@ npm run reinforce:query -- "수의계약" -- --topic 계약_감사사례
 npm run search -- "인장관리"
 ```
 
-원문 본문까지 확인하려면 `--full-text`를 붙입니다.
+원문 본문까지 검색하고 본문 미리보기를 보려면 `--full-text`를 붙입니다.
 
 ```bash
 npm run search -- "인장관리" -- --full-text
@@ -128,22 +130,26 @@ npm run search -- "안전관리" -- --disposition 주의
 
 ### 5. 검색 결과를 내 Wiki에 축적
 
-기본 검색만 하면 결과를 화면에 보여주고 끝납니다.
+일반 검색 결과는 기본적으로 내 로컬 지식으로 함께 남습니다.
 
 ```bash
 npm run search -- "정보보안"
 ```
 
-검색 결과를 내 로컬 지식으로 남기려면 `--reinforce`를 붙입니다.
-
 ```bash
-npm run search -- "정보보안" -- --reinforce --limit 10
+npm run search -- "정보보안" -- --limit 10
 ```
 
-또는 주제를 직접 지정할 수 있습니다.
+검색만 하고 지식 축적을 하지 않으려면 `--no-reinforce`를 붙입니다.
 
 ```bash
-npm run reinforce:query -- "수의계약" -- --topic 계약_감사사례 --limit 10
+npm run search -- "정보보안" -- --no-reinforce
+```
+
+주제를 직접 지정할 수도 있습니다.
+
+```bash
+npm run search -- "수의계약" -- --topic 계약_감사사례 --limit 10
 ```
 
 이때 다음 파일이 로컬에 생성됩니다.
@@ -176,4 +182,4 @@ npm run reinforce:query -- "수의계약" -- --topic 계약_감사사례 --limit
 
 #### 검색할 때마다 Wiki가 자동으로 늘어나나요?
 
-기본 검색만으로는 늘어나지 않습니다. `--reinforce` 또는 `reinforce:query`를 사용한 검색 결과만 내 로컬 Wiki에 축적됩니다.
+네. 일반 검색 결과는 기본적으로 내 로컬 Wiki에 축적됩니다. 검색만 하고 싶으면 `--no-reinforce`를 사용합니다.

@@ -85,7 +85,7 @@ async function runSearch(args: readonly string[]): Promise<void> {
   }
 
   console.log(formatResults(results));
-  if (args.includes("--reinforce") || args.includes("--capture")) {
+  if (shouldReinforceSearch(args, json)) {
     const summary = await reinforceQuery(reinforceOptions(args, query));
     console.log(formatQueryReinforceSummary(summary));
   }
@@ -131,8 +131,8 @@ function printHelp(): void {
 
 명령:
   npm run ingest -- [--limit 100] [--institutions 한국철도공사,한국수자원공사]
-  npm run search -- "검색어" [--limit 20] [--institution 기관명] [--year 2024] [--full-text]
-  npm run search -- "검색어" -- --reinforce [--topic IT_감사사례] [--min-score 10]
+  npm run search -- "검색어" [--limit 20] [--institution 기관명] [--year 2024] [--full-text] [--no-reinforce]
+  npm run search -- "검색어" -- --topic IT_감사사례 [--min-score 10]
   npm run reinforce
   npm run reinforce:query -- "검색어" [--topic IT_감사사례] [--min-score 10]
   npm run notion:sync
@@ -140,6 +140,16 @@ function printHelp(): void {
   npm run check:share
   npm run sanitize:paths
 `);
+}
+
+function shouldReinforceSearch(args: readonly string[], json: boolean): boolean {
+  if (args.includes("--no-reinforce") || args.includes("--no-capture")) {
+    return false;
+  }
+  if (json) {
+    return args.includes("--reinforce") || args.includes("--capture");
+  }
+  return true;
 }
 
 function reinforceOptions(args: readonly string[], query: string) {

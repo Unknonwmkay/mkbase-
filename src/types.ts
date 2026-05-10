@@ -85,6 +85,7 @@ export interface SearchResult {
   readonly record: AuditRecord;
   readonly score: number;
   readonly matchedFields: readonly string[];
+  readonly snippets: readonly string[];
 }
 
 export interface GraphNode {

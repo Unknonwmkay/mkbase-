@@ -2,6 +2,7 @@ import { createHash } from "node:crypto";
 import { basename, isAbsolute, relative } from "node:path";
 import { readFile } from "node:fs/promises";
 import type { AuditRecord, Frontmatter, FrontmatterValue } from "./types.ts";
+import { toHumanSourceUrl } from "./source-links.ts";
 
 const KEYWORD_SOURCE_FIELDS = [
   "title",
@@ -178,11 +179,11 @@ function extractIssueTitle(markdown: string): string {
 function extractSourceUrl(markdown: string): string {
   const detailApi = extractBullet(markdown, "상세 API");
   if (detailApi) {
-    return detailApi;
+    return toHumanSourceUrl(detailApi);
   }
 
   const url = markdown.match(/https?:\/\/[^\s)]+/);
-  return url?.[0] || "";
+  return url?.[0] ? toHumanSourceUrl(url[0]) : "";
 }
 
 function firstPathSegment(relativePath: string): string {

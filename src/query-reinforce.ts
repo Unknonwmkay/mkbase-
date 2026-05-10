@@ -111,7 +111,7 @@ export async function reinforceQuery(options: QueryReinforceOptions): Promise<Qu
 }
 
 export function inferTopicName(query: string, records: readonly AuditRecord[]): string {
-  const results = records.map((record): SearchResult => ({ record, score: 1, matchedFields: [] }));
+  const results = records.map((record): SearchResult => ({ record, score: 1, matchedFields: [], snippets: [] }));
   return inferTopicDefinition(query, results).name;
 }
 

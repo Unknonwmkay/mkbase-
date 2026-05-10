@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { parseFrontmatter, extractKeywords } from "../src/markdown.ts";
 import { sanitizeMarkdownPathContent } from "../src/sanitize-paths.ts";
+import { toHumanSourceUrl } from "../src/source-links.ts";
 
 test("front matter를 단순 YAML 형태로 파싱한다", () => {
   const parsed = parseFrontmatter(`---
@@ -55,4 +56,19 @@ local_file: "${privatePath}"
   assert.match(sanitized, /local_file: "crawl_runs_file_md\/기관\/files\/a\.pdf"/);
   assert.match(sanitized, /- 로컬 파일: `crawl_runs_file_md\/기관\/files\/a\.pdf`/);
   assert.doesNotMatch(sanitized, /\/Volumes\/P31/);
+});
+
+test("공공감사포털 상세 API 링크를 사람이 보는 웹 상세 링크로 변환한다", () => {
+  const sourceUrl = toHumanSourceUrl("https://pap.go.kr/api/fdadPlanRslt/11f02ca6-e49e-05fe-a50d-bfee457058fb");
+
+  assert.equal(
+    sourceUrl,
+    "https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11f02ca6-e49e-05fe-a50d-bfee457058fb",
+  );
+});
+
+test("감사원 상세 API 링크를 사람이 보는 웹 상세 링크로 변환한다", () => {
+  const sourceUrl = toHumanSourceUrl("https://www.bai.go.kr/api/bak/dar/AWUBAKDAR001E/2470");
+
+  assert.equal(sourceUrl, "https://www.bai.go.kr/bai/result/branch/detail/?srno=2470");
 });

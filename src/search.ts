@@ -1,11 +1,11 @@
 import { readFile } from "node:fs/promises";
-import { isAbsolute, join } from "node:path";
+import { basename, dirname, isAbsolute, join } from "node:path";
 import { readSearchIndex } from "./search-index.ts";
 import type { AuditRecord, SearchOptions, SearchResult } from "./types.ts";
 
 export async function search(options: SearchOptions): Promise<readonly SearchResult[]> {
   const index = await readSearchIndex();
-  const queryTokens = tokenize(options.query);
+  const queryTokens = tokenizeSearchQuery(options.query);
   const results: SearchResult[] = [];
 
   for (const record of index.records) {
@@ -40,7 +40,8 @@ export function formatResults(results: readonly SearchResult[]): string {
         `   - 지적사항: ${record.issueTitle || "-"}`,
         `   - 키워드: ${record.keywords.join(", ") || "-"}`,
         `   - 원출처 링크: ${record.sourceUrl || "-"}`,
-        `   - 원본 Markdown 경로: ${record.markdownPath}`,
+        ...markdownPathLines(record.markdownPath),
+        ...snippetLines(result.snippets),
         `   - GitHub 백업 링크(설정 시): ${record.githubUrl || "-"}`,
         `   - 매칭 필드: ${result.matchedFields.join(", ")}`,
       ].join("\n");
@@ -98,12 +99,20 @@ async function scoreRecord(
         matchedFields.add("본문");
       }
     }
+
+    return {
+      record,
+      score,
+      matchedFields: [...matchedFields],
+      snippets: buildBodySnippets(body, queryTokens),
+    };
   }
 
   return {
     record,
     score,
     matchedFields: [...matchedFields],
+    snippets: [],
   };
 }
 
@@ -128,9 +137,130 @@ function resolveMarkdownPath(record: AuditRecord, sourceRoot: string): string {
   return join(sourceRoot, record.markdownPath || record.relativePath);
 }
 
-function tokenize(query: string): string[] {
-  return query
-    .split(/\s+/)
-    .map((token) => token.trim())
-    .filter((token) => token.length > 0);
+function markdownPathLines(path: string): string[] {
+  const displayPath = normalizeDisplayPath(path);
+  const folder = dirname(displayPath);
+  const file = basename(displayPath);
+
+  if (folder === ".") {
+    return [`   - 원본 Markdown 파일: ${file}`];
+  }
+
+  return [
+    `   - 원본 Markdown 폴더: ${folder}`,
+    `   - 원본 Markdown 파일: ${file}`,
+  ];
 }
+
+function normalizeDisplayPath(path: string): string {
+  return path.replace(/\\/g, "/").normalize("NFC");
+}
+
+function snippetLines(snippets: readonly string[]): string[] {
+  if (snippets.length === 0) {
+    return [];
+  }
+
+  return [
+    "   - 본문 미리보기:",
+    ...snippets.map((snippet) => `     · ${snippet}`),
+  ];
+}
+
+function buildBodySnippets(markdown: string, queryTokens: readonly string[]): string[] {
+  const lines = bodyLines(markdown);
+  const lowerTokens = queryTokens.map((token) => token.toLowerCase());
+  const snippets: string[] = [];
+  const seen = new Set<string>();
+
+  for (const token of lowerTokens) {
+    const lineIndex = lines.findIndex((line) => line.toLowerCase().includes(token));
+    if (lineIndex < 0) {
+      continue;
+    }
+
+    const snippet = compactSnippet(lines.slice(Math.max(0, lineIndex - 1), lineIndex + 2).join(" "));
+    if (seen.has(snippet)) {
+      continue;
+    }
+    seen.add(snippet);
+    snippets.push(snippet);
+    if (snippets.length >= 2) {
+      break;
+    }
+  }
+
+  return snippets;
+}
+
+function bodyLines(markdown: string): string[] {
+  const bodyStart = markdown.indexOf("## 파일 전문");
+  const content = bodyStart >= 0 ? markdown.slice(bodyStart) : markdown.replace(/^---\n[\s\S]*?\n---\n?/, "");
+  return content
+    .replace(/```(?:text)?/g, "")
+    .split(/\r?\n/)
+    .map((line) => line.trim().replace(/\s+/g, " "))
+    .filter((line) => line.length > 0)
+    .filter((line) => line !== "## 파일 전문");
+}
+
+function compactSnippet(value: string): string {
+  const normalized = value.normalize("NFC").replace(/\s+/g, " ").trim();
+  if (normalized.length <= 220) {
+    return normalized;
+  }
+  return `${normalized.slice(0, 217)}...`;
+}
+
+export function tokenizeSearchQuery(query: string): string[] {
+  const tokens = query
+    .split(/\s+/)
+    .flatMap((token) => expandQueryToken(token.trim()))
+    .filter((token) => token.length > 0);
+  const seen = new Set<string>();
+  return tokens.filter((token) => {
+    const key = token.toLowerCase();
+    if (seen.has(key)) {
+      return false;
+    }
+    seen.add(key);
+    return true;
+  });
+}
+
+function expandQueryToken(token: string): readonly string[] {
+  if (!token) {
+    return [];
+  }
+
+  const tokens = [token];
+  const stripped = token.replace(/(감사사례|감사|사례|관련)$/u, "");
+  if (stripped && stripped !== token) {
+    tokens.push(stripped);
+  }
+
+  for (const keyword of COMPOUND_QUERY_KEYWORDS) {
+    if (token.toLowerCase().includes(keyword.toLowerCase())) {
+      tokens.push(keyword);
+    }
+  }
+
+  return tokens;
+}
+
+const COMPOUND_QUERY_KEYWORDS = [
+  "IT",
+  "AI",
+  "정보보안",
+  "개인정보",
+  "정보시스템",
+  "정보화",
+  "전산",
+  "데이터",
+  "접근권한",
+  "계정",
+  "수의계약",
+  "법인카드",
+  "안전관리",
+  "인장관리",
+] as const;
