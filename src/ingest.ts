@@ -1,9 +1,10 @@
 import { isAbsolute, join, relative } from "node:path";
 import { rm } from "node:fs/promises";
 import { findMarkdownFiles, writeJson } from "./fs-utils.ts";
-import { GRAPH_PATH, META_INDEX_PATH, NOTION_CSV_PATH, NOTION_EXPORT_PATH, POLICY_PATH, RAW_MANIFEST_PATH, WIKI_DIR } from "./config.ts";
+import { GRAPH_PATH, META_INDEX_PATH, POLICY_PATH, RAW_MANIFEST_PATH, WIKI_DIR } from "./config.ts";
 import { parseAuditMarkdown } from "./markdown.ts";
 import { writeSearchIndex } from "./search-index.ts";
+import { compileWikiFromIndex } from "./wiki.ts";
 import type { AuditRecord, Graph, GraphEdge, GraphNode, IngestOptions, SearchIndex } from "./types.ts";
 import { writeText } from "./fs-utils.ts";
 
@@ -29,7 +30,6 @@ export async function ingest(options: IngestOptions): Promise<SearchIndex> {
     fileCount: files.length,
     files: files.map((file) => relative(options.sourceRoot, file)),
   });
-  await writeNotionExports(records);
   await reinforceFromIndex(index);
   return index;
 }
@@ -40,6 +40,7 @@ export async function reinforceFromIndex(index: SearchIndex): Promise<void> {
   await writeText(META_INDEX_PATH, buildMetaIndex(index));
   await writeText(POLICY_PATH, buildPolicy());
   await writeWikiDocuments(index.records);
+  await compileWikiFromIndex(index);
 }
 
 function buildGraph(records: readonly AuditRecord[]): Graph {
@@ -128,7 +129,7 @@ function buildPolicy(): string {
 
 ## 결론
 
-노션에는 요약 없이 메타데이터와 키워드만 동기화합니다.
+원본 Markdown을 훼손하지 않고 검색 인덱스, Wiki, Graph를 갱신합니다.
 
 ## 코드
 
@@ -139,7 +140,7 @@ function buildPolicy(): string {
 
 - 원문 전문 검색은 로컬 CLI와 Markdown 원본에서 수행합니다.
 - 원본 Markdown의 파일 전문이 '[텍스트 추출 결과 없음]'인 건은 검색 결과에서 제외합니다.
-- GitHub 백업 링크는 관리자가 별도로 설정한 경우에만 보조 링크로 사용합니다.
+- 공유용 검색 결과에는 개인 또는 운영자 GitHub 링크를 표시하지 않습니다.
 `;
 }
 
@@ -218,11 +219,11 @@ function buildSkillDoc(): string {
 
 - \`npm run ingest\`: 원본 Markdown에서 메타데이터를 추출합니다.
 - \`npm run reinforce\`: Wiki와 Graph를 갱신합니다.
-- \`npm run notion:sync\`: 노션용 카탈로그를 생성합니다.
+- \`npm run search -- "검색어"\`: CLI에서 감사사례를 검색합니다.
 
 ## 상세 설명
 
-노션용 요약은 만들지 않습니다. 원문 전문은 로컬 Markdown에서 확인합니다. GitHub 백업 링크는 관리자가 별도로 설정한 경우에만 사용합니다.
+원문 전문은 로컬 Markdown에서 확인합니다. 공유용 출력에는 개인 또는 운영자 GitHub 링크를 표시하지 않습니다.
 `;
 }
 
@@ -263,39 +264,4 @@ function workspaceRelativePath(path: string): string {
     return relativePath;
   }
   return relativePath;
-}
-
-async function writeNotionExports(records: readonly AuditRecord[]): Promise<void> {
-  const rows = records.map((record) => ({
-    제목: record.title,
-    기관: record.institution,
-    연도: record.year,
-    원천: record.source,
-    감사유형: record.auditType,
-    처분: record.disposition,
-    지적사항제목: record.issueTitle,
-    키워드: record.keywords.join(", "),
-    원출처링크: record.sourceUrl,
-    GitHub백업링크: record.githubUrl,
-    심층검색안내: record.localDeepSearchGuide,
-  }));
-  await writeJson(NOTION_EXPORT_PATH, rows);
-  await writeText(NOTION_CSV_PATH, toCsv(rows));
-}
-
-function toCsv(rows: readonly Record<string, string>[]): string {
-  if (rows.length === 0) {
-    return "";
-  }
-
-  const headers = Object.keys(rows[0] ?? {});
-  const lines = [headers.map(csvEscape).join(",")];
-  for (const row of rows) {
-    lines.push(headers.map((header) => csvEscape(row[header] || "")).join(","));
-  }
-  return `${lines.join("\n")}\n`;
-}
-
-function csvEscape(value: string): string {
-  return `"${value.replace(/"/g, '""')}"`;
 }

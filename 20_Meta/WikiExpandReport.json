@@ -1,0 +1,2825 @@
+{
+  "generatedAt": "2026-05-11T14:23:13.109Z",
+  "baselineNodeCount": 459,
+  "expandedNodeCount": 5116,
+  "baselineSemanticMissing": 7870,
+  "expandedSemanticMissing": 37,
+  "generatedDefinitionCount": 285,
+  "generatedDefinitions": [
+    {
+      "type": "pattern",
+      "title": "부당 집행",
+      "aliases": [
+        "부당지출",
+        "부적정 집행"
+      ],
+      "searchTerms": [
+        "부당",
+        "집행",
+        "부당집행",
+        "부적정",
+        "지출"
+      ],
+      "evidenceCount": 5945
+    },
+    {
+      "type": "domain",
+      "title": "공직기강",
+      "aliases": [
+        "감찰"
+      ],
+      "searchTerms": [
+        "공직기강",
+        "감찰",
+        "명절",
+        "연말연시",
+        "취약시기",
+        "청렴",
+        "복무관리"
+      ],
+      "evidenceCount": 5053
+    },
+    {
+      "type": "control",
+      "title": "보고",
+      "aliases": [
+        "보고관리",
+        "보고 관리",
+        "보고 확인"
+      ],
+      "searchTerms": [
+        "보고",
+        "보고서",
+        "보고기한",
+        "보고절차",
+        "관리",
+        "확인",
+        "점검"
+      ],
+      "evidenceCount": 3927
+    },
+    {
+      "type": "pattern",
+      "title": "보고 미흡",
+      "aliases": [
+        "보고 누락",
+        "보고 지연"
+      ],
+      "searchTerms": [
+        "보고",
+        "보고누락",
+        "보고 지연",
+        "보고 미흡"
+      ],
+      "evidenceCount": 3927
+    },
+    {
+      "type": "control",
+      "title": "성과평가",
+      "aliases": [
+        "성과관리"
+      ],
+      "searchTerms": [
+        "성과",
+        "성과평가",
+        "성과관리",
+        "지표"
+      ],
+      "evidenceCount": 1983
+    },
+    {
+      "type": "control",
+      "title": "회수",
+      "aliases": [
+        "환수"
+      ],
+      "searchTerms": [
+        "회수",
+        "환수",
+        "미회수",
+        "회수조치"
+      ],
+      "evidenceCount": 1794
+    },
+    {
+      "type": "pattern",
+      "title": "회수 미흡",
+      "aliases": [
+        "미회수",
+        "회수 지연"
+      ],
+      "searchTerms": [
+        "회수",
+        "미회수",
+        "회수 미흡",
+        "회수 지연"
+      ],
+      "evidenceCount": 1733
+    },
+    {
+      "type": "concept",
+      "title": "복무관리",
+      "aliases": [
+        "근태관리",
+        "복무점검"
+      ],
+      "searchTerms": [
+        "복무",
+        "근태",
+        "휴가",
+        "출장",
+        "겸직",
+        "근무상황"
+      ],
+      "evidenceCount": 1688
+    },
+    {
+      "type": "basis",
+      "title": "회계규정",
+      "aliases": [
+        "회계처리규정"
+      ],
+      "searchTerms": [
+        "회계규정",
+        "회계처리",
+        "지출",
+        "정산"
+      ],
+      "evidenceCount": 1428
+    },
+    {
+      "type": "control",
+      "title": "집행",
+      "aliases": [
+        "예산집행",
+        "집행 관리",
+        "집행 확인"
+      ],
+      "searchTerms": [
+        "집행",
+        "예산집행",
+        "지출",
+        "집행관리",
+        "관리",
+        "확인",
+        "점검"
+      ],
+      "evidenceCount": 1243
+    },
+    {
+      "type": "domain",
+      "title": "공사 관리",
+      "aliases": [
+        "공사감독",
+        "시공관리"
+      ],
+      "searchTerms": [
+        "공사",
+        "시공",
+        "감독",
+        "준공",
+        "설계변경",
+        "현장대리인"
+      ],
+      "evidenceCount": 1093
+    },
+    {
+      "type": "domain",
+      "title": "지출 정산",
+      "aliases": [
+        "지출관리",
+        "정산관리"
+      ],
+      "searchTerms": [
+        "지출",
+        "정산",
+        "인건비",
+        "수당",
+        "여비",
+        "지급",
+        "회수"
+      ],
+      "evidenceCount": 1088
+    },
+    {
+      "type": "basis",
+      "title": "여비규정",
+      "aliases": [
+        "출장여비규정"
+      ],
+      "searchTerms": [
+        "여비규정",
+        "출장비",
+        "여비",
+        "정산"
+      ],
+      "evidenceCount": 1053
+    },
+    {
+      "type": "domain",
+      "title": "내부통제",
+      "aliases": [
+        "통제",
+        "리스크관리"
+      ],
+      "searchTerms": [
+        "내부통제",
+        "자체점검",
+        "모니터링",
+        "리스크",
+        "통제기능",
+        "업무",
+        "관리",
+        "실태"
+      ],
+      "evidenceCount": 954
+    },
+    {
+      "type": "control",
+      "title": "정산",
+      "aliases": [
+        "정산확인"
+      ],
+      "searchTerms": [
+        "정산",
+        "정산확인",
+        "정산서",
+        "증빙"
+      ],
+      "evidenceCount": 929
+    },
+    {
+      "type": "basis",
+      "title": "임직원 행동강령",
+      "aliases": [
+        "행동강령"
+      ],
+      "searchTerms": [
+        "임직원 행동강령",
+        "행동강령",
+        "청탁금지",
+        "이해충돌"
+      ],
+      "evidenceCount": 817
+    },
+    {
+      "type": "control",
+      "title": "교육",
+      "aliases": [
+        "훈련",
+        "교육 관리",
+        "교육 확인"
+      ],
+      "searchTerms": [
+        "교육",
+        "훈련",
+        "교육이수",
+        "교육관리",
+        "관리",
+        "확인",
+        "점검"
+      ],
+      "evidenceCount": 804
+    },
+    {
+      "type": "concept",
+      "title": "내부통제",
+      "aliases": [
+        "통제활동",
+        "통제기능"
+      ],
+      "searchTerms": [
+        "내부통제",
+        "통제",
+        "자체점검",
+        "리스크"
+      ],
+      "evidenceCount": 737
+    },
+    {
+      "type": "control",
+      "title": "검수",
+      "aliases": [
+        "검수확인",
+        "준공검사"
+      ],
+      "searchTerms": [
+        "검수",
+        "검수확인",
+        "준공검사",
+        "검사"
+      ],
+      "evidenceCount": 716
+    },
+    {
+      "type": "pattern",
+      "title": "교육 미흡",
+      "aliases": [
+        "교육 누락",
+        "교육관리 미흡"
+      ],
+      "searchTerms": [
+        "교육",
+        "교육 미흡",
+        "교육 누락",
+        "훈련 미흡"
+      ],
+      "evidenceCount": 674
+    },
+    {
+      "type": "concept",
+      "title": "일상감사",
+      "aliases": [
+        "사전심사",
+        "사전감사"
+      ],
+      "searchTerms": [
+        "일상감사",
+        "사전검토",
+        "사전심사",
+        "검토의견"
+      ],
+      "evidenceCount": 532
+    },
+    {
+      "type": "concept",
+      "title": "전문",
+      "aliases": [],
+      "searchTerms": [
+        "전문"
+      ],
+      "evidenceCount": 515
+    },
+    {
+      "type": "domain",
+      "title": "연구개발",
+      "aliases": [
+        "R&D",
+        "연구과제"
+      ],
+      "searchTerms": [
+        "연구",
+        "연구개발",
+        "과제",
+        "성과",
+        "연구비"
+      ],
+      "evidenceCount": 306
+    },
+    {
+      "type": "concept",
+      "title": "통보서",
+      "aliases": [],
+      "searchTerms": [
+        "통보서"
+      ],
+      "evidenceCount": 305
+    },
+    {
+      "type": "concept",
+      "title": "시행업무",
+      "aliases": [],
+      "searchTerms": [
+        "시행업무"
+      ],
+      "evidenceCount": 296
+    },
+    {
+      "type": "pattern",
+      "title": "미시행",
+      "aliases": [
+        "미시행 사례",
+        "미시행 지적"
+      ],
+      "searchTerms": [
+        "미시행",
+        "미흡",
+        "부적정",
+        "지적"
+      ],
+      "evidenceCount": 230
+    },
+    {
+      "type": "concept",
+      "title": "절감",
+      "aliases": [],
+      "searchTerms": [
+        "절감"
+      ],
+      "evidenceCount": 213
+    },
+    {
+      "type": "concept",
+      "title": "철저",
+      "aliases": [],
+      "searchTerms": [
+        "철저"
+      ],
+      "evidenceCount": 208
+    },
+    {
+      "type": "domain",
+      "title": "용역 관리",
+      "aliases": [
+        "용역계약",
+        "과업관리"
+      ],
+      "searchTerms": [
+        "용역",
+        "과업지시",
+        "검수",
+        "준공검사",
+        "용역업체"
+      ],
+      "evidenceCount": 206
+    },
+    {
+      "type": "domain",
+      "title": "인건비",
+      "aliases": [],
+      "searchTerms": [
+        "인건비",
+        "업무",
+        "관리",
+        "실태"
+      ],
+      "evidenceCount": 205
+    },
+    {
+      "type": "concept",
+      "title": "인력관리",
+      "aliases": [],
+      "searchTerms": [
+        "인력관리"
+      ],
+      "evidenceCount": 203
+    },
+    {
+      "type": "concept",
+      "title": "인력관리실태",
+      "aliases": [],
+      "searchTerms": [
+        "인력관리실태"
+      ],
+      "evidenceCount": 203
+    },
+    {
+      "type": "concept",
+      "title": "강화",
+      "aliases": [],
+      "searchTerms": [
+        "강화"
+      ],
+      "evidenceCount": 196
+    },
+    {
+      "type": "domain",
+      "title": "교육 훈련",
+      "aliases": [
+        "교육관리",
+        "훈련관리"
+      ],
+      "searchTerms": [
+        "교육",
+        "훈련",
+        "교육비",
+        "교육생",
+        "인재개발"
+      ],
+      "evidenceCount": 182
+    },
+    {
+      "type": "concept",
+      "title": "제고",
+      "aliases": [],
+      "searchTerms": [
+        "제고"
+      ],
+      "evidenceCount": 177
+    },
+    {
+      "type": "concept",
+      "title": "지정근무",
+      "aliases": [],
+      "searchTerms": [
+        "지정근무"
+      ],
+      "evidenceCount": 175
+    },
+    {
+      "type": "concept",
+      "title": "기여",
+      "aliases": [],
+      "searchTerms": [
+        "기여"
+      ],
+      "evidenceCount": 152
+    },
+    {
+      "type": "concept",
+      "title": "공시자료",
+      "aliases": [],
+      "searchTerms": [
+        "공시자료"
+      ],
+      "evidenceCount": 151
+    },
+    {
+      "type": "concept",
+      "title": "정기감사",
+      "aliases": [],
+      "searchTerms": [
+        "정기감사"
+      ],
+      "evidenceCount": 135
+    },
+    {
+      "type": "basis",
+      "title": "기준",
+      "aliases": [],
+      "searchTerms": [
+        "기준"
+      ],
+      "evidenceCount": 134
+    },
+    {
+      "type": "concept",
+      "title": "마련",
+      "aliases": [],
+      "searchTerms": [
+        "마련"
+      ],
+      "evidenceCount": 134
+    },
+    {
+      "type": "concept",
+      "title": "종합감사결과",
+      "aliases": [],
+      "searchTerms": [
+        "종합감사결과"
+      ],
+      "evidenceCount": 134
+    },
+    {
+      "type": "concept",
+      "title": "불합리",
+      "aliases": [],
+      "searchTerms": [
+        "불합리"
+      ],
+      "evidenceCount": 130
+    },
+    {
+      "type": "concept",
+      "title": "예방",
+      "aliases": [],
+      "searchTerms": [
+        "예방"
+      ],
+      "evidenceCount": 129
+    },
+    {
+      "type": "concept",
+      "title": "수립",
+      "aliases": [],
+      "searchTerms": [
+        "수립"
+      ],
+      "evidenceCount": 128
+    },
+    {
+      "type": "concept",
+      "title": "개정",
+      "aliases": [],
+      "searchTerms": [
+        "개정"
+      ],
+      "evidenceCount": 127
+    },
+    {
+      "type": "control",
+      "title": "재고관리",
+      "aliases": [
+        "재고",
+        "재고실사"
+      ],
+      "searchTerms": [
+        "재고",
+        "재고관리",
+        "재고실사",
+        "수불"
+      ],
+      "evidenceCount": 122
+    },
+    {
+      "type": "concept",
+      "title": "모범",
+      "aliases": [],
+      "searchTerms": [
+        "모범"
+      ],
+      "evidenceCount": 120
+    },
+    {
+      "type": "domain",
+      "title": "자회사",
+      "aliases": [],
+      "searchTerms": [
+        "자회사",
+        "업무",
+        "관리",
+        "실태"
+      ],
+      "evidenceCount": 120
+    },
+    {
+      "type": "concept",
+      "title": "사업",
+      "aliases": [],
+      "searchTerms": [
+        "사업"
+      ],
+      "evidenceCount": 115
+    },
+    {
+      "type": "pattern",
+      "title": "지연",
+      "aliases": [
+        "지연 사례",
+        "지연 지적"
+      ],
+      "searchTerms": [
+        "지연",
+        "미흡",
+        "부적정",
+        "지적"
+      ],
+      "evidenceCount": 107
+    },
+    {
+      "type": "concept",
+      "title": "추진",
+      "aliases": [],
+      "searchTerms": [
+        "추진"
+      ],
+      "evidenceCount": 107
+    },
+    {
+      "type": "domain",
+      "title": "일상감사",
+      "aliases": [],
+      "searchTerms": [
+        "일상감사",
+        "업무",
+        "관리",
+        "실태"
+      ],
+      "evidenceCount": 104
+    },
+    {
+      "type": "domain",
+      "title": "출자회사",
+      "aliases": [],
+      "searchTerms": [
+        "출자회사",
+        "업무",
+        "관리",
+        "실태"
+      ],
+      "evidenceCount": 102
+    },
+    {
+      "type": "concept",
+      "title": "제2회",
+      "aliases": [],
+      "searchTerms": [
+        "제2회"
+      ],
+      "evidenceCount": 101
+    },
+    {
+      "type": "concept",
+      "title": "석유비축분야",
+      "aliases": [],
+      "searchTerms": [
+        "석유비축분야"
+      ],
+      "evidenceCount": 100
+    },
+    {
+      "type": "concept",
+      "title": "현지지도",
+      "aliases": [],
+      "searchTerms": [
+        "현지지도"
+      ],
+      "evidenceCount": 100
+    },
+    {
+      "type": "concept",
+      "title": "확보",
+      "aliases": [],
+      "searchTerms": [
+        "확보"
+      ],
+      "evidenceCount": 95
+    },
+    {
+      "type": "domain",
+      "title": "민원 고객",
+      "aliases": [
+        "민원처리",
+        "고객관리"
+      ],
+      "searchTerms": [
+        "민원",
+        "고객",
+        "민원처리",
+        "상담",
+        "서비스"
+      ],
+      "evidenceCount": 94
+    },
+    {
+      "type": "concept",
+      "title": "제3회",
+      "aliases": [],
+      "searchTerms": [
+        "제3회"
+      ],
+      "evidenceCount": 93
+    },
+    {
+      "type": "concept",
+      "title": "적정성",
+      "aliases": [],
+      "searchTerms": [
+        "적정성"
+      ],
+      "evidenceCount": 90
+    },
+    {
+      "type": "concept",
+      "title": "추진실태",
+      "aliases": [],
+      "searchTerms": [
+        "추진실태"
+      ],
+      "evidenceCount": 88
+    },
+    {
+      "type": "concept",
+      "title": "공감",
+      "aliases": [],
+      "searchTerms": [
+        "공감"
+      ],
+      "evidenceCount": 86
+    },
+    {
+      "type": "concept",
+      "title": "구축",
+      "aliases": [],
+      "searchTerms": [
+        "구축"
+      ],
+      "evidenceCount": 85
+    },
+    {
+      "type": "concept",
+      "title": "공항",
+      "aliases": [],
+      "searchTerms": [
+        "공항"
+      ],
+      "evidenceCount": 82
+    },
+    {
+      "type": "concept",
+      "title": "-공개문",
+      "aliases": [],
+      "searchTerms": [
+        "-공개문"
+      ],
+      "evidenceCount": 80
+    },
+    {
+      "type": "concept",
+      "title": "향상",
+      "aliases": [],
+      "searchTerms": [
+        "향상"
+      ],
+      "evidenceCount": 78
+    },
+    {
+      "type": "concept",
+      "title": "사회적",
+      "aliases": [],
+      "searchTerms": [
+        "사회적"
+      ],
+      "evidenceCount": 77
+    },
+    {
+      "type": "concept",
+      "title": "개선을",
+      "aliases": [],
+      "searchTerms": [
+        "개선을"
+      ],
+      "evidenceCount": 76
+    },
+    {
+      "type": "concept",
+      "title": "처분요구서-공개문",
+      "aliases": [],
+      "searchTerms": [
+        "처분요구서-공개문"
+      ],
+      "evidenceCount": 76
+    },
+    {
+      "type": "basis",
+      "title": "규정",
+      "aliases": [],
+      "searchTerms": [
+        "규정"
+      ],
+      "evidenceCount": 74
+    },
+    {
+      "type": "concept",
+      "title": "설비",
+      "aliases": [],
+      "searchTerms": [
+        "설비"
+      ],
+      "evidenceCount": 74
+    },
+    {
+      "type": "concept",
+      "title": "수변사업단",
+      "aliases": [],
+      "searchTerms": [
+        "수변사업단"
+      ],
+      "evidenceCount": 74
+    },
+    {
+      "type": "concept",
+      "title": "제1회",
+      "aliases": [],
+      "searchTerms": [
+        "제1회"
+      ],
+      "evidenceCount": 72
+    },
+    {
+      "type": "concept",
+      "title": "지원",
+      "aliases": [],
+      "searchTerms": [
+        "지원"
+      ],
+      "evidenceCount": 70
+    },
+    {
+      "type": "concept",
+      "title": "처분서",
+      "aliases": [],
+      "searchTerms": [
+        "처분서"
+      ],
+      "evidenceCount": 70
+    },
+    {
+      "type": "concept",
+      "title": "직원",
+      "aliases": [],
+      "searchTerms": [
+        "직원"
+      ],
+      "evidenceCount": 68
+    },
+    {
+      "type": "concept",
+      "title": "김해공항",
+      "aliases": [],
+      "searchTerms": [
+        "김해공항"
+      ],
+      "evidenceCount": 67
+    },
+    {
+      "type": "concept",
+      "title": "지급",
+      "aliases": [],
+      "searchTerms": [
+        "지급"
+      ],
+      "evidenceCount": 67
+    },
+    {
+      "type": "concept",
+      "title": "보완",
+      "aliases": [],
+      "searchTerms": [
+        "보완"
+      ],
+      "evidenceCount": 66
+    },
+    {
+      "type": "concept",
+      "title": "제주공항",
+      "aliases": [],
+      "searchTerms": [
+        "제주공항"
+      ],
+      "evidenceCount": 66
+    },
+    {
+      "type": "concept",
+      "title": "김포공항",
+      "aliases": [],
+      "searchTerms": [
+        "김포공항"
+      ],
+      "evidenceCount": 65
+    },
+    {
+      "type": "concept",
+      "title": "적용",
+      "aliases": [],
+      "searchTerms": [
+        "적용"
+      ],
+      "evidenceCount": 65
+    },
+    {
+      "type": "concept",
+      "title": "분야",
+      "aliases": [],
+      "searchTerms": [
+        "분야"
+      ],
+      "evidenceCount": 64
+    },
+    {
+      "type": "concept",
+      "title": "개선으로",
+      "aliases": [],
+      "searchTerms": [
+        "개선으로"
+      ],
+      "evidenceCount": 62
+    },
+    {
+      "type": "concept",
+      "title": "비용",
+      "aliases": [],
+      "searchTerms": [
+        "비용"
+      ],
+      "evidenceCount": 62
+    },
+    {
+      "type": "concept",
+      "title": "설치",
+      "aliases": [],
+      "searchTerms": [
+        "설치"
+      ],
+      "evidenceCount": 62
+    },
+    {
+      "type": "concept",
+      "title": "건설현장",
+      "aliases": [],
+      "searchTerms": [
+        "건설현장"
+      ],
+      "evidenceCount": 61
+    },
+    {
+      "type": "concept",
+      "title": "조치요구",
+      "aliases": [],
+      "searchTerms": [
+        "조치요구"
+      ],
+      "evidenceCount": 61
+    },
+    {
+      "type": "concept",
+      "title": "리스트",
+      "aliases": [],
+      "searchTerms": [
+        "리스트"
+      ],
+      "evidenceCount": 60
+    },
+    {
+      "type": "concept",
+      "title": "방안",
+      "aliases": [],
+      "searchTerms": [
+        "방안"
+      ],
+      "evidenceCount": 60
+    },
+    {
+      "type": "concept",
+      "title": "방만경영",
+      "aliases": [],
+      "searchTerms": [
+        "방만경영"
+      ],
+      "evidenceCount": 59
+    },
+    {
+      "type": "concept",
+      "title": "우수업무사례",
+      "aliases": [],
+      "searchTerms": [
+        "우수업무사례"
+      ],
+      "evidenceCount": 59
+    },
+    {
+      "type": "concept",
+      "title": "해외사업",
+      "aliases": [],
+      "searchTerms": [
+        "해외사업"
+      ],
+      "evidenceCount": 59
+    },
+    {
+      "type": "concept",
+      "title": "경영",
+      "aliases": [],
+      "searchTerms": [
+        "경영"
+      ],
+      "evidenceCount": 58
+    },
+    {
+      "type": "concept",
+      "title": "음영",
+      "aliases": [],
+      "searchTerms": [
+        "음영"
+      ],
+      "evidenceCount": 58
+    },
+    {
+      "type": "concept",
+      "title": "○○공항",
+      "aliases": [],
+      "searchTerms": [
+        "○○공항"
+      ],
+      "evidenceCount": 56
+    },
+    {
+      "type": "concept",
+      "title": "현지조치-공개문",
+      "aliases": [],
+      "searchTerms": [
+        "현지조치-공개문"
+      ],
+      "evidenceCount": 56
+    },
+    {
+      "type": "domain",
+      "title": "건설공사",
+      "aliases": [],
+      "searchTerms": [
+        "건설공사",
+        "업무",
+        "관리",
+        "실태"
+      ],
+      "evidenceCount": 55
+    },
+    {
+      "type": "concept",
+      "title": "증대",
+      "aliases": [],
+      "searchTerms": [
+        "증대"
+      ],
+      "evidenceCount": 55
+    },
+    {
+      "type": "concept",
+      "title": "변경",
+      "aliases": [],
+      "searchTerms": [
+        "변경"
+      ],
+      "evidenceCount": 54
+    },
+    {
+      "type": "concept",
+      "title": "산정",
+      "aliases": [],
+      "searchTerms": [
+        "산정"
+      ],
+      "evidenceCount": 54
+    },
+    {
+      "type": "concept",
+      "title": "이행",
+      "aliases": [],
+      "searchTerms": [
+        "이행"
+      ],
+      "evidenceCount": 54
+    },
+    {
+      "type": "concept",
+      "title": "적극",
+      "aliases": [],
+      "searchTerms": [
+        "적극"
+      ],
+      "evidenceCount": 54
+    },
+    {
+      "type": "concept",
+      "title": "부적절",
+      "aliases": [],
+      "searchTerms": [
+        "부적절"
+      ],
+      "evidenceCount": 53
+    },
+    {
+      "type": "concept",
+      "title": "정비",
+      "aliases": [],
+      "searchTerms": [
+        "정비"
+      ],
+      "evidenceCount": 53
+    },
+    {
+      "type": "concept",
+      "title": "확대",
+      "aliases": [],
+      "searchTerms": [
+        "확대"
+      ],
+      "evidenceCount": 53
+    },
+    {
+      "type": "concept",
+      "title": "수자원",
+      "aliases": [],
+      "searchTerms": [
+        "수자원"
+      ],
+      "evidenceCount": 52
+    },
+    {
+      "type": "concept",
+      "title": "목록",
+      "aliases": [],
+      "searchTerms": [
+        "목록"
+      ],
+      "evidenceCount": 51
+    },
+    {
+      "type": "concept",
+      "title": "사용",
+      "aliases": [],
+      "searchTerms": [
+        "사용"
+      ],
+      "evidenceCount": 51
+    },
+    {
+      "type": "concept",
+      "title": "설계",
+      "aliases": [],
+      "searchTerms": [
+        "설계"
+      ],
+      "evidenceCount": 51
+    },
+    {
+      "type": "concept",
+      "title": "우수업무",
+      "aliases": [],
+      "searchTerms": [
+        "우수업무"
+      ],
+      "evidenceCount": 51
+    },
+    {
+      "type": "concept",
+      "title": "제1차",
+      "aliases": [],
+      "searchTerms": [
+        "제1차"
+      ],
+      "evidenceCount": 51
+    },
+    {
+      "type": "concept",
+      "title": "조치",
+      "aliases": [],
+      "searchTerms": [
+        "조치"
+      ],
+      "evidenceCount": 51
+    },
+    {
+      "type": "concept",
+      "title": "개발",
+      "aliases": [],
+      "searchTerms": [
+        "개발"
+      ],
+      "evidenceCount": 50
+    },
+    {
+      "type": "concept",
+      "title": "잘못",
+      "aliases": [],
+      "searchTerms": [
+        "잘못"
+      ],
+      "evidenceCount": 50
+    },
+    {
+      "type": "concept",
+      "title": "구매",
+      "aliases": [],
+      "searchTerms": [
+        "구매"
+      ],
+      "evidenceCount": 49
+    },
+    {
+      "type": "concept",
+      "title": "발전소",
+      "aliases": [],
+      "searchTerms": [
+        "발전소"
+      ],
+      "evidenceCount": 49
+    },
+    {
+      "type": "concept",
+      "title": "실현",
+      "aliases": [],
+      "searchTerms": [
+        "실현"
+      ],
+      "evidenceCount": 48
+    },
+    {
+      "type": "concept",
+      "title": "ESG",
+      "aliases": [],
+      "searchTerms": [
+        "ESG"
+      ],
+      "evidenceCount": 48
+    },
+    {
+      "type": "concept",
+      "title": "붙임",
+      "aliases": [],
+      "searchTerms": [
+        "붙임"
+      ],
+      "evidenceCount": 47
+    },
+    {
+      "type": "concept",
+      "title": "계획",
+      "aliases": [],
+      "searchTerms": [
+        "계획"
+      ],
+      "evidenceCount": 46
+    },
+    {
+      "type": "concept",
+      "title": "적극적인",
+      "aliases": [],
+      "searchTerms": [
+        "적극적인"
+      ],
+      "evidenceCount": 46
+    },
+    {
+      "type": "concept",
+      "title": "제도",
+      "aliases": [],
+      "searchTerms": [
+        "제도"
+      ],
+      "evidenceCount": 46
+    },
+    {
+      "type": "concept",
+      "title": "창출",
+      "aliases": [],
+      "searchTerms": [
+        "창출"
+      ],
+      "evidenceCount": 46
+    },
+    {
+      "type": "basis",
+      "title": "공공기관 운영법",
+      "aliases": [
+        "공공기관의 운영에 관한 법률"
+      ],
+      "searchTerms": [
+        "공공기관 운영법",
+        "공공기관의 운영에 관한 법률",
+        "공공기관"
+      ],
+      "evidenceCount": 45
+    },
+    {
+      "type": "concept",
+      "title": "달성",
+      "aliases": [],
+      "searchTerms": [
+        "달성"
+      ],
+      "evidenceCount": 45
+    },
+    {
+      "type": "concept",
+      "title": "수행",
+      "aliases": [],
+      "searchTerms": [
+        "수행"
+      ],
+      "evidenceCount": 45
+    },
+    {
+      "type": "concept",
+      "title": "일람표",
+      "aliases": [],
+      "searchTerms": [
+        "일람표"
+      ],
+      "evidenceCount": 45
+    },
+    {
+      "type": "concept",
+      "title": "최초",
+      "aliases": [],
+      "searchTerms": [
+        "최초"
+      ],
+      "evidenceCount": 45
+    },
+    {
+      "type": "concept",
+      "title": "프로세스",
+      "aliases": [],
+      "searchTerms": [
+        "프로세스"
+      ],
+      "evidenceCount": 45
+    },
+    {
+      "type": "concept",
+      "title": "기관운영",
+      "aliases": [],
+      "searchTerms": [
+        "기관운영"
+      ],
+      "evidenceCount": 44
+    },
+    {
+      "type": "concept",
+      "title": "노력",
+      "aliases": [],
+      "searchTerms": [
+        "노력"
+      ],
+      "evidenceCount": 44
+    },
+    {
+      "type": "concept",
+      "title": "블라인드",
+      "aliases": [],
+      "searchTerms": [
+        "블라인드"
+      ],
+      "evidenceCount": 43
+    },
+    {
+      "type": "concept",
+      "title": "사례",
+      "aliases": [],
+      "searchTerms": [
+        "사례"
+      ],
+      "evidenceCount": 43
+    },
+    {
+      "type": "concept",
+      "title": "우수",
+      "aliases": [],
+      "searchTerms": [
+        "우수"
+      ],
+      "evidenceCount": 43
+    },
+    {
+      "type": "concept",
+      "title": "인천",
+      "aliases": [],
+      "searchTerms": [
+        "인천"
+      ],
+      "evidenceCount": 43
+    },
+    {
+      "type": "concept",
+      "title": "적기",
+      "aliases": [],
+      "searchTerms": [
+        "적기"
+      ],
+      "evidenceCount": 43
+    },
+    {
+      "type": "concept",
+      "title": "코로나19",
+      "aliases": [],
+      "searchTerms": [
+        "코로나19"
+      ],
+      "evidenceCount": 43
+    },
+    {
+      "type": "concept",
+      "title": "운영에",
+      "aliases": [],
+      "searchTerms": [
+        "운영에"
+      ],
+      "evidenceCount": 42
+    },
+    {
+      "type": "concept",
+      "title": "선정",
+      "aliases": [],
+      "searchTerms": [
+        "선정"
+      ],
+      "evidenceCount": 41
+    },
+    {
+      "type": "concept",
+      "title": "설치에",
+      "aliases": [],
+      "searchTerms": [
+        "설치에"
+      ],
+      "evidenceCount": 41
+    },
+    {
+      "type": "concept",
+      "title": "수도사업단",
+      "aliases": [],
+      "searchTerms": [
+        "수도사업단"
+      ],
+      "evidenceCount": 41
+    },
+    {
+      "type": "concept",
+      "title": "업무용",
+      "aliases": [],
+      "searchTerms": [
+        "업무용"
+      ],
+      "evidenceCount": 41
+    },
+    {
+      "type": "concept",
+      "title": "자체",
+      "aliases": [],
+      "searchTerms": [
+        "자체"
+      ],
+      "evidenceCount": 41
+    },
+    {
+      "type": "concept",
+      "title": "통보-공개문",
+      "aliases": [],
+      "searchTerms": [
+        "통보-공개문"
+      ],
+      "evidenceCount": 41
+    },
+    {
+      "type": "concept",
+      "title": "활용한",
+      "aliases": [],
+      "searchTerms": [
+        "활용한"
+      ],
+      "evidenceCount": 41
+    },
+    {
+      "type": "concept",
+      "title": "사택",
+      "aliases": [],
+      "searchTerms": [
+        "사택"
+      ],
+      "evidenceCount": 40
+    },
+    {
+      "type": "concept",
+      "title": "사업소",
+      "aliases": [],
+      "searchTerms": [
+        "사업소"
+      ],
+      "evidenceCount": 39
+    },
+    {
+      "type": "concept",
+      "title": "적극적",
+      "aliases": [],
+      "searchTerms": [
+        "적극적"
+      ],
+      "evidenceCount": 39
+    },
+    {
+      "type": "concept",
+      "title": "기반",
+      "aliases": [],
+      "searchTerms": [
+        "기반"
+      ],
+      "evidenceCount": 38
+    },
+    {
+      "type": "pattern",
+      "title": "미이행",
+      "aliases": [
+        "미이행 사례",
+        "미이행 지적"
+      ],
+      "searchTerms": [
+        "미이행",
+        "미흡",
+        "부적정",
+        "지적"
+      ],
+      "evidenceCount": 38
+    },
+    {
+      "type": "concept",
+      "title": "신뢰도",
+      "aliases": [],
+      "searchTerms": [
+        "신뢰도"
+      ],
+      "evidenceCount": 38
+    },
+    {
+      "type": "concept",
+      "title": "연료전지",
+      "aliases": [],
+      "searchTerms": [
+        "연료전지"
+      ],
+      "evidenceCount": 38
+    },
+    {
+      "type": "concept",
+      "title": "전사",
+      "aliases": [],
+      "searchTerms": [
+        "전사"
+      ],
+      "evidenceCount": 38
+    },
+    {
+      "type": "concept",
+      "title": "해외",
+      "aliases": [],
+      "searchTerms": [
+        "해외"
+      ],
+      "evidenceCount": 38
+    },
+    {
+      "type": "concept",
+      "title": "고객",
+      "aliases": [],
+      "searchTerms": [
+        "고객"
+      ],
+      "evidenceCount": 37
+    },
+    {
+      "type": "concept",
+      "title": "법인",
+      "aliases": [],
+      "searchTerms": [
+        "법인"
+      ],
+      "evidenceCount": 37
+    },
+    {
+      "type": "concept",
+      "title": "설계변경",
+      "aliases": [],
+      "searchTerms": [
+        "설계변경"
+      ],
+      "evidenceCount": 37
+    },
+    {
+      "type": "concept",
+      "title": "신고",
+      "aliases": [],
+      "searchTerms": [
+        "신고"
+      ],
+      "evidenceCount": 37
+    },
+    {
+      "type": "concept",
+      "title": "통합",
+      "aliases": [],
+      "searchTerms": [
+        "통합"
+      ],
+      "evidenceCount": 37
+    },
+    {
+      "type": "concept",
+      "title": "●●공항",
+      "aliases": [],
+      "searchTerms": [
+        "●●공항"
+      ],
+      "evidenceCount": 36
+    },
+    {
+      "type": "concept",
+      "title": "방지",
+      "aliases": [],
+      "searchTerms": [
+        "방지"
+      ],
+      "evidenceCount": 36
+    },
+    {
+      "type": "concept",
+      "title": "서비스",
+      "aliases": [],
+      "searchTerms": [
+        "서비스"
+      ],
+      "evidenceCount": 36
+    },
+    {
+      "type": "concept",
+      "title": "선제적",
+      "aliases": [],
+      "searchTerms": [
+        "선제적"
+      ],
+      "evidenceCount": 36
+    },
+    {
+      "type": "concept",
+      "title": "시정사항",
+      "aliases": [],
+      "searchTerms": [
+        "시정사항"
+      ],
+      "evidenceCount": 36
+    },
+    {
+      "type": "concept",
+      "title": "영동에코",
+      "aliases": [],
+      "searchTerms": [
+        "영동에코"
+      ],
+      "evidenceCount": 36
+    },
+    {
+      "type": "concept",
+      "title": "자재",
+      "aliases": [],
+      "searchTerms": [
+        "자재"
+      ],
+      "evidenceCount": 36
+    },
+    {
+      "type": "concept",
+      "title": "체계",
+      "aliases": [],
+      "searchTerms": [
+        "체계"
+      ],
+      "evidenceCount": 36
+    },
+    {
+      "type": "concept",
+      "title": "가치",
+      "aliases": [],
+      "searchTerms": [
+        "가치"
+      ],
+      "evidenceCount": 35
+    },
+    {
+      "type": "basis",
+      "title": "방법",
+      "aliases": [],
+      "searchTerms": [
+        "방법"
+      ],
+      "evidenceCount": 35
+    },
+    {
+      "type": "concept",
+      "title": "운영관리",
+      "aliases": [],
+      "searchTerms": [
+        "운영관리"
+      ],
+      "evidenceCount": 35
+    },
+    {
+      "type": "concept",
+      "title": "이윤율",
+      "aliases": [],
+      "searchTerms": [
+        "이윤율"
+      ],
+      "evidenceCount": 35
+    },
+    {
+      "type": "concept",
+      "title": "조정",
+      "aliases": [],
+      "searchTerms": [
+        "조정"
+      ],
+      "evidenceCount": 35
+    },
+    {
+      "type": "concept",
+      "title": "○○",
+      "aliases": [],
+      "searchTerms": [
+        "○○"
+      ],
+      "evidenceCount": 34
+    },
+    {
+      "type": "concept",
+      "title": "대응",
+      "aliases": [],
+      "searchTerms": [
+        "대응"
+      ],
+      "evidenceCount": 34
+    },
+    {
+      "type": "concept",
+      "title": "불량",
+      "aliases": [],
+      "searchTerms": [
+        "불량"
+      ],
+      "evidenceCount": 34
+    },
+    {
+      "type": "concept",
+      "title": "상반기",
+      "aliases": [],
+      "searchTerms": [
+        "상반기"
+      ],
+      "evidenceCount": 34
+    },
+    {
+      "type": "concept",
+      "title": "수범사례",
+      "aliases": [],
+      "searchTerms": [
+        "수범사례"
+      ],
+      "evidenceCount": 34
+    },
+    {
+      "type": "concept",
+      "title": "프로그램",
+      "aliases": [],
+      "searchTerms": [
+        "프로그램"
+      ],
+      "evidenceCount": 34
+    },
+    {
+      "type": "concept",
+      "title": "회사",
+      "aliases": [],
+      "searchTerms": [
+        "회사"
+      ],
+      "evidenceCount": 34
+    },
+    {
+      "type": "concept",
+      "title": "군산공항",
+      "aliases": [],
+      "searchTerms": [
+        "군산공항"
+      ],
+      "evidenceCount": 33
+    },
+    {
+      "type": "concept",
+      "title": "김동식",
+      "aliases": [],
+      "searchTerms": [
+        "김동식"
+      ],
+      "evidenceCount": 33
+    },
+    {
+      "type": "concept",
+      "title": "붙임1",
+      "aliases": [],
+      "searchTerms": [
+        "붙임1"
+      ],
+      "evidenceCount": 33
+    },
+    {
+      "type": "concept",
+      "title": "사천공항",
+      "aliases": [],
+      "searchTerms": [
+        "사천공항"
+      ],
+      "evidenceCount": 33
+    },
+    {
+      "type": "concept",
+      "title": "양수발전소",
+      "aliases": [],
+      "searchTerms": [
+        "양수발전소"
+      ],
+      "evidenceCount": 33
+    },
+    {
+      "type": "concept",
+      "title": "일반관리비율",
+      "aliases": [],
+      "searchTerms": [
+        "일반관리비율"
+      ],
+      "evidenceCount": 33
+    },
+    {
+      "type": "concept",
+      "title": "지원사업",
+      "aliases": [],
+      "searchTerms": [
+        "지원사업"
+      ],
+      "evidenceCount": 33
+    },
+    {
+      "type": "concept",
+      "title": "공급",
+      "aliases": [],
+      "searchTerms": [
+        "공급"
+      ],
+      "evidenceCount": 32
+    },
+    {
+      "type": "concept",
+      "title": "도계광업소",
+      "aliases": [],
+      "searchTerms": [
+        "도계광업소"
+      ],
+      "evidenceCount": 32
+    },
+    {
+      "type": "concept",
+      "title": "최소화",
+      "aliases": [],
+      "searchTerms": [
+        "최소화"
+      ],
+      "evidenceCount": 32
+    },
+    {
+      "type": "concept",
+      "title": "한국전력",
+      "aliases": [],
+      "searchTerms": [
+        "한국전력"
+      ],
+      "evidenceCount": 32
+    },
+    {
+      "type": "concept",
+      "title": "활성화",
+      "aliases": [],
+      "searchTerms": [
+        "활성화"
+      ],
+      "evidenceCount": 32
+    },
+    {
+      "type": "concept",
+      "title": "국내",
+      "aliases": [],
+      "searchTerms": [
+        "국내"
+      ],
+      "evidenceCount": 31
+    },
+    {
+      "type": "concept",
+      "title": "비용절감",
+      "aliases": [],
+      "searchTerms": [
+        "비용절감"
+      ],
+      "evidenceCount": 31
+    },
+    {
+      "type": "concept",
+      "title": "수익",
+      "aliases": [],
+      "searchTerms": [
+        "수익"
+      ],
+      "evidenceCount": 31
+    },
+    {
+      "type": "concept",
+      "title": "안정성",
+      "aliases": [],
+      "searchTerms": [
+        "안정성"
+      ],
+      "evidenceCount": 31
+    },
+    {
+      "type": "concept",
+      "title": "조직문화",
+      "aliases": [],
+      "searchTerms": [
+        "조직문화"
+      ],
+      "evidenceCount": 31
+    },
+    {
+      "type": "control",
+      "title": "평가",
+      "aliases": [
+        "평가 관리",
+        "평가 확인"
+      ],
+      "searchTerms": [
+        "평가",
+        "관리",
+        "확인",
+        "점검"
+      ],
+      "evidenceCount": 31
+    },
+    {
+      "type": "concept",
+      "title": "◎◎공항",
+      "aliases": [],
+      "searchTerms": [
+        "◎◎공항"
+      ],
+      "evidenceCount": 30
+    },
+    {
+      "type": "concept",
+      "title": "고성",
+      "aliases": [],
+      "searchTerms": [
+        "고성"
+      ],
+      "evidenceCount": 30
+    },
+    {
+      "type": "concept",
+      "title": "공급분야",
+      "aliases": [],
+      "searchTerms": [
+        "공급분야"
+      ],
+      "evidenceCount": 30
+    },
+    {
+      "type": "concept",
+      "title": "대구공항",
+      "aliases": [],
+      "searchTerms": [
+        "대구공항"
+      ],
+      "evidenceCount": 30
+    },
+    {
+      "type": "concept",
+      "title": "무안공항",
+      "aliases": [],
+      "searchTerms": [
+        "무안공항"
+      ],
+      "evidenceCount": 30
+    },
+    {
+      "type": "pattern",
+      "title": "미수립",
+      "aliases": [
+        "미수립 사례",
+        "미수립 지적"
+      ],
+      "searchTerms": [
+        "미수립",
+        "미흡",
+        "부적정",
+        "지적"
+      ],
+      "evidenceCount": 30
+    },
+    {
+      "type": "concept",
+      "title": "미실시",
+      "aliases": [],
+      "searchTerms": [
+        "미실시"
+      ],
+      "evidenceCount": 30
+    },
+    {
+      "type": "concept",
+      "title": "발생",
+      "aliases": [],
+      "searchTerms": [
+        "발생"
+      ],
+      "evidenceCount": 30
+    },
+    {
+      "type": "concept",
+      "title": "삼천포",
+      "aliases": [],
+      "searchTerms": [
+        "삼천포"
+      ],
+      "evidenceCount": 30
+    },
+    {
+      "type": "concept",
+      "title": "안정적",
+      "aliases": [],
+      "searchTerms": [
+        "안정적"
+      ],
+      "evidenceCount": 30
+    },
+    {
+      "type": "concept",
+      "title": "우수3",
+      "aliases": [],
+      "searchTerms": [
+        "우수3"
+      ],
+      "evidenceCount": 30
+    },
+    {
+      "type": "concept",
+      "title": "장기",
+      "aliases": [],
+      "searchTerms": [
+        "장기"
+      ],
+      "evidenceCount": 30
+    },
+    {
+      "type": "concept",
+      "title": "책무",
+      "aliases": [],
+      "searchTerms": [
+        "책무"
+      ],
+      "evidenceCount": 30
+    },
+    {
+      "type": "concept",
+      "title": "도입",
+      "aliases": [],
+      "searchTerms": [
+        "도입"
+      ],
+      "evidenceCount": 29
+    },
+    {
+      "type": "concept",
+      "title": "마케팅",
+      "aliases": [],
+      "searchTerms": [
+        "마케팅"
+      ],
+      "evidenceCount": 29
+    },
+    {
+      "type": "concept",
+      "title": "명확화",
+      "aliases": [],
+      "searchTerms": [
+        "명확화"
+      ],
+      "evidenceCount": 29
+    },
+    {
+      "type": "concept",
+      "title": "사규",
+      "aliases": [],
+      "searchTerms": [
+        "사규"
+      ],
+      "evidenceCount": 29
+    },
+    {
+      "type": "concept",
+      "title": "소보수",
+      "aliases": [],
+      "searchTerms": [
+        "소보수"
+      ],
+      "evidenceCount": 29
+    },
+    {
+      "type": "concept",
+      "title": "여수공항",
+      "aliases": [],
+      "searchTerms": [
+        "여수공항"
+      ],
+      "evidenceCount": 29
+    },
+    {
+      "type": "concept",
+      "title": "울산공항",
+      "aliases": [],
+      "searchTerms": [
+        "울산공항"
+      ],
+      "evidenceCount": 29
+    },
+    {
+      "type": "concept",
+      "title": "제도개선",
+      "aliases": [],
+      "searchTerms": [
+        "제도개선"
+      ],
+      "evidenceCount": 29
+    },
+    {
+      "type": "concept",
+      "title": "처리실태",
+      "aliases": [],
+      "searchTerms": [
+        "처리실태"
+      ],
+      "evidenceCount": 29
+    },
+    {
+      "type": "concept",
+      "title": "관련자",
+      "aliases": [],
+      "searchTerms": [
+        "관련자"
+      ],
+      "evidenceCount": 28
+    },
+    {
+      "type": "concept",
+      "title": "관리체계",
+      "aliases": [],
+      "searchTerms": [
+        "관리체계"
+      ],
+      "evidenceCount": 28
+    },
+    {
+      "type": "concept",
+      "title": "기관",
+      "aliases": [],
+      "searchTerms": [
+        "기관"
+      ],
+      "evidenceCount": 28
+    },
+    {
+      "type": "concept",
+      "title": "발전설비",
+      "aliases": [],
+      "searchTerms": [
+        "발전설비"
+      ],
+      "evidenceCount": 28
+    },
+    {
+      "type": "concept",
+      "title": "신규",
+      "aliases": [],
+      "searchTerms": [
+        "신규"
+      ],
+      "evidenceCount": 28
+    },
+    {
+      "type": "concept",
+      "title": "실시",
+      "aliases": [],
+      "searchTerms": [
+        "실시"
+      ],
+      "evidenceCount": 28
+    },
+    {
+      "type": "concept",
+      "title": "조성",
+      "aliases": [],
+      "searchTerms": [
+        "조성"
+      ],
+      "evidenceCount": 28
+    },
+    {
+      "type": "concept",
+      "title": "주차장",
+      "aliases": [],
+      "searchTerms": [
+        "주차장"
+      ],
+      "evidenceCount": 28
+    },
+    {
+      "type": "concept",
+      "title": "중점관리대상자",
+      "aliases": [],
+      "searchTerms": [
+        "중점관리대상자"
+      ],
+      "evidenceCount": 28
+    },
+    {
+      "type": "concept",
+      "title": "포항공항",
+      "aliases": [],
+      "searchTerms": [
+        "포항공항"
+      ],
+      "evidenceCount": 28
+    },
+    {
+      "type": "concept",
+      "title": "포항영덕건설사업단",
+      "aliases": [],
+      "searchTerms": [
+        "포항영덕건설사업단"
+      ],
+      "evidenceCount": 28
+    },
+    {
+      "type": "concept",
+      "title": "하반기",
+      "aliases": [],
+      "searchTerms": [
+        "하반기"
+      ],
+      "evidenceCount": 28
+    },
+    {
+      "type": "concept",
+      "title": "활용",
+      "aliases": [],
+      "searchTerms": [
+        "활용"
+      ],
+      "evidenceCount": 28
+    },
+    {
+      "type": "concept",
+      "title": "효율성",
+      "aliases": [],
+      "searchTerms": [
+        "효율성"
+      ],
+      "evidenceCount": 28
+    },
+    {
+      "type": "concept",
+      "title": "공개용처분요구서",
+      "aliases": [],
+      "searchTerms": [
+        "공개용처분요구서"
+      ],
+      "evidenceCount": 27
+    },
+    {
+      "type": "concept",
+      "title": "관리방안",
+      "aliases": [],
+      "searchTerms": [
+        "관리방안"
+      ],
+      "evidenceCount": 27
+    },
+    {
+      "type": "domain",
+      "title": "기술연구원",
+      "aliases": [],
+      "searchTerms": [
+        "기술연구원",
+        "업무",
+        "관리",
+        "실태"
+      ],
+      "evidenceCount": 27
+    },
+    {
+      "type": "concept",
+      "title": "대상",
+      "aliases": [],
+      "searchTerms": [
+        "대상"
+      ],
+      "evidenceCount": 27
+    },
+    {
+      "type": "concept",
+      "title": "사업장",
+      "aliases": [],
+      "searchTerms": [
+        "사업장"
+      ],
+      "evidenceCount": 27
+    },
+    {
+      "type": "concept",
+      "title": "사후관리",
+      "aliases": [],
+      "searchTerms": [
+        "사후관리"
+      ],
+      "evidenceCount": 27
+    },
+    {
+      "type": "concept",
+      "title": "수도권",
+      "aliases": [],
+      "searchTerms": [
+        "수도권"
+      ],
+      "evidenceCount": 27
+    },
+    {
+      "type": "concept",
+      "title": "수도권철도차량정비단",
+      "aliases": [],
+      "searchTerms": [
+        "수도권철도차량정비단"
+      ],
+      "evidenceCount": 27
+    },
+    {
+      "type": "concept",
+      "title": "요구서",
+      "aliases": [],
+      "searchTerms": [
+        "요구서"
+      ],
+      "evidenceCount": 27
+    },
+    {
+      "type": "control",
+      "title": "유지관리",
+      "aliases": [
+        "유지관리 관리",
+        "유지관리 확인"
+      ],
+      "searchTerms": [
+        "유지관리",
+        "관리",
+        "확인",
+        "점검"
+      ],
+      "evidenceCount": 27
+    },
+    {
+      "type": "concept",
+      "title": "임시첨부",
+      "aliases": [],
+      "searchTerms": [
+        "임시첨부"
+      ],
+      "evidenceCount": 27
+    },
+    {
+      "type": "concept",
+      "title": "입력",
+      "aliases": [],
+      "searchTerms": [
+        "입력"
+      ],
+      "evidenceCount": 27
+    },
+    {
+      "type": "concept",
+      "title": "적정",
+      "aliases": [],
+      "searchTerms": [
+        "적정"
+      ],
+      "evidenceCount": 27
+    },
+    {
+      "type": "concept",
+      "title": "처분서-공개문",
+      "aliases": [],
+      "searchTerms": [
+        "처분서-공개문"
+      ],
+      "evidenceCount": 27
+    },
+    {
+      "type": "domain",
+      "title": "철도연구원",
+      "aliases": [],
+      "searchTerms": [
+        "철도연구원",
+        "업무",
+        "관리",
+        "실태"
+      ],
+      "evidenceCount": 27
+    },
+    {
+      "type": "concept",
+      "title": "항공기술훈련원",
+      "aliases": [],
+      "searchTerms": [
+        "항공기술훈련원"
+      ],
+      "evidenceCount": 27
+    },
+    {
+      "type": "concept",
+      "title": "감독",
+      "aliases": [],
+      "searchTerms": [
+        "감독"
+      ],
+      "evidenceCount": 26
+    },
+    {
+      "type": "concept",
+      "title": "감사결과보고서",
+      "aliases": [],
+      "searchTerms": [
+        "감사결과보고서"
+      ],
+      "evidenceCount": 26
+    },
+    {
+      "type": "domain",
+      "title": "공사비",
+      "aliases": [],
+      "searchTerms": [
+        "공사비",
+        "업무",
+        "관리",
+        "실태"
+      ],
+      "evidenceCount": 26
+    },
+    {
+      "type": "pattern",
+      "title": "과다",
+      "aliases": [
+        "과다 사례",
+        "과다 지적"
+      ],
+      "searchTerms": [
+        "과다",
+        "미흡",
+        "부적정",
+        "지적"
+      ],
+      "evidenceCount": 26
+    },
+    {
+      "type": "concept",
+      "title": "납부",
+      "aliases": [],
+      "searchTerms": [
+        "납부"
+      ],
+      "evidenceCount": 26
+    },
+    {
+      "type": "concept",
+      "title": "대전충남",
+      "aliases": [],
+      "searchTerms": [
+        "대전충남"
+      ],
+      "evidenceCount": 26
+    },
+    {
+      "type": "concept",
+      "title": "변경에",
+      "aliases": [],
+      "searchTerms": [
+        "변경에"
+      ],
+      "evidenceCount": 26
+    },
+    {
+      "type": "concept",
+      "title": "사고",
+      "aliases": [],
+      "searchTerms": [
+        "사고"
+      ],
+      "evidenceCount": 26
+    },
+    {
+      "type": "concept",
+      "title": "소화기",
+      "aliases": [],
+      "searchTerms": [
+        "소화기"
+      ],
+      "evidenceCount": 26
+    },
+    {
+      "type": "concept",
+      "title": "인한",
+      "aliases": [],
+      "searchTerms": [
+        "인한"
+      ],
+      "evidenceCount": 26
+    },
+    {
+      "type": "concept",
+      "title": "제작",
+      "aliases": [],
+      "searchTerms": [
+        "제작"
+      ],
+      "evidenceCount": 26
+    },
+    {
+      "type": "concept",
+      "title": "지역",
+      "aliases": [],
+      "searchTerms": [
+        "지역"
+      ],
+      "evidenceCount": 26
+    },
+    {
+      "type": "concept",
+      "title": "최종완료",
+      "aliases": [],
+      "searchTerms": [
+        "최종완료"
+      ],
+      "evidenceCount": 26
+    },
+    {
+      "type": "concept",
+      "title": "투자비",
+      "aliases": [],
+      "searchTerms": [
+        "투자비"
+      ],
+      "evidenceCount": 26
+    },
+    {
+      "type": "concept",
+      "title": "환경",
+      "aliases": [],
+      "searchTerms": [
+        "환경"
+      ],
+      "evidenceCount": 26
+    },
+    {
+      "type": "concept",
+      "title": "ESG경영",
+      "aliases": [],
+      "searchTerms": [
+        "ESG경영"
+      ],
+      "evidenceCount": 26
+    },
+    {
+      "type": "concept",
+      "title": "☆☆공항",
+      "aliases": [],
+      "searchTerms": [
+        "☆☆공항"
+      ],
+      "evidenceCount": 25
+    },
+    {
+      "type": "concept",
+      "title": "강화를",
+      "aliases": [],
+      "searchTerms": [
+        "강화를"
+      ],
+      "evidenceCount": 25
+    },
+    {
+      "type": "concept",
+      "title": "건설사업단",
+      "aliases": [],
+      "searchTerms": [
+        "건설사업단"
+      ],
+      "evidenceCount": 25
+    },
+    {
+      "type": "concept",
+      "title": "공정성",
+      "aliases": [],
+      "searchTerms": [
+        "공정성"
+      ],
+      "evidenceCount": 25
+    },
+    {
+      "type": "concept",
+      "title": "기관정기감사",
+      "aliases": [],
+      "searchTerms": [
+        "기관정기감사"
+      ],
+      "evidenceCount": 25
+    },
+    {
+      "type": "concept",
+      "title": "단축",
+      "aliases": [],
+      "searchTerms": [
+        "단축"
+      ],
+      "evidenceCount": 25
+    },
+    {
+      "type": "concept",
+      "title": "발전사업",
+      "aliases": [],
+      "searchTerms": [
+        "발전사업"
+      ],
+      "evidenceCount": 25
+    },
+    {
+      "type": "concept",
+      "title": "사업비",
+      "aliases": [],
+      "searchTerms": [
+        "사업비"
+      ],
+      "evidenceCount": 25
+    },
+    {
+      "type": "concept",
+      "title": "송부용",
+      "aliases": [],
+      "searchTerms": [
+        "송부용"
+      ],
+      "evidenceCount": 25
+    },
+    {
+      "type": "concept",
+      "title": "신체검사",
+      "aliases": [],
+      "searchTerms": [
+        "신체검사"
+      ],
+      "evidenceCount": 25
+    },
+    {
+      "type": "concept",
+      "title": "실적",
+      "aliases": [],
+      "searchTerms": [
+        "실적"
+      ],
+      "evidenceCount": 25
+    },
+    {
+      "type": "concept",
+      "title": "에너지",
+      "aliases": [],
+      "searchTerms": [
+        "에너지"
+      ],
+      "evidenceCount": 25
+    },
+    {
+      "type": "concept",
+      "title": "우수1",
+      "aliases": [],
+      "searchTerms": [
+        "우수1"
+      ],
+      "evidenceCount": 25
+    },
+    {
+      "type": "concept",
+      "title": "운용",
+      "aliases": [],
+      "searchTerms": [
+        "운용"
+      ],
+      "evidenceCount": 25
+    },
+    {
+      "type": "concept",
+      "title": "지정",
+      "aliases": [],
+      "searchTerms": [
+        "지정"
+      ],
+      "evidenceCount": 25
+    },
+    {
+      "type": "concept",
+      "title": "처분요구",
+      "aliases": [],
+      "searchTerms": [
+        "처분요구"
+      ],
+      "evidenceCount": 25
+    },
+    {
+      "type": "concept",
+      "title": "청구",
+      "aliases": [],
+      "searchTerms": [
+        "청구"
+      ],
+      "evidenceCount": 25
+    },
+    {
+      "type": "concept",
+      "title": "현지조치요구서",
+      "aliases": [],
+      "searchTerms": [
+        "현지조치요구서"
+      ],
+      "evidenceCount": 25
+    }
+  ]
+}

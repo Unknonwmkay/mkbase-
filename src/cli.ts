@@ -2,11 +2,13 @@ import { sourceRoot, githubBaseUrl, SEARCH_INDEX_LEGACY_PATH, SEARCH_INDEX_MANIF
 import { ingest, reinforceFromIndex } from "./ingest.ts";
 import { search, formatResults } from "./search.ts";
 import { pathExists } from "./fs-utils.ts";
-import { notionSync } from "./notion.ts";
 import { reinforceQuery, formatQueryReinforceSummary } from "./query-reinforce.ts";
 import { sanitizeRawMarkdownPaths } from "./sanitize-paths.ts";
 import { readSearchIndex } from "./search-index.ts";
 import { checkShareReadiness, formatShareCheckResult } from "./share-check.ts";
+import { compileWikiFromIndex, expandWikiFromIndex, formatWikiExpandResult, formatWikiLintResult, formatWikiQueryResult, lintWiki, wikiQuery } from "./wiki.ts";
+import { formatKeywordQuality, formatMetadataQuality, writeQualityReport } from "./quality.ts";
+import { checkLlmReadiness, formatLlmCheckResult } from "./llm-check.ts";
 import type { CommandName } from "./types.ts";
 
 async function main(): Promise<void> {
@@ -24,14 +26,32 @@ async function main(): Promise<void> {
     case "reinforce:query":
       await runReinforceQuery(args);
       return;
-    case "notion:sync":
-      console.log(await notionSync());
+    case "wiki:compile":
+      await runWikiCompile();
+      return;
+    case "wiki:expand":
+      await runWikiExpand();
+      return;
+    case "wiki:query":
+      await runWikiQuery(args);
+      return;
+    case "wiki:lint":
+      await runWikiLint();
+      return;
+    case "quality:metadata":
+      await runMetadataQuality();
+      return;
+    case "quality:keywords":
+      await runKeywordQuality();
       return;
     case "check":
       await runCheck();
       return;
     case "check:share":
       await runShareCheck();
+      return;
+    case "llm:check":
+      await runLlmCheck();
       return;
     case "sanitize:paths":
       await runSanitizePaths();
@@ -97,6 +117,35 @@ async function runReinforce(): Promise<void> {
   console.log("Wiki/Graph/Policy 갱신 완료");
 }
 
+async function runWikiCompile(): Promise<void> {
+  const index = await readSearchIndex();
+  const wikiIndex = await compileWikiFromIndex(index);
+  console.log(`Wiki 컴파일 완료: 노드 ${wikiIndex.nodes.length}개, 연결 ${wikiIndex.edges.length}개`);
+}
+
+async function runWikiExpand(): Promise<void> {
+  const index = await readSearchIndex();
+  const result = await expandWikiFromIndex(index);
+  console.log(formatWikiExpandResult(result));
+}
+
+async function runWikiQuery(args: readonly string[]): Promise<void> {
+  const query = args.find((arg) => !arg.startsWith("--")) || "";
+  if (!query) {
+    throw new Error('검색어가 필요합니다. 예: npm run wiki:query -- "개인정보 위탁관리"');
+  }
+  const result = await wikiQuery(query, readNumberOption(args, "--limit") ?? 10);
+  console.log(formatWikiQueryResult(result));
+}
+
+async function runWikiLint(): Promise<void> {
+  const result = await lintWiki();
+  console.log(formatWikiLintResult(result));
+  if (result.issues.some((issue) => issue.level === "error")) {
+    process.exitCode = 1;
+  }
+}
+
 async function runReinforceQuery(args: readonly string[]): Promise<void> {
   const query = args.find((arg) => !arg.startsWith("--")) || "";
   if (!query) {
@@ -110,7 +159,6 @@ async function runCheck(): Promise<void> {
   const exists = await pathExists(SEARCH_INDEX_MANIFEST_PATH) || await pathExists(SEARCH_INDEX_LEGACY_PATH);
   console.log(`검색 인덱스: ${exists ? "있음" : "없음"}`);
   console.log(`원본 루트: ${sourceRoot()}`);
-  console.log(`GitHub base URL: ${githubBaseUrl() || "미설정"}`);
 }
 
 async function runShareCheck(): Promise<void> {
@@ -121,9 +169,29 @@ async function runShareCheck(): Promise<void> {
   }
 }
 
+async function runLlmCheck(): Promise<void> {
+  const result = await checkLlmReadiness();
+  console.log(formatLlmCheckResult(result));
+  if (result.issues.length > 0) {
+    process.exitCode = 1;
+  }
+}
+
 async function runSanitizePaths(): Promise<void> {
   const summary = await sanitizeRawMarkdownPaths(sourceRoot());
   console.log(`Raw Markdown 경로 정리 완료: ${summary.changedFiles}/${summary.scannedFiles}개 파일 변경`);
+}
+
+async function runMetadataQuality(): Promise<void> {
+  const index = await readSearchIndex();
+  const report = await writeQualityReport(index);
+  console.log(formatMetadataQuality(report));
+}
+
+async function runKeywordQuality(): Promise<void> {
+  const index = await readSearchIndex();
+  const report = await writeQualityReport(index);
+  console.log(formatKeywordQuality(report));
 }
 
 function printHelp(): void {
@@ -135,9 +203,15 @@ function printHelp(): void {
   npm run search -- "검색어" -- --topic IT_감사사례 [--min-score 10]
   npm run reinforce
   npm run reinforce:query -- "검색어" [--topic IT_감사사례] [--min-score 10]
-  npm run notion:sync
+  npm run wiki:compile
+  npm run wiki:expand
+  npm run wiki:query -- "검색어" [--limit 10]
+  npm run wiki:lint
+  npm run quality:metadata
+  npm run quality:keywords
   npm run check
   npm run check:share
+  npm run llm:check
   npm run sanitize:paths
 `);
 }

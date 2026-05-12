@@ -1,11 +1,13 @@
 import { readFile } from "node:fs/promises";
 import { basename, dirname, isAbsolute, join } from "node:path";
 import { readSearchIndex } from "./search-index.ts";
+import { wikiSearchContext } from "./wiki.ts";
 import type { AuditRecord, SearchOptions, SearchResult } from "./types.ts";
 
 export async function search(options: SearchOptions): Promise<readonly SearchResult[]> {
   const index = await readSearchIndex();
-  const queryTokens = tokenizeSearchQuery(options.query);
+  const baseTokens = tokenizeSearchQuery(options.query);
+  const wikiContext = await wikiSearchContext(options.query, baseTokens);
   const results: SearchResult[] = [];
 
   for (const record of index.records) {
@@ -17,9 +19,16 @@ export async function search(options: SearchOptions): Promise<readonly SearchRes
       continue;
     }
 
-    const scored = await scoreRecord(record, queryTokens, options.fullText, index.sourceRoot);
-    if (scored.score > 0) {
-      results.push(scored);
+    const scored = await scoreRecord(record, wikiContext.expandedTokens, options.fullText, index.sourceRoot);
+    const wikiBoost = wikiContext.caseBoosts.get(record.id) || 0;
+    const score = scored.score + wikiBoost;
+    if (score > 0) {
+      results.push({
+        ...scored,
+        score,
+        matchedFields: wikiBoost > 0 ? uniqueStrings([...scored.matchedFields, "Wiki"]) : scored.matchedFields,
+        relatedWiki: wikiContext.caseWikiHits.get(record.id) || [],
+      });
     }
   }
 
@@ -38,15 +47,14 @@ export function formatResults(results: readonly SearchResult[]): string {
       const record = result.record;
       return [
         `${index + 1}. ${record.title}`,
-        `   - 점수: ${result.score}`,
         `   - 기관/연도: ${record.institution || "-"} / ${record.year || "-"}`,
         `   - 감사유형/처분: ${record.auditType || "-"} / ${record.disposition || "-"}`,
         `   - 지적사항: ${record.issueTitle || "-"}`,
         `   - 키워드: ${record.keywords.join(", ") || "-"}`,
         `   - 원출처 링크: ${record.sourceUrl || "-"}`,
         ...markdownPathLines(record.markdownPath),
+        ...relatedWikiLines(result.relatedWiki),
         ...snippetLines(result.snippets),
-        `   - GitHub 백업 링크(설정 시): ${record.githubUrl || "-"}`,
         `   - 매칭 필드: ${result.matchedFields.join(", ")}`,
       ].join("\n");
     })
@@ -109,6 +117,7 @@ async function scoreRecord(
       score,
       matchedFields: [...matchedFields],
       snippets: buildBodySnippets(body, queryTokens),
+      relatedWiki: [],
     };
   }
 
@@ -117,6 +126,7 @@ async function scoreRecord(
     score,
     matchedFields: [...matchedFields],
     snippets: [],
+    relatedWiki: [],
   };
 }
 
@@ -169,6 +179,13 @@ function snippetLines(snippets: readonly string[]): string[] {
     "   - 본문 미리보기:",
     ...snippets.map((snippet) => `     · ${snippet}`),
   ];
+}
+
+function relatedWikiLines(relatedWiki: SearchResult["relatedWiki"]): string[] {
+  if (relatedWiki.length === 0) {
+    return [];
+  }
+  return [`   - 관련 Wiki: ${relatedWiki.slice(0, 5).map((hit) => hit.wikiPath).join(", ")}`];
 }
 
 function buildBodySnippets(markdown: string, queryTokens: readonly string[]): string[] {
@@ -268,3 +285,16 @@ const COMPOUND_QUERY_KEYWORDS = [
   "안전관리",
   "인장관리",
 ] as const;
+
+function uniqueStrings(values: readonly string[]): string[] {
+  const seen = new Set<string>();
+  const result: string[] = [];
+  for (const value of values) {
+    if (seen.has(value)) {
+      continue;
+    }
+    seen.add(value);
+    result.push(value);
+  }
+  return result;
+}

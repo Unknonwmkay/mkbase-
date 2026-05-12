@@ -3,6 +3,8 @@ import { basename, isAbsolute, relative } from "node:path";
 import { readFile } from "node:fs/promises";
 import type { AuditRecord, Frontmatter, FrontmatterValue } from "./types.ts";
 import { toHumanSourceUrl } from "./source-links.ts";
+import { extractFileText, TEXT_MISSING_MARKER } from "./body-text.ts";
+import { isMeaningfulSearchTerm } from "./search-term-filter.ts";
 
 const KEYWORD_SOURCE_FIELDS = [
   "title",
@@ -13,26 +15,6 @@ const KEYWORD_SOURCE_FIELDS = [
   "issueTitle",
   "fileName",
 ] as const;
-
-const STOP_WORDS = new Set([
-  "감사",
-  "결과",
-  "공개",
-  "공시",
-  "처분",
-  "요구",
-  "사항",
-  "종합",
-  "특정",
-  "실태",
-  "점검",
-  "보고서",
-  "공개용",
-  "공시용",
-  "마스킹",
-]);
-
-const TEXT_MISSING_MARKER = "[텍스트 추출 결과 없음]";
 
 export async function parseAuditMarkdown(path: string, sourceRoot: string, githubBaseUrl: string): Promise<AuditRecord> {
   const markdown = await readFile(path, "utf8");
@@ -115,7 +97,7 @@ export function extractKeywords(record: Omit<AuditRecord, "keywords">): string[]
     .split(/\s+|_/)
     .map((token) => token.trim())
     .filter((token) => token.length >= 2)
-    .filter((token) => !STOP_WORDS.has(token));
+    .filter(isMeaningfulSearchTerm);
 
   const seen = new Set<string>();
   const result: string[] = [];
@@ -192,15 +174,6 @@ function extractSourceUrl(markdown: string): string {
 
   const url = markdown.match(/https?:\/\/[^\s)]+/);
   return url?.[0] ? toHumanSourceUrl(url[0]) : "";
-}
-
-function extractFileText(markdown: string): string {
-  const bodyStart = markdown.indexOf("## 파일 전문");
-  const content = bodyStart >= 0 ? markdown.slice(bodyStart) : markdown.replace(/^---\n[\s\S]*?\n---\n?/, "");
-  return content
-    .replace(/^## 파일 전문\s*/m, "")
-    .replace(/```(?:text)?/g, "")
-    .trim();
 }
 
 function firstPathSegment(relativePath: string): string {

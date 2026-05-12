@@ -33,7 +33,31 @@ test("검색 결과에 본문 미리보기가 있으면 함께 표시한다", ()
   assert.match(output, /개인정보보호법 관련 내부규정/);
 });
 
-function searchResult(overrides: Partial<AuditRecord> & { snippets?: readonly string[] } = {}): SearchResult {
+test("검색 결과에 관련 Wiki가 있으면 함께 표시한다", () => {
+  const output = formatResults([searchResult({
+    relatedWiki: [{
+      id: "concept:개인정보_보호",
+      title: "개인정보 보호",
+      type: "concept",
+      wikiPath: "10_Wiki/개념/개인정보_보호.md",
+      score: 10,
+    }],
+  })]);
+
+  assert.match(output, /관련 Wiki: 10_Wiki\/개념\/개인정보_보호\.md/);
+});
+
+test("검색 결과에는 내부 점수와 GitHub 백업 링크를 표시하지 않는다", () => {
+  const output = formatResults([searchResult({
+    githubUrl: "https://github.com/owner/repo/blob/main/00_Raw/test.md",
+  })]);
+
+  assert.doesNotMatch(output, /점수:/);
+  assert.doesNotMatch(output, /GitHub/);
+  assert.doesNotMatch(output, /github\.com/);
+});
+
+function searchResult(overrides: Partial<AuditRecord> & Pick<Partial<SearchResult>, "snippets" | "relatedWiki"> = {}): SearchResult {
   return {
     record: {
       id: "id",
@@ -61,5 +85,6 @@ function searchResult(overrides: Partial<AuditRecord> & { snippets?: readonly st
     score: 10,
     matchedFields: ["제목"],
     snippets: overrides.snippets ?? [],
+    relatedWiki: overrides.relatedWiki ?? [],
   };
 }

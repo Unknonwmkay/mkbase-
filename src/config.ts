@@ -15,9 +15,12 @@ export const GRAPH_PATH = join(META_DIR, "Graph.json");
 export const META_INDEX_PATH = join(META_DIR, "Index.md");
 export const POLICY_PATH = join(META_DIR, "Policy.md");
 export const CAPTURE_LOG_PATH = join(META_DIR, "CaptureLog.json");
+export const WIKI_INDEX_PATH = join(META_DIR, "wiki-index.json");
 export const RAW_MANIFEST_PATH = join(RAW_DIR, "manifest.json");
-export const NOTION_EXPORT_PATH = join(META_DIR, "notion-catalog.json");
-export const NOTION_CSV_PATH = join(META_DIR, "notion-catalog.csv");
+export const QUALITY_REPORT_JSON_PATH = join(META_DIR, "QualityReport.json");
+export const QUALITY_REPORT_MD_PATH = join(META_DIR, "QualityReport.md");
+export const WIKI_EXPAND_REPORT_JSON_PATH = join(META_DIR, "WikiExpandReport.json");
+export const WIKI_EXPAND_REPORT_MD_PATH = join(META_DIR, "WikiExpandReport.md");
 
 export function sourceRoot(): string {
   const configured = process.env["AUDIT_KB_SOURCE_ROOT"];
@@ -32,8 +35,4 @@ export function sourceRoot(): string {
 
 export function githubBaseUrl(): string {
   return (process.env["AUDIT_KB_GITHUB_BASE_URL"] || "").replace(/\/$/, "");
-}
-
-export function notionDataSourceId(): string {
-  return process.env["AUDIT_KB_NOTION_DATA_SOURCE_ID"] || "";
 }

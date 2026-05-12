@@ -1,0 +1,573 @@
+{
+  "generatedAt": "2026-05-11T14:23:30.706Z",
+  "totalRecords": 38601,
+  "metadata": {
+    "missingFields": [
+      {
+        "field": "title",
+        "missing": 0,
+        "rate": 0
+      },
+      {
+        "field": "institution",
+        "missing": 0,
+        "rate": 0
+      },
+      {
+        "field": "year",
+        "missing": 0,
+        "rate": 0
+      },
+      {
+        "field": "source",
+        "missing": 0,
+        "rate": 0
+      },
+      {
+        "field": "auditType",
+        "missing": 0,
+        "rate": 0
+      },
+      {
+        "field": "disposition",
+        "missing": 724,
+        "rate": 0.018755990777441
+      },
+      {
+        "field": "issueTitle",
+        "missing": 0,
+        "rate": 0
+      },
+      {
+        "field": "sourceUrl",
+        "missing": 0,
+        "rate": 0
+      }
+    ],
+    "invalidYearCount": 0,
+    "invalidYearSamples": [],
+    "apiSourceLinkCount": 0,
+    "institutionVariantCandidates": [],
+    "dispositionTop": [
+      {
+        "term": "통보-일반",
+        "count": 7434
+      },
+      {
+        "term": "모범사례",
+        "count": 4695
+      },
+      {
+        "term": "현지시정",
+        "count": 3769
+      },
+      {
+        "term": "현지주의",
+        "count": 3668
+      },
+      {
+        "term": "주의",
+        "count": 2827
+      },
+      {
+        "term": "개선요구",
+        "count": 1793
+      },
+      {
+        "term": "권고",
+        "count": 1157
+      },
+      {
+        "term": "주의ㆍ통보-일반",
+        "count": 1104
+      },
+      {
+        "term": "주의요구-기타",
+        "count": 852
+      },
+      {
+        "term": "처분 미지정",
+        "count": 724
+      },
+      {
+        "term": "시정(기타)",
+        "count": 705
+      },
+      {
+        "term": "경고",
+        "count": 672
+      },
+      {
+        "term": "개선요구ㆍ통보-일반",
+        "count": 555
+      },
+      {
+        "term": "회수",
+        "count": 497
+      },
+      {
+        "term": "-",
+        "count": 483
+      }
+    ],
+    "auditTypeTop": [
+      {
+        "term": "종합감사",
+        "count": 20574
+      },
+      {
+        "term": "특정감사",
+        "count": 7447
+      },
+      {
+        "term": "복무감사",
+        "count": 7036
+      },
+      {
+        "term": "성과감사",
+        "count": 1903
+      },
+      {
+        "term": "재무감사",
+        "count": 887
+      },
+      {
+        "term": "감사원결과",
+        "count": 724
+      },
+      {
+        "term": "대행감사(감사원)",
+        "count": 30
+      }
+    ]
+  },
+  "keywords": {
+    "keywordAverage": 8,
+    "wikiTermAverage": 48,
+    "keywordZeroCount": 0,
+    "lowKeywordCount": 2185,
+    "wikiTermMissingCount": 1297,
+    "lowKeywordSamples": [
+      {
+        "id": "c452655efe73acec",
+        "title": "2019회계연도 국가결산검사",
+        "institution": "감사원",
+        "year": "2020"
+      },
+      {
+        "id": "c8a0ed1283dc2ef1",
+        "title": "ㄱ도로건설공사에 대한 공익감사청구",
+        "institution": "감사원",
+        "year": "2020"
+      },
+      {
+        "id": "8834d3fc24e97727",
+        "title": "감사결과 이행실태",
+        "institution": "감사원",
+        "year": "2020"
+      },
+      {
+        "id": "cc1747079e2c4acc",
+        "title": "경기관광공사 · 한국도자재단에 대한 감사",
+        "institution": "감사원",
+        "year": "2020"
+      },
+      {
+        "id": "5afd5981f3ad7ddb",
+        "title": "경기신용보증재단 기관운영감사",
+        "institution": "감사원",
+        "year": "2020"
+      },
+      {
+        "id": "2b49e1222b04f9e5",
+        "title": "경상남도 기관운영감사",
+        "institution": "감사원",
+        "year": "2020"
+      },
+      {
+        "id": "2a8bcd47ff169f7b",
+        "title": "경상남도창원교육지원청 옥상방수공사 관련 감사제보사항",
+        "institution": "감사원",
+        "year": "2020"
+      },
+      {
+        "id": "207275e317f49780",
+        "title": "경상북도개발공사·경상북도문화관광공사에 대한 감사",
+        "institution": "감사원",
+        "year": "2020"
+      },
+      {
+        "id": "dfb1eda58c4da60a",
+        "title": "경찰청 기관운영감사",
+        "institution": "감사원",
+        "year": "2020"
+      },
+      {
+        "id": "5fa86bb3c62d03a6",
+        "title": "고창군·함평군 기관정기감사",
+        "institution": "감사원",
+        "year": "2020"
+      },
+      {
+        "id": "9e34cc226b66df7e",
+        "title": "공익법인 관리 및 과세실태",
+        "institution": "감사원",
+        "year": "2020"
+      },
+      {
+        "id": "f46a56fda94223b2",
+        "title": "공직비리 기동점검",
+        "institution": "감사원",
+        "year": "2020"
+      },
+      {
+        "id": "86b8d81a53c6cfdc",
+        "title": "과세자료 처리 및 활용실태",
+        "institution": "감사원",
+        "year": "2020"
+      },
+      {
+        "id": "4517f7eda451442e",
+        "title": "과학기술특성화대학 운영 실태",
+        "institution": "감사원",
+        "year": "2020"
+      },
+      {
+        "id": "b710adb413b83126",
+        "title": "교육부 기관정기감사",
+        "institution": "감사원",
+        "year": "2020"
+      },
+      {
+        "id": "f91cb184749c1e81",
+        "title": "국가대표 및 선수촌 등 운영·관리실태",
+        "institution": "감사원",
+        "year": "2020"
+      },
+      {
+        "id": "3075b94de1a62e28",
+        "title": "국가안전대진단 사업 추진실태",
+        "institution": "감사원",
+        "year": "2020"
+      },
+      {
+        "id": "76595f54777f50f7",
+        "title": "국가연구개발사업 연구수행규제 개선실태",
+        "institution": "감사원",
+        "year": "2020"
+      },
+      {
+        "id": "d56f84784aca62bc",
+        "title": "국민연금 관리실태",
+        "institution": "감사원",
+        "year": "2020"
+      },
+      {
+        "id": "00d513433ab2fafb",
+        "title": "국방과학연구소 기관운영감사",
+        "institution": "감사원",
+        "year": "2020"
+      },
+      {
+        "id": "2f4fc45cc56a336c",
+        "title": "금융소비자 보호시책 추진실태",
+        "institution": "감사원",
+        "year": "2020"
+      },
+      {
+        "id": "e91ea7946dba8a31",
+        "title": "기관 간 업무협조 실태",
+        "institution": "감사원",
+        "year": "2020"
+      },
+      {
+        "id": "d7f1796361f2128a",
+        "title": "김천시 기관운영감사",
+        "institution": "감사원",
+        "year": "2020"
+      },
+      {
+        "id": "2918b9fd4c8c2111",
+        "title": "납세자 권리보호 실태",
+        "institution": "감사원",
+        "year": "2020"
+      },
+      {
+        "id": "76c3f4c09fac2352",
+        "title": "노인복지주택 인허가 및 소극행정 관련",
+        "institution": "감사원",
+        "year": "2020"
+      },
+      {
+        "id": "bff71092508916b0",
+        "title": "노인요양시설 운영 및 관리실태",
+        "institution": "감사원",
+        "year": "2020"
+      },
+      {
+        "id": "574cfb2480dac654",
+        "title": "농식품산업 육성 및 지원실태",
+        "institution": "감사원",
+        "year": "2020"
+      },
+      {
+        "id": "d80bf99950558997",
+        "title": "대구광역시 기관운영감사",
+        "institution": "감사원",
+        "year": "2020"
+      },
+      {
+        "id": "0e4f62bbfe8a8c35",
+        "title": "대한건설기계안전관리원의 비위행위 관련",
+        "institution": "감사원",
+        "year": "2020"
+      },
+      {
+        "id": "6088aa33069c48ad",
+        "title": "대한법률구조공단 등 2개 기관 정기감사",
+        "institution": "감사원",
+        "year": "2020"
+      }
+    ],
+    "highFrequencyTermsMissingWiki": [
+      {
+        "term": "보안관리",
+        "count": 715
+      },
+      {
+        "term": "2025년도",
+        "count": 706
+      },
+      {
+        "term": "대비",
+        "count": 692
+      },
+      {
+        "term": "업무처리",
+        "count": 655
+      },
+      {
+        "term": "취약분야",
+        "count": 585
+      },
+      {
+        "term": "지적사항",
+        "count": 575
+      },
+      {
+        "term": "관리에",
+        "count": 505
+      },
+      {
+        "term": "성실의무",
+        "count": 489
+      },
+      {
+        "term": "작성",
+        "count": 485
+      },
+      {
+        "term": "현지",
+        "count": 466
+      },
+      {
+        "term": "명세",
+        "count": 423
+      },
+      {
+        "term": "2023년도",
+        "count": 401
+      },
+      {
+        "term": "4월",
+        "count": 390
+      },
+      {
+        "term": "2021년도",
+        "count": 353
+      },
+      {
+        "term": "금강유역",
+        "count": 350
+      },
+      {
+        "term": "특별",
+        "count": 338
+      },
+      {
+        "term": "품위유지의무",
+        "count": 336
+      },
+      {
+        "term": "2024년도",
+        "count": 328
+      },
+      {
+        "term": "월성본부",
+        "count": 325
+      },
+      {
+        "term": "2022년도",
+        "count": 320
+      },
+      {
+        "term": "10월",
+        "count": 317
+      },
+      {
+        "term": "9월",
+        "count": 315
+      },
+      {
+        "term": "5월",
+        "count": 311
+      },
+      {
+        "term": "취업규칙",
+        "count": 301
+      },
+      {
+        "term": "12월",
+        "count": 300
+      },
+      {
+        "term": "사무실",
+        "count": 294
+      },
+      {
+        "term": "7월",
+        "count": 293
+      },
+      {
+        "term": "특별감찰",
+        "count": 292
+      },
+      {
+        "term": "추석",
+        "count": 290
+      },
+      {
+        "term": "임직원",
+        "count": 289
+      },
+      {
+        "term": "인재개발원",
+        "count": 288
+      },
+      {
+        "term": "한빛본부",
+        "count": 286
+      },
+      {
+        "term": "대수송",
+        "count": 280
+      },
+      {
+        "term": "결산",
+        "count": 273
+      },
+      {
+        "term": "설명절",
+        "count": 271
+      },
+      {
+        "term": "한울본부",
+        "count": 271
+      },
+      {
+        "term": "하계",
+        "count": 269
+      },
+      {
+        "term": "3월",
+        "count": 269
+      },
+      {
+        "term": "추석명절",
+        "count": 267
+      },
+      {
+        "term": "결과보고",
+        "count": 264
+      },
+      {
+        "term": "공직복무기강",
+        "count": 264
+      },
+      {
+        "term": "6월",
+        "count": 256
+      },
+      {
+        "term": "새울본부",
+        "count": 256
+      },
+      {
+        "term": "광주전남본부",
+        "count": 252
+      },
+      {
+        "term": "한강유역",
+        "count": 246
+      },
+      {
+        "term": "특별감사",
+        "count": 245
+      },
+      {
+        "term": "감사보고서",
+        "count": 240
+      },
+      {
+        "term": "공시본",
+        "count": 236
+      },
+      {
+        "term": "실태점검",
+        "count": 235
+      },
+      {
+        "term": "한강본부",
+        "count": 234
+      }
+    ],
+    "validationCoverage": [
+      {
+        "query": "인장관리",
+        "matched": 19
+      },
+      {
+        "query": "법인카드",
+        "matched": 252
+      },
+      {
+        "query": "수의계약",
+        "matched": 214
+      },
+      {
+        "query": "개인정보 위탁관리",
+        "matched": 1
+      },
+      {
+        "query": "정보보안 접근권한",
+        "matched": 0
+      },
+      {
+        "query": "안전관리",
+        "matched": 1484
+      },
+      {
+        "query": "AI 시스템 보안가이드",
+        "matched": 0
+      },
+      {
+        "query": "주의",
+        "matched": 11410
+      },
+      {
+        "query": "통보-일반",
+        "matched": 11720
+      }
+    ]
+  }
+}

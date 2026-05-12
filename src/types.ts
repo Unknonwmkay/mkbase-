@@ -3,9 +3,15 @@ export type CommandName =
   | "search"
   | "reinforce"
   | "reinforce:query"
-  | "notion:sync"
+  | "wiki:compile"
+  | "wiki:expand"
+  | "wiki:query"
+  | "wiki:lint"
+  | "quality:metadata"
+  | "quality:keywords"
   | "check"
   | "check:share"
+  | "llm:check"
   | "sanitize:paths";
 
 export type FrontmatterValue = string | number | boolean | null;
@@ -87,6 +93,77 @@ export interface SearchResult {
   readonly score: number;
   readonly matchedFields: readonly string[];
   readonly snippets: readonly string[];
+  readonly relatedWiki: readonly WikiSearchHit[];
+}
+
+export type WikiNodeType =
+  | "concept"
+  | "domain"
+  | "pattern"
+  | "control"
+  | "basis"
+  | "disposition"
+  | "audit_type"
+  | "institution_issue"
+  | "trend"
+  | "query_entry";
+
+export type WikiEdgeType =
+  | "related_to"
+  | "uses_basis"
+  | "has_pattern"
+  | "has_control"
+  | "appears_in"
+  | "same_intent";
+
+export interface WikiNode {
+  readonly id: string;
+  readonly type: WikiNodeType;
+  readonly title: string;
+  readonly aliases: readonly string[];
+  readonly searchTerms: readonly string[];
+  readonly relatedCaseIds: readonly string[];
+  readonly relatedNodeIds: readonly string[];
+  readonly wikiPath: string;
+  readonly evidenceCount: number;
+}
+
+export interface WikiEdge {
+  readonly from: string;
+  readonly to: string;
+  readonly type: WikiEdgeType;
+}
+
+export interface WikiIndex {
+  readonly generatedAt: string;
+  readonly nodes: readonly WikiNode[];
+  readonly edges: readonly WikiEdge[];
+}
+
+export interface WikiSearchHit {
+  readonly id: string;
+  readonly title: string;
+  readonly type: WikiNodeType;
+  readonly wikiPath: string;
+  readonly score: number;
+}
+
+export interface WikiQueryResult {
+  readonly query: string;
+  readonly nodes: readonly WikiSearchHit[];
+  readonly cases: readonly SearchResult[];
+}
+
+export interface WikiLintIssue {
+  readonly level: "error" | "warning";
+  readonly message: string;
+  readonly filePath: string;
+}
+
+export interface WikiLintResult {
+  readonly checkedAt: string;
+  readonly issueCount: number;
+  readonly issues: readonly WikiLintIssue[];
 }
 
 export interface GraphNode {

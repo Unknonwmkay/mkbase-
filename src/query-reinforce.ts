@@ -112,7 +112,7 @@ export async function reinforceQuery(options: QueryReinforceOptions): Promise<Qu
 }
 
 export function inferTopicName(query: string, records: readonly AuditRecord[]): string {
-  const results = records.map((record): SearchResult => ({ record, score: 1, matchedFields: [], snippets: [] }));
+  const results = records.map((record): SearchResult => ({ record, score: 1, matchedFields: [], snippets: [], relatedWiki: [] }));
   return inferTopicDefinition(query, results).name;
 }
 
@@ -246,7 +246,7 @@ npm run reinforce:query -- "${topic.keywords[0] || topic.title}"
 
 ## 상세 설명
 
-검색 결과 중 점수 기준을 넘은 사례를 중복 없이 누적합니다.
+검색 결과 중 내부 선별 기준을 넘은 사례를 중복 없이 누적합니다.
 
 ## 관련 검색기록
 
@@ -259,10 +259,8 @@ function topicCaseLine(result: SearchResult): string {
   return [
     `- ${record.year || "-"} | ${record.institution || "-"} | ${record.disposition || "-"} | ${record.issueTitle || record.title}`,
     `  - 원출처: ${humanSourceUrl(record.sourceUrl) || "-"}`,
-    ...optionalLine("GitHub", record.githubUrl),
     `  - 원본: \`${workspaceRelativePath(record.markdownPath)}\``,
     ...snippetLines(result.snippets),
-    `  - 검색점수: ${result.score}`,
   ].join("\n");
 }
 
@@ -340,10 +338,6 @@ function linkCell(label: string, url: string): string {
 
 function humanSourceUrl(url: string): string {
   return url ? toHumanSourceUrl(url) : "";
-}
-
-function optionalLine(label: string, value: string): string[] {
-  return value ? [`  - ${label}: ${value}`] : [];
 }
 
 function snippetLines(snippets: readonly string[]): string[] {
