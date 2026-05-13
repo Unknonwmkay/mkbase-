@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["강화", "한전KDN"]
 related_cases: ["3bf9a82481dc93f2", "5d6f3c43f15ae66d", "7cc50a27f23a3171", "6d075cb55666afaa", "d45868149a23dd86", "9e594424cd944f23", "b4c0e58bfaab3093", "6b5b7feb59d3cee4", "dd27cc31ef8bdf1c", "973ec4fd947f755b", "b3c4265086e4f177", "ad3b1b98493436c0", "ee288e48dae09370", "507fb28d5c94c364", "44b9cdc7141a6760", "97d4ae18ca75aadf", "2fb8498a11417094", "cf692f66fd3bac38", "054d23968c2952bc", "8008be42537fc278"]
 related_nodes: ["concept:강화"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 강화

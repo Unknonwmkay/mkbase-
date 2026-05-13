@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["이행", "한전KPS"]
 related_cases: ["309ffccd62930a08", "9ee11e8bc4733ab8", "48bf27a12955fc7a", "96e12c12c6dece5e", "9cbc75a70fe9f366", "371e7089781a1960", "44a22d3b4b9e5679", "28c5a123d6f1348d", "d375c9891435760a", "ff4808a9bdb98d02", "de4e94405ba47274", "3bdbb362a88fe544", "32b39179ade50361", "ef38fc7b3406acbe", "d4d9b771792bd772", "18a186ac1835ac59", "7f82d605e4b61c31", "59fb1c11d26ef061", "37f58ab9d7e5d25c", "52f6d673e2f55438"]
 related_nodes: ["concept:이행"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 이행

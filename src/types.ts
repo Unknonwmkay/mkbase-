@@ -12,7 +12,9 @@ export type CommandName =
   | "check"
   | "check:share"
   | "llm:check"
-  | "sanitize:paths";
+  | "sanitize:paths"
+  | "raw:source-links"
+  | "raw:missing-text";
 
 export type FrontmatterValue = string | number | boolean | null;
 

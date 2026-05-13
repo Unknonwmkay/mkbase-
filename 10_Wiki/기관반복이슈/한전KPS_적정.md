@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["적정", "한전KPS"]
 related_cases: ["6452f827da90794c", "2e61408b9fed55f9", "3d5107c8526744b3", "323f19d3728b2534", "f9966f19793ed2b9", "a39a0e0772633c30", "d1b0993bb99dcb11", "bac87b7ed46ef58e", "ce4a275b66962fb4", "08786a7c6c191d60", "1e51a448c058f905", "ad79f4078efa9d84", "dacc66416846ed60", "47a5e87cc0c9e723", "ae4f1274fa794b33", "63693254423126be", "40564e681aeafa4d", "49158b446842a8d1", "d89ddb1c84795e33", "1e13d0ec812b1a72"]
 related_nodes: ["concept:적정"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 적정

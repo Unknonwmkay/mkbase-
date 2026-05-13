@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한전KPS", "확보"]
 related_cases: ["67101e1dd6d87220", "f21a7fc0d88d242b", "c9fc2b3b81fcbf8b", "f84c4bd32bc6604e"]
 related_nodes: ["concept:확보"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 확보

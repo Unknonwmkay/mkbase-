@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["비용", "한전KPS"]
 related_cases: ["33c580c7ed378144", "98b723a1860fee37", "67562089d5947b6f", "3155de31c5e749f6", "f8c4b32848eb2216", "d1ab2f0f2466cea1"]
 related_nodes: ["concept:비용"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 비용

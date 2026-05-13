@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["실시", "한전KDN"]
 related_cases: ["aad698540031ad89", "a4fbc19e385fc46c", "0f25257f47580c5e", "5dcdff668b2c60cc", "0173b5556bdb3118"]
 related_nodes: ["concept:실시"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 실시

@@ -32,6 +32,7 @@ record_count: 1
 - 등록일: 2025-02-27
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11efc68d-e2ea-9f41-a71f-3bac83d50047
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11efc68d-e2ea-9f41-a71f-3bac83d50047
 ## 연결된 지적사항
 
 ### 1. 고액현금거래 보고 관련 수표관리대장 작성 미흡(수표관리 대장 작성 미흡)

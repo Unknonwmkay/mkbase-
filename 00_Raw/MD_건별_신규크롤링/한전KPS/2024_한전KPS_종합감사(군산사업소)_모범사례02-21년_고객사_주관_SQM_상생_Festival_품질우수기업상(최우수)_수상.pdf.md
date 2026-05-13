@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2024-07-22
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11ef13e8-f64d-0e31-bf49-efa2bcc0141c
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11ef13e8-f64d-0e31-bf49-efa2bcc0141c
 ## 연결된 지적사항
 
 ### 1. ‘21년 고객사 주관 SQM 상생 Festival『품질우수기업상 (최우수)』수상

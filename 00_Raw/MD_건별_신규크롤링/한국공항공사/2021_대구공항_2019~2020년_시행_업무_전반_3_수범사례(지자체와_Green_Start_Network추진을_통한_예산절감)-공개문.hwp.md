@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2021-07-02
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/f73c1111-0310-feyf-5648-fybe2365x7c6
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=f73c1111-0310-feyf-5648-fybe2365x7c6
 ## 연결된 지적사항
 
 ### 1. 지자체와「Green Start Network」추진을 통한 예산절감

@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["실현", "한전KPS"]
 related_cases: ["e179cc6c08aab2cd", "3f52b2a2392792c1", "e586ccbf0e44f691", "427cc36bc512dd7e", "47e5e9bd816b14ba", "89cccd23efb4fbf4", "bac6a4c189455e5b"]
 related_nodes: ["concept:실현"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 실현

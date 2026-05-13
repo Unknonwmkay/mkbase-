@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["제도", "한전KPS"]
 related_cases: ["f4288b2af518587d", "07271bc2bc1d1674", "0a9447b8ee773212", "02c2be6bea81580f", "e9248260e808a0fb", "d116361d9a9b069e", "4ea1e0f7fb98306a", "1e13d0ec812b1a72", "1e0bfb8c01791c53", "605552814ad11a4c", "9e8eca2992428f60", "3bcd3b27d47a4ee4", "438ee2bbfccc6bcf", "a4163faf93b7badf", "522289b48bfd94f8", "be10fce8e9dc0469", "f0299075236d2058", "f612d290610e59c9", "946018540a2d5d56", "f6bf3d497c37aed3"]
 related_nodes: ["concept:제도"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 제도

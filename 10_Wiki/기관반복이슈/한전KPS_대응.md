@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["대응", "한전KPS"]
 related_cases: ["74b5e46b481d1efc", "fce0be0a0c151a9f", "7d50a9e6ace58b35", "fccc315688fc236a", "f884a52f5d058318", "567e5ada1c210db4", "f5cae4af684ee4bb"]
 related_nodes: ["concept:대응"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 대응

@@ -32,6 +32,7 @@ record_count: 1
 - 등록일: 2026-01-06
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11f0c9d6-45b8-f9d0-b154-0d85b7c6b566
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11f0c9d6-45b8-f9d0-b154-0d85b7c6b566
 ## 연결된 지적사항
 
 ### 1. SCR SYSTEM 개선으로 대기질 개선과 설비개선 및 행정비용 절감

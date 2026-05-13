@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["적극", "한전KDN"]
 related_cases: ["0dd42d315fbaf11a", "c875878f6db3536b", "73acafcb321112ad", "8a8e0eba1a7b3a35", "915b397403df0e3d", "bbd006cd6486bbe0"]
 related_nodes: ["concept:적극"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 적극

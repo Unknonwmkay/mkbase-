@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한전KPS", "향상"]
 related_cases: ["028add81b3eac7a2", "bfe3981a3aff5202", "402a31948a2c3044", "7078e23d90f89423", "dbdb91a46786ccba", "26e9571dd3119fab", "fccc315688fc236a", "47e5e9bd816b14ba", "ba59d2b27119a13c", "262607c9ff1de266", "918ae949c7b550f1", "8d4e5dd8f92f10b2"]
 related_nodes: ["concept:향상"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 향상

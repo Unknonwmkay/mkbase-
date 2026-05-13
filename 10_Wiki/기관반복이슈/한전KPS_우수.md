@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["우수", "한전KPS"]
 related_cases: ["9ee11e8bc4733ab8", "807346b5559b4f41", "85ae544787ea3d5b", "38d69df7f886423d", "36ed5c2d345524e0", "1c721d2625664424", "b4aacc8584e037f6"]
 related_nodes: ["concept:우수"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 우수

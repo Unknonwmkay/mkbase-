@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["지급", "한전KDN"]
 related_cases: ["6cd568ebc117b669", "14034c2dad7a76c1", "ff5149f572cd52e5", "bc174e11e6eb2aef", "97e5818756493e58", "e3e08ada722b08ac", "535ee7c608a78442", "e59b246650a21ff9", "ea8e8bef36d6aacd", "c77e0ef9abaf042e", "0a037b7d90716df6", "67b1b83072dc6ed6", "25c2a9c7624795dc", "1fa8a832ae4fc4fe", "a0d0bf952d2bc3e7", "0def495b838510cc", "b0c01798e6ed1b8a", "8473d739c28b5acf", "2b70ace5abd6ddc5", "bf82b6eb85e89315"]
 related_nodes: ["concept:지급"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 지급

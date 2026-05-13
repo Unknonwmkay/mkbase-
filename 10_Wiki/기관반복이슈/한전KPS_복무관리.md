@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["복무관리", "한전KPS"]
 related_cases: ["517c674184cb5624", "c45644b1e5b9ad5a", "8a1792d6d1655927", "cf2e4c357f6bc366", "739fb458e2b9c6d8", "49158b446842a8d1", "1ed7bc80a132426a", "facda2abf641ad12", "d9c8c3c959d489a2", "cdf6cbe33055c8ef", "aec27ee2f41ac3d7", "b75495cfdd3593c8", "0be862ace1b15b40", "7c820bfaef89d531", "c97a1efc7ca98faf", "4c1a0c106594f6cd", "294f0c4537c23737", "26819b05a563df2d", "26f9cf2317e94d3f", "63b0aa19b68567bc"]
 related_nodes: ["concept:복무관리"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 복무관리

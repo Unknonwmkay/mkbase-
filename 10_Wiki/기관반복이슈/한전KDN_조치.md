@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["조치", "한전KDN"]
 related_cases: ["b51a817eaa58c8c6", "f6108809ca4d66e6", "9d9a1eca95fa77f8", "84369d63c1195035", "cbe3b6090ba12908", "c3862114c30ba6a7", "35b3ec647aa99370", "ecfdbd635b857afc", "383ae8bbbfd8dd99", "d70e2f94fb373506", "d55f5626ac4b4eba", "417b81c1a0ef5c0b", "23dcfafad687dc0e", "aad7b138902655a9", "bbdecf153a6d59e1", "bb2d03ea2ed4605b", "52b9536e508ce17d", "5a92c1254135c0b0", "c6c93e1b91ee9b51", "5be4ba391b90e5f9"]
 related_nodes: ["concept:조치"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 조치

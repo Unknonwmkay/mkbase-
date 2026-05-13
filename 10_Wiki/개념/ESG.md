@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["ESG"]
 related_cases: ["62902a4e96fd0ff1", "248da14107968ffd", "d003374675f424b4", "fab6599133a11349", "c9d1557b518805fd", "d74c0bc273127105", "8cc02f550ac73684", "bf26a02c301520fd", "0b87346a660feffa", "d1274b3cde181e14", "1bc8c7c02a8d8474", "229cc8944b3e20cf", "7b21468456f49ee5", "7b8ed3f9d9b5b017", "b7e1de25a321dde9", "6096678ee200bdf9", "2c9e5139888f71ec", "92acaa9d7bb05ca0", "99025da3ad0ebf54", "129d03add39db24d"]
 related_nodes: ["institution_issue:강원랜드_ESG", "trend:2024_ESG", "pattern:보고_미흡", "control:보고", "control:성과평가", "control:평가", "basis:규정", "domain:인사_복무", "pattern:관리_미흡", "pattern:미시행", "pattern:지연", "pattern:미이행", "pattern:미수립", "pattern:과다", "control:집행", "control:교육", "control:유지관리", "pattern:정기점검_미흡", "control:정기점검", "pattern:교육_미흡"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # ESG

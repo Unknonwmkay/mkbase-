@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한전KDN", "효율성"]
 related_cases: ["3c96aeb4d886a0da", "064b4a9f75c78fba", "e2979bfac304e3cf", "89a4bd491b43ad63", "85bc014df944c4ba", "678b2fa4966bf4e1", "d51d973ac3df347c", "5cf2f3bfeed04e5f", "c375562e57906f26", "56059fda22673e5b", "3ba11fcd82a6d11d"]
 related_nodes: ["concept:효율성"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 효율성

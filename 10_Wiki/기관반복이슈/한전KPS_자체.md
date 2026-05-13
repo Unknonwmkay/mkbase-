@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["자체", "한전KPS"]
 related_cases: ["ed78413042a4f8d8", "bfe3981a3aff5202", "42efd88b51d39e0b", "c2b39e29d82f10dc", "162874faf626b68a", "2c836055954383d2", "0d974af6e6a67aed", "1acb6b63a6388343", "9a5fdf68a44002aa", "525becdc7b0e3d7b", "0471d419eb8b6326"]
 related_nodes: ["concept:자체"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 자체

@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한전KDN", "ESG경영"]
 related_cases: ["b99e4448606486cb", "2e454c0c3ebc3137", "b34cf5d0442cab31", "f99452359ea542c8", "89e88d60cefcb5dc", "f53b5210b58cc48d", "3cd05529f78fad0b", "3f085986feff331e", "877a7a653133a9d9", "571ca6c52f31fec2", "ebf6a2a436a8f75b", "701f5e42492bbb54", "85bc014df944c4ba", "f3bd7bf1ecacebdb", "49088b12150742f4", "a4ba02791a51cb10", "092473e882681b22", "af6dbe60e872400e", "e3943943be02aae1", "dd19eb26cde98a45"]
 related_nodes: ["concept:ESG경영"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN ESG경영

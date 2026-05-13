@@ -32,6 +32,7 @@ record_count: 1
 - 등록일: 2026-03-23
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11f0d1a5-e4bd-36e5-b0ba-b5642851a5ab
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11f0d1a5-e4bd-36e5-b0ba-b5642851a5ab
 ## 연결된 지적사항
 
 ### 1. PPS 준공을 통한 BNPP 3호기 준공 및 4호기 상업운영 기여

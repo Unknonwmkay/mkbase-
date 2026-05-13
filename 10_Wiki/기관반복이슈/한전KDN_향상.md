@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한전KDN", "향상"]
 related_cases: ["3c96aeb4d886a0da", "6b341ca61cf75f48", "d1eb607db25eb827", "46ebf2ea25447f20", "a1083e74f1ba0a8e", "6616538d55e8fc17", "73acafcb321112ad", "11a6d10e6bbb0d1f", "68a6c6d9ecf55e80", "0b6504432672a54a"]
 related_nodes: ["concept:향상"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 향상

@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["설비", "한전KPS"]
 related_cases: ["189fba4046a07b91", "d116361d9a9b069e", "d707c671adab532d", "39f20d8896b4066f", "775ed83e6ad146d6", "9c8678c8f33c40c2", "24faebf0ffef0c23", "4599e3c8ee00ed97", "ca0baa9dccb129bc", "afdb049f23d4f23b", "470e8ea880173204", "803c49a86cd133cf", "bee159ccd03958ae", "8d7a6746e2c21edd", "4c4876022dede688", "0ecd47f7db89ab03", "6b48df2accbb58b8", "222ca80d888e40d3", "67562089d5947b6f", "490b59b8045ab335"]
 related_nodes: ["concept:설비"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 설비

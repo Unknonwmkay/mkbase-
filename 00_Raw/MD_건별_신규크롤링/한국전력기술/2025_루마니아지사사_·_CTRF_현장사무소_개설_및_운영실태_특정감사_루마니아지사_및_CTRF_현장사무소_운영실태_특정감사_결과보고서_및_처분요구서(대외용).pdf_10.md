@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2025-12-03
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11f08dda-71af-833d-ad67-1dd899b4b915
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11f08dda-71af-833d-ad67-1dd899b4b915
 ## 연결된 지적사항
 
 ### 1. 지사 운영 관련 현지 리스크 관리 기여

@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["추진실태", "한전KDN"]
 related_cases: ["a196f8e7f87e7c43", "ab744e300d0434a7", "0a7f5527a4ddc6e7", "69ebfdc39e4297b1", "081771ec89b7687e", "cd2877f386d91d8a", "8933573ead09a85b", "f926912b4a0d0172", "6c9691cba7faaf22", "8aee554a628442e3"]
 related_nodes: ["concept:추진실태"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 추진실태

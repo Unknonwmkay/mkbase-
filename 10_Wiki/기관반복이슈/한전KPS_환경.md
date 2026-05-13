@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한전KPS", "환경"]
 related_cases: ["9c4eaf422e6b1da8", "fce0be0a0c151a9f", "9e1a621e000704c8", "d4ff5712bfa991aa", "32e6b35e003e1d32", "78d4957b6f776dff", "427cc36bc512dd7e", "57f56be87278ce84", "b3c3a6f61a5377f6", "242519bc3e1e8a51", "bd53006e3bfc67c8", "48fda5177790d5ec", "86f0329a9edec98c", "54e9a4cdc3e12ee6", "e3c587eb03a4feae"]
 related_nodes: ["concept:환경"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 환경

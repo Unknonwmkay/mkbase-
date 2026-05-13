@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["프로세스", "한전KPS"]
 related_cases: ["94c0a661b78b21d2", "d44b466097544098", "367abeaa43647ca5"]
 related_nodes: ["concept:프로세스"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 프로세스

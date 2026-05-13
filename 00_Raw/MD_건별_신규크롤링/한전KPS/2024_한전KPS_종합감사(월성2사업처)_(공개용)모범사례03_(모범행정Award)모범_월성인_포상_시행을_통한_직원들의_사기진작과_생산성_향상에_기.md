@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2024-12-05
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11ef76ed-1767-3073-80cc-7b7cf534514d
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11ef76ed-1767-3073-80cc-7b7cf534514d
 ## 연결된 지적사항
 
 ### 1. 모범 월성인 포상 시행을 통한 직원들의 사기진작과 생산성 향상에 기여하는 조직문화 구축

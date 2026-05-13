@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2026-01-14
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11f0ea18-a285-6135-a47b-6198215f838a
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11f0ea18-a285-6135-a47b-6198215f838a
 ## 연결된 지적사항
 
 ### 1. 건축분야 4조2교대 야간 근무계획 수립 부적절

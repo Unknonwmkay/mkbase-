@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["소화기", "한전KDN"]
 related_cases: ["8bae5979be137b99", "f999735aa8119551", "f5a69cc112963f7a", "0a23effb5f41894a", "7953316dfd4fe8fc"]
 related_nodes: ["concept:소화기"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 소화기

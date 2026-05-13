@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["달성", "한전KPS"]
 related_cases: ["d375c9891435760a", "e2b4f0c467e14e58", "47e5e9bd816b14ba", "8f9fef5bb8084297", "918ae949c7b550f1"]
 related_nodes: ["concept:달성"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 달성

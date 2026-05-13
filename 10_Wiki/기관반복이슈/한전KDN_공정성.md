@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["공정성", "한전KDN"]
 related_cases: ["064b4a9f75c78fba", "678b2fa4966bf4e1", "3ba11fcd82a6d11d"]
 related_nodes: ["concept:공정성"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 공정성

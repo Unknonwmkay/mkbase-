@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["가치", "한전KPS"]
 related_cases: ["48bf27a12955fc7a", "e179cc6c08aab2cd", "e586ccbf0e44f691", "3d9515820aab5cce", "c095900ac79f8208", "ffeeb3dacfe1ea0c", "bac6a4c189455e5b"]
 related_nodes: ["concept:가치"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 가치

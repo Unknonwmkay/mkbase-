@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["모범", "한전KPS"]
 related_cases: ["309ffccd62930a08", "9ee11e8bc4733ab8", "48bf27a12955fc7a", "c1878432a0390f48", "9c4eaf422e6b1da8", "fe3038067bad2970", "021ec19f0d64333c", "74b5e46b481d1efc", "d0edea6279eb04b3", "562cdfccea7a9c1d", "fce0be0a0c151a9f", "807346b5559b4f41", "85ae544787ea3d5b", "38d69df7f886423d", "028add81b3eac7a2", "48bdc5a7ce61646d", "ad48b72ff1bcee5d", "d44b466097544098", "e179cc6c08aab2cd", "e0e1dda008c13d37"]
 related_nodes: ["concept:모범"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 모범

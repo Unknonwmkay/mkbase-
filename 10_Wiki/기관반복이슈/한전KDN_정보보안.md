@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["정보보안", "한전KDN"]
 related_cases: ["20cfe6ecb8ae78ea", "48c430145ebc2b14", "30afba8ac323b92a", "97e5818756493e58", "fc7c75a58d1eba61", "ddc4827e13f7ccd4", "a92c97e8cf96a5a9", "6d075cb55666afaa", "158bd59ddbd78409", "2c5b293025abc301", "84369d63c1195035", "cbe3b6090ba12908", "ad4a85a2bf06e534", "b32d6980adf4bdc6", "21dce24ac78646a3", "bca1f043ceaa37f4", "02c73af815f0ed2c", "61838a532efc22cb", "5f29e639866e54c7", "bbad2cfa7ceaa6bb"]
 related_nodes: ["concept:정보보안"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 정보보안

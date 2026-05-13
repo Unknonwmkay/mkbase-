@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2025-07-16
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11f0258c-9d6c-aec2-9ac5-0546143f896c
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11f0258c-9d6c-aec2-9ac5-0546143f896c
 ## 연결된 지적사항
 
 ### 1. 공사·용역·물품 및 외주용역비 등 수의시담 미흡(낙찰률)

@@ -21,6 +21,7 @@ record_count: 1
 - 감사 유형: 감사원결과
 - 등록일: 2024-03-14
 - 상세 API: https://www.bai.go.kr/api/bak/dar/AWUBAKDAR001E/3033
+- 원출처 링크: https://www.bai.go.kr/bai/result/branch/detail/?srno=3033
 - 첨부 파일 수: 1
 - 생성된 md: `MD_건별_신규크롤링/감사원/2024_한전KPS·한전KDN에_대한_감사.md`
 

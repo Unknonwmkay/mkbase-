@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["프로세스", "한전KDN"]
 related_cases: ["c0e4e3376c569ecc", "22157093e39ce857", "a19524d34c7e3996", "5e3a861425f01caf", "d9f52f855377516f", "d532b6b96ad5ccf2", "a13006e26cbab365"]
 related_nodes: ["concept:프로세스"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 프로세스

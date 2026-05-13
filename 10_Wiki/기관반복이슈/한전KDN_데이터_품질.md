@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["데이터 품질", "한전KDN"]
 related_cases: ["a230ba7c086cf39f", "32743abcda5e117e", "1278d9f085b9c911", "06be69c7e915e224", "3d1ed5b6d397673e", "0e8ce7fb4cb58378"]
 related_nodes: ["concept:데이터_품질"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 데이터 품질

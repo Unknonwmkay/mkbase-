@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["수익", "한전KPS"]
 related_cases: ["3155de31c5e749f6", "949e7afa8b979bbd", "8c0efb35ec3584ca", "aa0ca73ed372bc6b", "05c9793840df9102", "d1ab2f0f2466cea1"]
 related_nodes: ["concept:수익"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 수익

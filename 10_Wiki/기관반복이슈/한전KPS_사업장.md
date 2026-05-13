@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["사업장", "한전KPS"]
 related_cases: ["807346b5559b4f41", "24faebf0ffef0c23", "470e8ea880173204", "ff4808a9bdb98d02", "36ed5c2d345524e0", "1f1ce6bad8b88d4a", "18a186ac1835ac59", "366518d02f3a97e6", "e95ca2e24fcfbf4d", "ffeeb3dacfe1ea0c", "5c29a09fbf4d4def", "1dabb252f3740a4d", "71a0a787f736ef9a", "cb7f6b6cb3b668b4", "1e609694ddc35283", "f5cae4af684ee4bb", "a5fd4f87af1cecf7", "c265190b25651f34"]
 related_nodes: ["concept:사업장"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 사업장

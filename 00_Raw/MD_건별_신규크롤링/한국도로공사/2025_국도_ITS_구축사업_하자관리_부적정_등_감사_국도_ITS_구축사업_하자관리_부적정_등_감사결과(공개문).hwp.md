@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2025-08-06
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11f0725e-8e17-5047-8ee5-3717d3b3e633
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11f0725e-8e17-5047-8ee5-3717d3b3e633
 ## 연결된 지적사항
 
 ### 1. 제어기 함체 하자관리 부적정

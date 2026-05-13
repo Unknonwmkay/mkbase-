@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["직원", "한전KDN"]
 related_cases: ["671ca954aaea7b85", "52c4fe5b7b1c2874", "9db6ce2c71be69ce", "67b1b83072dc6ed6", "ad4a85a2bf06e534", "b7bfbcc6d79d7dd7", "724f678d2ceb9617", "43aa9140426e0f14", "dd27cc31ef8bdf1c", "72be4bf7f8e95dc1", "3da196550ac472f0", "b5f55618be9327db", "bf11127f533ce230", "ee288e48dae09370", "ad2d7a2a7089547e", "ff45664640df9a9f", "be215c768063220f", "79d8a2076770e2a2", "d7d062c8aaf97fc2", "6b42e82de0250b86"]
 related_nodes: ["concept:직원"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 직원

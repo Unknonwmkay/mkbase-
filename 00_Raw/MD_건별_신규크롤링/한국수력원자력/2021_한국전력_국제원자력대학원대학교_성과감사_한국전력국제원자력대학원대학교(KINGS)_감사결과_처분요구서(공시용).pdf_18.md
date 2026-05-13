@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2021-12-30
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/guz21111-0310-zpnw-3318-93qu9791xv7i
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=guz21111-0310-zpnw-3318-93qu9791xv7i
 ## 연결된 지적사항
 
 ### 1. 12. 예산과목의 적용 및 집행 부적정

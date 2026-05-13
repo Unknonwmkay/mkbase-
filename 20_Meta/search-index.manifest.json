@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-05-12T13:06:51.680Z",
+  "generatedAt": "2026-05-13T12:39:52.680Z",
   "sourceRoot": "00_Raw/MD_건별_신규크롤링",
-  "recordCount": 38601,
+  "recordCount": 37334,
   "shardSizeLimitBytes": 41943040,
   "shards": [
     {
       "id": "part-0001",
       "path": "20_Meta/search-index/part-0001.json",
-      "recordCount": 32700,
-      "byteSize": 41942074,
+      "recordCount": 32703,
+      "byteSize": 41941866,
       "firstRecordId": "c452655efe73acec",
-      "lastRecordId": "9c20a57f0aa8a6c2"
+      "lastRecordId": "8069d355745f09c1"
     },
     {
       "id": "part-0002",
       "path": "20_Meta/search-index/part-0002.json",
-      "recordCount": 5901,
-      "byteSize": 7577269,
-      "firstRecordId": "42e91f293f3d38ca",
+      "recordCount": 4631,
+      "byteSize": 5961535,
+      "firstRecordId": "039eda27c3aeaee1",
       "lastRecordId": "1809b96c6225a20c"
     }
   ]

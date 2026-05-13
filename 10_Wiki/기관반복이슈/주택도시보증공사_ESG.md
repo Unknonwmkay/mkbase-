@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["주택도시보증공사", "ESG"]
 related_cases: ["a2d927123f023dfe", "f67277f1b6c491c1", "185080010120eb49", "39c83abb879df535", "ae538ae659c25a16", "2235358124ba6865", "11926722ffdfa754", "f59716352396697d", "a7bed5ffd0af23e2", "227941c7d63f2c48", "4987bfcba25ff3fb", "71df6afa9f90e829", "506c073a33cb3ef1", "b898729a0c2b9f3f", "3279e779a4ab777e", "885cccbc69956182", "43ae14c82f2e2f45", "0966509848b0f878", "5881732f2f4d985b", "75808f8d440c0031"]
 related_nodes: ["concept:ESG"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 주택도시보증공사 ESG

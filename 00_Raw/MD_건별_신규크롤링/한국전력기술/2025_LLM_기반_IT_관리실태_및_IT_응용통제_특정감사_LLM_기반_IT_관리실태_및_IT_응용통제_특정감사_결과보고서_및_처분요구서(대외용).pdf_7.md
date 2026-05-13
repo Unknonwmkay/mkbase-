@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2025-12-03
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11f06849-95e2-69ab-9087-754f16ee8cf3
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11f06849-95e2-69ab-9087-754f16ee8cf3
 ## 연결된 지적사항
 
 ### 1. 인터넷 미니 PC CMOS 패스워드 미설정 사용자에 대한 보안조치 및 전사 안내 필요

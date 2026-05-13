@@ -32,6 +32,7 @@ record_count: 1
 - 등록일: 2026-04-24
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11f0ff65-6203-eeb5-b625-717bc0bd85ed
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11f0ff65-6203-eeb5-b625-717bc0bd85ed
 ## 연결된 지적사항
 
 ### 1. 계약정보 관리방안 마련 및 전자입찰시스템 이용 확대 권고

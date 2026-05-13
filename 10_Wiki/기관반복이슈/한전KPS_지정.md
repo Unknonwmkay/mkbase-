@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["지정", "한전KPS"]
 related_cases: ["d707c671adab532d", "4e5227ed065f7ba5", "927298d68849bccd", "7dc0f733d43037b0", "e8dcccddd7ab3395", "681f2d9e29caa6f7", "3fed06f03a8cfdab"]
 related_nodes: ["concept:지정"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 지정

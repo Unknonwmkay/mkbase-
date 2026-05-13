@@ -32,6 +32,7 @@ record_count: 1
 - 등록일: 2025-04-18
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11ee940c-8642-ffaa-ba5f-1b0d0457da09
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11ee940c-8642-ffaa-ba5f-1b0d0457da09
 ## 연결된 지적사항
 
 ### 1. 의심거래보고(STR) 업무 미흡(보고 주기 검토 필요)

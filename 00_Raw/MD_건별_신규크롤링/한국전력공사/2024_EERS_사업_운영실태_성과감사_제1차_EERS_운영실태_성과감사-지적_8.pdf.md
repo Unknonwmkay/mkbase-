@@ -32,6 +32,7 @@ record_count: 1
 - 등록일: 2024-04-29
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11eece67-b675-f0eb-a6e4-f5b5885fa5c4
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11eece67-b675-f0eb-a6e4-f5b5885fa5c4
 ## 연결된 지적사항
 
 ### 1. 김 건조기 지원사업 업무처리 잘못 및 지급기준 개선

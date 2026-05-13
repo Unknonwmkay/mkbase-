@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["감독", "한전KPS"]
 related_cases: ["d89ddb1c84795e33", "d0edea6279eb04b3", "cb4d88f4ba47e96d", "0bc855473a0887a4", "91eebd04a796a156", "a34d5fe3b52f8bad", "8d70f86daa2bdc4c", "bf8884f6e46c8661", "6547b4101df2d25c", "56372ac6444d5001"]
 related_nodes: ["concept:감독"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 감독

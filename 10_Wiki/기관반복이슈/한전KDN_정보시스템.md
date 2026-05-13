@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["정보시스템", "한전KDN"]
 related_cases: ["acc0e1a86c402d9c", "8024bbcca07a684f", "8ed08b052eb41460", "50aabde770fd00b6", "ee9da98030b6e282", "383ae8bbbfd8dd99", "d70e2f94fb373506", "3e058fe6f83b4858", "8f9c7f37df5bdf41", "73a400cdbf2e1efb", "8d47344bea4d7502", "3186ba30ac716591", "a19524d34c7e3996", "d10bf8cc41118d8b", "40989eeea3936175", "49b43956a2fb369f", "ccf06b1eb1f57588", "573f43b617430bf4", "941f9dcda02ccb28", "a8b04866a99cd0cb"]
 related_nodes: ["concept:정보시스템"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 정보시스템

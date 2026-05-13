@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["블라인드", "한전KPS"]
 related_cases: ["323f19d3728b2534", "f9966f19793ed2b9", "a39a0e0772633c30", "d1b0993bb99dcb11", "bac87b7ed46ef58e", "ce4a275b66962fb4", "08786a7c6c191d60", "23119faeac452c73", "33e4cb19e2d206d3", "63693254423126be", "9edea49cfe9bbb9e", "16fc85299a3433b3", "ab85578c6e2531b9", "632f9f2be853cba9", "e057111fe6949699", "b0491c6356b129d7", "acf136d763a7a11f", "beb8077847b80036", "a5bad703d0daaf88", "3060afb139be1fe2"]
 related_nodes: ["concept:블라인드"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 블라인드

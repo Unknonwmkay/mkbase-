@@ -21,6 +21,8 @@ export const QUALITY_REPORT_JSON_PATH = join(META_DIR, "QualityReport.json");
 export const QUALITY_REPORT_MD_PATH = join(META_DIR, "QualityReport.md");
 export const WIKI_EXPAND_REPORT_JSON_PATH = join(META_DIR, "WikiExpandReport.json");
 export const WIKI_EXPAND_REPORT_MD_PATH = join(META_DIR, "WikiExpandReport.md");
+export const MISSING_TEXT_RAW_REPORT_JSON_PATH = join(META_DIR, "MissingTextRawReport.json");
+export const MISSING_TEXT_RAW_REPORT_MD_PATH = join(META_DIR, "MissingTextRawReport.md");
 
 export function sourceRoot(): string {
   const configured = process.env["AUDIT_KB_SOURCE_ROOT"];

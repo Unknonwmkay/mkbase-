@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2024-10-30
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11ef604c-52ab-3e6e-8373-fbaa4ec78442
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11ef604c-52ab-3e6e-8373-fbaa4ec78442
 ## 연결된 지적사항
 
 ### 1. 허위 입찰서류 제출에 따른 조치 필요

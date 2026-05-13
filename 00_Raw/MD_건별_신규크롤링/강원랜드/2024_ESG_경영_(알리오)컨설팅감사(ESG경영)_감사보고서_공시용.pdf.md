@@ -32,6 +32,7 @@ record_count: 1
 - 등록일: 2025-01-06
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11efa889-3e4b-b707-a828-f93c84ea71da
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11efa889-3e4b-b707-a828-f93c84ea71da
 ## 연결된 지적사항
 
 ### 1. ESG 경영체계 고도화를 통한 ESG 평가 우수기업 달성

@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["개선을", "한전KDN"]
 related_cases: ["3c96aeb4d886a0da", "82c80bbdf58a7fdb", "44b9cdc7141a6760", "8008be42537fc278", "092473e882681b22", "b01b17185a3db343", "20b809a2d0264a18"]
 related_nodes: ["concept:개선을"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 개선을

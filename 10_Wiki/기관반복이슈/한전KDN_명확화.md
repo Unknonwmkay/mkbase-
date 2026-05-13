@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["명확화", "한전KDN"]
 related_cases: ["f09b1e1d430e996b", "d0f0231fe6c150f1", "077d3f5f77a7da9d", "73d87bf5b693eef5", "1b31bc85323b0bc4", "b34cf5d0442cab31"]
 related_nodes: ["concept:명확화"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 명확화

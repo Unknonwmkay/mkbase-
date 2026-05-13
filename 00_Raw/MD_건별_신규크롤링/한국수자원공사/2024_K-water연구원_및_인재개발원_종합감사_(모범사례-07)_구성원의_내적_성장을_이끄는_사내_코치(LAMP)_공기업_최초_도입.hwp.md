@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2024-07-11
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11eefd52-3d8e-fac3-90a1-67b253669b1b
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11eefd52-3d8e-fac3-90a1-67b253669b1b
 ## 연결된 지적사항
 
 ### 1. (모범-07) 구성원의 내적 성장을 이끄는 사내 코치(LAMP) 공기업 최초 도입

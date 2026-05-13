@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2025-11-19
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11f09523-ec21-6239-ad67-e552e17b9d0f
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11f09523-ec21-6239-ad67-e552e17b9d0f
 ## 연결된 지적사항
 
 ### 1. 근면성실의무 위반

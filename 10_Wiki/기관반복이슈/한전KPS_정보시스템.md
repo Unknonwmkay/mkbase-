@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["정보시스템", "한전KPS"]
 related_cases: ["c804c756248273b3", "94c0a661b78b21d2", "29406bc015d60c0d", "af2abc5095953a5e", "41aa79ec6fb1102b", "9fd350cca19a112b", "233c3c0b0d1cff3f", "fce0be0a0c151a9f", "39f20d8896b4066f", "9bc981d3fc7440c0", "bd4cafad60e2b23d", "05010f8a3f957e92", "204772b1ec386b5a", "9740878006379ea0", "94ccdc6e20fc648d", "39277ce494c5784d", "a68798c4b89de6fe", "669eb257925d97ad", "c71c4690158499bd", "522b038c69151015"]
 related_nodes: ["concept:정보시스템"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 정보시스템

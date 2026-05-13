@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["재물조사", "한전KDN"]
 related_cases: ["cb53c889f1dfa542", "9972b72cc75a9f65", "a1383758772a9094", "5470663683586d8c", "17d219b6a3bb13ee"]
 related_nodes: ["concept:재물조사"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 재물조사

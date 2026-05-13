@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2024-11-20
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11efa702-3cf0-29f5-ba6b-4bd839f18959
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11efa702-3cf0-29f5-ba6b-4bd839f18959
 ## 연결된 지적사항
 
 ### 1. 국도ITS 스마트 CCTV 시범사업 효과분석 등 부적정

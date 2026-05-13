@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2023-11-10
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/736x1111-0310-snt7-3364-n4tj76266vbl
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=736x1111-0310-snt7-3364-n4tj76266vbl
 ## 연결된 지적사항
 
 ### 1. 3. AI결과물 활용에 대한 연구윤리 기준 마련 등 필요

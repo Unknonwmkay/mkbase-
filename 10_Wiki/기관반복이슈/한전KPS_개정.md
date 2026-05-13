@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["개정", "한전KPS"]
 related_cases: ["189fba4046a07b91", "5bc8ea3330d4bb89", "032ec532e02ea3de", "772583382e902706", "0e39b38c6fb50f7a"]
 related_nodes: ["concept:개정"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 개정

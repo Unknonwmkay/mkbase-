@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["리스트", "한전KPS"]
 related_cases: ["efb8acb2dad4e051", "0ae2e350f9db3091", "fcfdd19dbb82a858"]
 related_nodes: ["concept:리스트"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 리스트

@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["ESG경영"]
 related_cases: ["62902a4e96fd0ff1", "248da14107968ffd", "d003374675f424b4", "fab6599133a11349", "c9d1557b518805fd", "6da059057cd7657c", "f588a24c1eff079c", "227941c7d63f2c48", "4987bfcba25ff3fb", "71df6afa9f90e829", "506c073a33cb3ef1", "b898729a0c2b9f3f", "3279e779a4ab777e", "885cccbc69956182", "43ae14c82f2e2f45", "0966509848b0f878", "5881732f2f4d985b", "75808f8d440c0031", "72be05183b7e35e0", "a3bb116455e4cf44"]
 related_nodes: ["institution_issue:강원랜드_ESG경영", "trend:2024_ESG경영", "pattern:보고_미흡", "control:보고", "control:성과평가", "control:평가", "basis:규정", "trend:2025_ESG경영", "domain:안전_시설", "control:집행", "control:교육", "control:유지관리", "trend:2023_ESG경영", "institution_issue:주택도시보증공사_ESG경영", "trend:2022_ESG경영", "domain:교육_훈련", "pattern:교육_미흡", "domain:계약", "pattern:계약_부적정", "control:검토"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # ESG경영

@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한국석유공사", "AI 시스템"]
 related_cases: ["2bc1e4bd8964f831", "f49120e50497590e", "df0d897590ea0ae1"]
 related_nodes: ["concept:AI_시스템"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한국석유공사 AI 시스템

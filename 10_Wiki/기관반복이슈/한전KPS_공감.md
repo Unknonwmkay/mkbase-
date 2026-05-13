@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["공감", "한전KPS"]
 related_cases: ["d91b5c74e59d8890", "ac94ecc2eaed3ad4", "cc81851a891497e5", "a61c9639c78095b3", "83fde14c1fb78472", "ee4fa91a70434a8b", "4d6d673d28232dd4", "738c717cc6c24dec", "db51687f8b1f0456", "7253b67a021854a4", "97ca1cf23eb3dea6", "739fb458e2b9c6d8", "49158b446842a8d1", "fd199f55934d7e38", "5deccbb0d89e836b", "9fd350cca19a112b", "7cf6af301571614d", "f2944aae1c0c2835", "26832050be8368d6", "e3e0a7fce57b387c"]
 related_nodes: ["concept:공감"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 공감

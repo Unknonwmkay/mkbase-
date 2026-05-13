@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["기여", "한전KDN"]
 related_cases: ["f39feff590cdc889", "ef64dda3d7f79383", "915b397403df0e3d"]
 related_nodes: ["concept:기여"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 기여

@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["인장관리", "한전KDN"]
 related_cases: ["ff52723cef299eae", "5f8b73758a7de8a0", "f549859da437fc5a", "3bfee3e13273746e", "a95f1c5daf9732aa", "6cdfaaff93973a30", "44f6fca14d615c70", "7131a60c971e2412", "daf12c16f6bd4131", "3a043801eb7e182c", "08c09811403dbe5a", "b44bcaeb675a8ff0", "34a9d23747ead30a", "13473f813bd51a70", "7d5bfbeadfa17a31"]
 related_nodes: ["concept:인장관리"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 인장관리

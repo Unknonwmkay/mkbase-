@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["관리체계", "한전KDN"]
 related_cases: ["0164edbaaa22a55b", "909edad183895794", "c375562e57906f26", "f8c9d55c9661e2f2"]
 related_nodes: ["concept:관리체계"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 관리체계

@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["백업 재해복구", "한전KDN"]
 related_cases: ["f39feff590cdc889", "dddf737bec084906", "0f25257f47580c5e", "8f00c081037b399d"]
 related_nodes: ["concept:백업_재해복구"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 백업 재해복구

@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["발전사업", "한전KDN"]
 related_cases: ["a0e7f56b311b68f0", "b23cdd525a87f6b8", "c5334ced2ea0bb84", "2de7d795afcde612", "4f29471bf78571c2", "bcd443cdda4b8cf1", "8803dc8c1d436c34", "3dc908c64f26e44a", "fc593bf22edf4f6a", "a1383758772a9094", "2914043f6b5cd343", "1364d54ea8f27f03", "bd9e68b7c04d4f6b", "941f9dcda02ccb28", "97056d7fa989622f", "3881495a648b2b53", "5bcf84a617d2afe1", "263330a44a9a42c7", "258e8f8d93598faf", "895924ef37248815"]
 related_nodes: ["concept:발전사업"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 발전사업

@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["개선으로", "한전KPS"]
 related_cases: ["92d8a6d242a6f027", "242519bc3e1e8a51", "7fedd655dd0c0588"]
 related_nodes: ["concept:개선으로"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 개선으로

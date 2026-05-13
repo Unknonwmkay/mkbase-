@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2025-12-31
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11f0d421-1048-051d-b0ba-b9d1f250d7ba
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11f0d421-1048-051d-b0ba-b9d1f250d7ba
 ## 연결된 지적사항
 
 ### 1. 기초탐사 KOMIR 기준단가 책정으로 국고보조사업 투명성·객관성 확보

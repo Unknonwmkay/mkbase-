@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한국동서발전", "ESG"]
 related_cases: ["0552a85a96ebf79c", "7d8aa85d243cd174", "e154d4c2d6ef1b0a", "304ba8fe79f4bf9d", "7cc9de8e657be77e", "2ff5e882ba95d4e0"]
 related_nodes: ["concept:ESG"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한국동서발전 ESG

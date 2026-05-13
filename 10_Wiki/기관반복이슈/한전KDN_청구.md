@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["청구", "한전KDN"]
 related_cases: ["573f43b617430bf4", "e271928428d88088", "4f345161ea9a2697", "706d6597e1b140f4", "49088b12150742f4", "d8cd0e32cf333500", "2906351c0badd6d3", "e4fb3fd27580eb97"]
 related_nodes: ["concept:청구"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 청구

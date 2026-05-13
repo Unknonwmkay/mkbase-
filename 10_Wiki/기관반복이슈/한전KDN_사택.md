@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["사택", "한전KDN"]
 related_cases: ["8145bdffdb3f6e01", "58956bcd7d57c95f", "7ad685346df43408", "9d9a1eca95fa77f8", "8816e2a014c2b186", "4030fc236314f393", "49b22ccbd829ef46", "0983efd441cee8da", "bf82b6eb85e89315", "2cfc0134ca41ecf6", "82308efca27ecafb", "ce2665a7225bd699", "e1b22ccc60ccfad7", "685c6bfb3ce666dc", "71f39a2cfe65e35a", "6712ebe827b808a7", "8c5d2a6e1b76cbd5", "ee2f55fbf2c1b209", "891acddb94e4c31d", "2c2358b0a7dbf97b"]
 related_nodes: ["concept:사택"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 사택

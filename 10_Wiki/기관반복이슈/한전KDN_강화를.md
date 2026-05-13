@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["강화를", "한전KDN"]
 related_cases: ["cf692f66fd3bac38", "81e1d99d6559b428", "064795bf355e2d78"]
 related_nodes: ["concept:강화를"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 강화를

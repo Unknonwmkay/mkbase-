@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["선제적", "한전KDN"]
 related_cases: ["e2979bfac304e3cf", "f39feff590cdc889", "98d3a1b63c186ab9"]
 related_nodes: ["concept:선제적"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 선제적

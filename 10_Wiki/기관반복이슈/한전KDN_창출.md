@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["창출", "한전KDN"]
 related_cases: ["f9c096164e4f0750", "98d142e93da08d38", "c555978b7e4a1507"]
 related_nodes: ["concept:창출"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 창출

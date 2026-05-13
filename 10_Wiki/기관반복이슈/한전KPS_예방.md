@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["예방", "한전KPS"]
 related_cases: ["9ee11e8bc4733ab8", "189fba4046a07b91", "1a4fa47b06e0610f", "283a0ee5fe779912", "dacc66416846ed60", "47a5e87cc0c9e723", "bc4d00bb123e268f", "021ec19f0d64333c", "090767f490660da8", "28c5a123d6f1348d", "6b7acd9cae2e7a77", "3a58fea5b75494a1", "1acb6b63a6388343", "ed10e58d2d683c6e", "b9a7a916b4b6fb1f", "6f7a56bd97776914", "e2da6888dc0e4d1a", "333944ba99285b0c", "c373944ef49a3291", "3770eabc7948ba91"]
 related_nodes: ["concept:예방"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 예방

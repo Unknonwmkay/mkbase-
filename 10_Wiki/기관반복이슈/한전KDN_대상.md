@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["대상", "한전KDN"]
 related_cases: ["33067bb04d90dec0", "fb5f5d4c3ceec609", "39f86c0cd39f50f1", "73d8955be03db1b8"]
 related_nodes: ["concept:대상"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 대상

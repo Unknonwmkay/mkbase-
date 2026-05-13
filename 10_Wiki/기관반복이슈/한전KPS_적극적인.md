@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["적극적인", "한전KPS"]
 related_cases: ["309ffccd62930a08", "d4ff5712bfa991aa", "402a31948a2c3044", "f8c4b32848eb2216", "57f56be87278ce84", "b4ddc2e1f1db9de5", "4289a863f9c16bb5", "e1209c1f2f637b6a", "bcdc46d6116d8072"]
 related_nodes: ["concept:적극적인"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 적극적인

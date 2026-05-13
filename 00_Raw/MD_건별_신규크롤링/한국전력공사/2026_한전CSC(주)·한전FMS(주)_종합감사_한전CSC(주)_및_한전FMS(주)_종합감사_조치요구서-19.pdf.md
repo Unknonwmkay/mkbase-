@@ -32,6 +32,7 @@ record_count: 1
 - 등록일: 2026-04-24
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11f0ff65-6203-eeb5-b625-717bc0bd85ed
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11f0ff65-6203-eeb5-b625-717bc0bd85ed
 ## 연결된 지적사항
 
 ### 1. 현장근무자 연장근무 관련 내부통제 방안 마련 권고

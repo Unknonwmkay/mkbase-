@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2024-11-14
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11ef666f-0700-a33f-b429-a19c4e77d55a
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11ef666f-0700-a33f-b429-a19c4e77d55a
 ## 연결된 지적사항
 
 ### 1. 초거대 AI기반 플랫폼 이용지원 사업 참여에 따른 회사 예산 절감

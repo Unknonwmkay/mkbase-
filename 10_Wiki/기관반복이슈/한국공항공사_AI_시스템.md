@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한국공항공사", "AI 시스템"]
 related_cases: ["3f5e2bcbeabedc25", "ab2b5a78d89cba82", "9311181b81e51dad", "f4b84905389e8e86", "b088a9b0b312272a", "ad6ce90e41812b0a", "6b2712b1abe1ddc1"]
 related_nodes: ["concept:AI_시스템"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한국공항공사 AI 시스템

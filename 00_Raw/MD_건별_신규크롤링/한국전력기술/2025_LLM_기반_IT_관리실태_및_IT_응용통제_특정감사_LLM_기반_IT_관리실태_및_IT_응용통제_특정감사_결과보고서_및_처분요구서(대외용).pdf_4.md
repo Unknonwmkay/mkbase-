@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2025-12-03
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11f06849-95e2-69ab-9087-754f16ee8cf3
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11f06849-95e2-69ab-9087-754f16ee8cf3
 ## 연결된 지적사항
 
 ### 1. 연봉제평가 시스템 본부권한 담당자의 조회 및 관리 권한 부적정

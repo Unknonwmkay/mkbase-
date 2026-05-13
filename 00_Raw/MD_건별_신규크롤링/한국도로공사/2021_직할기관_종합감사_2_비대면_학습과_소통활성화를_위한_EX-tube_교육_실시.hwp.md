@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2021-07-27
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/207l1111-0308-d3uq-4842-qweb2359sopm
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=207l1111-0308-d3uq-4842-qweb2359sopm
 ## 연결된 지적사항
 
 ### 1. 비대면 학습과 소통 활성화를 위한 ex-tube 교육 실시

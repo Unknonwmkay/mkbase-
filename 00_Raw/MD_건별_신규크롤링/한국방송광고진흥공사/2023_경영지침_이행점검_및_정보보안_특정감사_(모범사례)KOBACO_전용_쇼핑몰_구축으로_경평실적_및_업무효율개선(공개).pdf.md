@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2024-01-05
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/0o9f1111-0310-eans-4312-ahf03772aldm
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=0o9f1111-0310-eans-4312-ahf03772aldm
 ## 연결된 지적사항
 
 ### 1. KOBACO 전용 쇼핑몰 구축으로 경평 실적 및 업무 효율 개선

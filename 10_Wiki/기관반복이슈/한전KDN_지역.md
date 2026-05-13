@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["지역", "한전KDN"]
 related_cases: ["25730b37105be346", "6cd568ebc117b669", "a7d699d4c0dc4f04", "dfb9446c8cc7274e", "348ecbc8f8bd6ba3", "5f3f75def53b3ca4", "0b5d541ddfa88e12", "11c4c0eb64c09c0c", "5248187d3463749c", "14034c2dad7a76c1", "8145bdffdb3f6e01", "6487e6cc509d8732", "80f46807350f6dba", "433ccca4d84e26aa", "bb4796fea5509e21", "d68ea889806757c2", "cb93f0ac704cc024", "1dfbd3acda67a728", "3fd3e55269c37002", "da482ad920f009c4"]
 related_nodes: ["concept:지역"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 지역

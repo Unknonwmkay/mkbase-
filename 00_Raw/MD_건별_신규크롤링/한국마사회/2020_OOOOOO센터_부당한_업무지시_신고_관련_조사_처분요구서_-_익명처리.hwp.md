@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2020-04-29
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/jhe11111-0310-5ol4-5046-bc1v2592lc45
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=jhe11111-0310-5ol4-5046-bc1v2592lc45
 ## 연결된 지적사항
 
 ### 1. 경마지원직 관리개선 필요

@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["불량", "한전KDN"]
 related_cases: ["62615496a7ed04f0", "17cdf8aa12c2b9d1", "93eddc5cdc13b14e", "20f1c7c15c7237c7", "1bb211fae30ed8b6", "ebc921d6453ae499", "83276f4ecb39e32a", "fc9dcd3d6d8ba584"]
 related_nodes: ["concept:불량"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 불량

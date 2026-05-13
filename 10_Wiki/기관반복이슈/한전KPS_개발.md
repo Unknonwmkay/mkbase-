@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["개발", "한전KPS"]
 related_cases: ["9c4eaf422e6b1da8", "d83f736b5bdd4d61", "276b4b92c8d61529", "431fc16fbf6e843e", "f6bf3d497c37aed3", "a3ad2c37b256beb7", "161587ede7abc75f"]
 related_nodes: ["concept:개발"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 개발

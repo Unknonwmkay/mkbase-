@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["개인정보 보호", "한전KPS"]
 related_cases: ["3d3a66c0c9917542", "692bba644a87490a", "89b14da361c21fa8"]
 related_nodes: ["concept:개인정보_보호"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 개인정보 보호

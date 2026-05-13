@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["전문", "한전KDN"]
 related_cases: ["d1eb607db25eb827", "293f0b6a09d75c65", "c375e5c4eed3a5a8", "f0657f06fdab96e7", "85bc014df944c4ba", "5cf2f3bfeed04e5f"]
 related_nodes: ["concept:전문"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 전문

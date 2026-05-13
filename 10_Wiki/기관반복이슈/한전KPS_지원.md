@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["지원", "한전KPS"]
 related_cases: ["d91b5c74e59d8890", "ac94ecc2eaed3ad4", "ae4f1274fa794b33", "1e13d0ec812b1a72", "1e0bfb8c01791c53", "605552814ad11a4c", "9e8eca2992428f60", "d7bc7135e6a27b74", "76a2920efa9f4ce1", "d422545ada2c450d", "899b761cc0810ba5", "5722089bc5b84733", "f612d290610e59c9", "946018540a2d5d56", "f6bf3d497c37aed3", "4691987f027d51e4", "25c04838b841cd35", "981391e2196237f5", "ab50bc46933167d2", "fafca50a7314d725"]
 related_nodes: ["concept:지원"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 지원

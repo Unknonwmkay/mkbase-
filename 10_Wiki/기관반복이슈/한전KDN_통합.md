@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["통합", "한전KDN"]
 related_cases: ["acc0e1a86c402d9c", "3e058fe6f83b4858", "c73b41943cbff10e", "776c30d67cdddf4d", "5cf2f3bfeed04e5f", "27a70324f7d687ba", "6aa1e7a7151a015a"]
 related_nodes: ["concept:통합"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 통합

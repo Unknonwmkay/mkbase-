@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["직원", "한전KPS"]
 related_cases: ["d91b5c74e59d8890", "ac94ecc2eaed3ad4", "d89ddb1c84795e33", "e3e0a7fce57b387c", "13bc15d5d34ea608", "73a1aca7fa2c9723", "4b7e663b23e44901", "cf599a677f4bac25", "dbdb91a46786ccba", "0ecbd1271564a4cc", "a10eb4ae48610a3f", "d697b829f68b8ccc", "3887a0e6db5b6396", "36ee362f3d9f9a25", "d3db4d4a2c215d90", "d83d20d466a556e9", "bc576928f2316077", "d1fcbe762bc806c5", "52f6d673e2f55438", "492f3538089ae8be"]
 related_nodes: ["concept:직원"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 직원

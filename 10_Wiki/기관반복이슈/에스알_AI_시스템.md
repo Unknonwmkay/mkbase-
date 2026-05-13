@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["에스알", "AI 시스템"]
 related_cases: ["2faafb9ce4c0b9db", "d94669926af3cacc", "6976d81d831c52db", "6a23375757d12a79"]
 related_nodes: ["concept:AI_시스템"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 에스알 AI 시스템

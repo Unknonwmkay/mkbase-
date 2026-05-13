@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["AI 시스템"]
 related_cases: ["8800f6946a2bbdad", "db4c9bd634dc26a0", "117e32992a18cd7a"]
 related_nodes: ["concept:AI_시스템"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 감사원 AI 시스템

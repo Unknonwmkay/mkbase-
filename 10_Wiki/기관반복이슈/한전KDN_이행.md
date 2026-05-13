@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["이행", "한전KDN"]
 related_cases: ["62acc28c65df1544", "59a290ed62631d05", "d6e14d6a006aeacf", "82308efca27ecafb", "ce2665a7225bd699", "e1b22ccc60ccfad7", "685c6bfb3ce666dc", "fb5f5d4c3ceec609", "d60698abf39983f2", "ff0501f55233079a", "ead62fba7842b93a", "df7010e7acd8d0aa", "8cf707afcd7e892c", "906bdd57e007b2af", "6a1413bfa90ff83b", "3656e8ff9d413844", "75533abcc0803f9f", "2e9cdbf85e846507", "5e02811f2863724c", "44833927d99adf47"]
 related_nodes: ["concept:이행"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 이행

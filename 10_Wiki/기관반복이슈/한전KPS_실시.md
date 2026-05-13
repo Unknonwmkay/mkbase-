@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["실시", "한전KPS"]
 related_cases: ["f4380554030a9490", "4fa739f5c929b771", "c530aa857c20b27e"]
 related_nodes: ["concept:실시"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 실시

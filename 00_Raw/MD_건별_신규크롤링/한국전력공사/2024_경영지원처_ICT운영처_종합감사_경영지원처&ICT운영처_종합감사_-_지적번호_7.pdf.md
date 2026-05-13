@@ -32,6 +32,7 @@ record_count: 1
 - 등록일: 2024-07-12
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11eece61-d9a6-7b30-a6e4-933e229e7d78
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11eece61-d9a6-7b30-a6e4-933e229e7d78
 ## 연결된 지적사항
 
 ### 1. 장기대여 멀티미디어(노트북) 관리 소홀

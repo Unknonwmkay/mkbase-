@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한전KPS", "효율성"]
 related_cases: ["d83f736b5bdd4d61", "92d8a6d242a6f027", "1767878ee044eb21"]
 related_nodes: ["concept:효율성"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 효율성

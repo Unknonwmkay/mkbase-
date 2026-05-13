@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["고객", "한전KDN"]
 related_cases: ["c0e4e3376c569ecc", "dd27cc31ef8bdf1c", "6b341ca61cf75f48", "e2979bfac304e3cf", "ee288e48dae09370", "461be861a01e3012", "772757ed5a7a6b80", "6b86241564862869"]
 related_nodes: ["concept:고객"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 고객

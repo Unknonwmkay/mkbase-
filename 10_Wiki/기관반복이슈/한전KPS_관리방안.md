@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["관리방안", "한전KPS"]
 related_cases: ["08786a7c6c191d60", "23fbbc082e332872", "f578e72b8eb727b2"]
 related_nodes: ["concept:관리방안"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 관리방안

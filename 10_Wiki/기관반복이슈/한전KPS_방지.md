@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["방지", "한전KPS"]
 related_cases: ["c1878432a0390f48", "7d53cdbd41124405", "5f34f4c19aa777b0", "8426a70a76c794c3", "fac110c642ed8742", "6c0f3e6c7e0c8389", "aec27ee2f41ac3d7", "4337bdac8662cfd3", "0dfa50c7b94a7d41", "d806ddb2e675e7de", "f2f722be87d3d44c", "2dcea7a8b8f6c752", "3464f928775939fc", "220aff08a306cc22", "ac80992cde40b8f7", "d4d522e31a366323", "8586868c3e8e9c4a", "ccd989484fea938a", "b75495cfdd3593c8", "d7bc7135e6a27b74"]
 related_nodes: ["concept:방지"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 방지

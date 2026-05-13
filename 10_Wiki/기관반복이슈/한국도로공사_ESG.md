@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한국도로공사", "ESG"]
 related_cases: ["9db84fd9b6273882", "fc47262ea93cae88", "724ceb467bda8eb5", "9769f7a98e5601b2", "e7ad0a4af0f04fc6", "8b371a60402f8589", "1f6f090a9729ef39", "9d9722feb0c3492a", "40af6f3c1d95cffa", "d92bc2d9f44cd8a9", "056e9347bce7b30e", "a4a582aa3e2df19a"]
 related_nodes: ["concept:ESG"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한국도로공사 ESG

@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["위탁관리", "한전KDN"]
 related_cases: ["c0e4e3376c569ecc", "3b157c126a70f6ce", "6d075cb55666afaa", "6a98d1b15a3a8582", "9b27c663eabb3ddc", "3e058fe6f83b4858", "a21acebe5122c085", "20600a64ee758719", "6b86241564862869", "ba8c16945ddfbe1a", "2906351c0badd6d3", "e4fb3fd27580eb97", "593f062c60aa1b26", "7465681e24d5f00f", "d46969a4f862dc04"]
 related_nodes: ["concept:위탁관리"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 위탁관리

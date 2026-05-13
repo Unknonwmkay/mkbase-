@@ -4,6 +4,8 @@ import { parseFrontmatter, extractKeywords, hasExtractedFileText } from "../src/
 import { sanitizeMarkdownPathContent } from "../src/sanitize-paths.ts";
 import { toHumanSourceUrl } from "../src/source-links.ts";
 import { buildBodySearchText } from "../src/body-text.ts";
+import { enrichHumanSourceUrlContent } from "../src/raw-source-links.ts";
+import { isMissingTextRawMarkdown } from "../src/missing-text-raw.ts";
 
 test("front matter를 단순 YAML 형태로 파싱한다", () => {
   const parsed = parseFrontmatter(`---
@@ -106,6 +108,31 @@ test("감사원 상세 API 링크를 사람이 보는 웹 상세 링크로 변�
   assert.equal(sourceUrl, "https://www.bai.go.kr/bai/result/branch/detail/?srno=2470");
 });
 
+test("Raw Markdown 상세 API 아래에 사람용 원출처 링크를 추가한다", () => {
+  const enriched = enrichHumanSourceUrlContent(`# 테스트
+
+- 상세 API: https://pap.go.kr/api/fdadPlanRslt/11f02ca6-e49e-05fe-a50d-bfee457058fb
+- 처분: 주의
+`);
+
+  assert.match(
+    enriched,
+    /- 원출처 링크: https:\/\/www\.pap\.go\.kr\/selfAudit\/resultPublicDetail\/\?fdadPlanUuid=11f02ca6-e49e-05fe-a50d-bfee457058fb/,
+  );
+});
+
+test("Raw Markdown 사람용 원출처 링크 보강은 기존 값을 갱신하고 중복 추가하지 않는다", () => {
+  const enriched = enrichHumanSourceUrlContent(`# 테스트
+
+- 상세 API: https://www.bai.go.kr/api/bak/dar/AWUBAKDAR001E/2470
+- 원출처 링크: https://old.example.test
+- 처분: 주의
+`);
+
+  assert.equal((enriched.match(/원출처 링크/g) || []).length, 1);
+  assert.match(enriched, /- 원출처 링크: https:\/\/www\.bai\.go\.kr\/bai\/result\/branch\/detail\/\?srno=2470/);
+});
+
 test("텍스트 추출 결과가 없는 Raw Markdown을 검색 제외 대상으로 판정한다", () => {
   const markdown = `# 테스트
 
@@ -117,6 +144,7 @@ test("텍스트 추출 결과가 없는 Raw Markdown을 검색 제외 대상으�
 `;
 
   assert.equal(hasExtractedFileText(markdown), false);
+  assert.equal(isMissingTextRawMarkdown(markdown), true);
 });
 
 test("파일 전문이 있는 Raw Markdown을 검색 대상으로 판정한다", () => {
@@ -130,6 +158,7 @@ test("파일 전문이 있는 Raw Markdown을 검색 대상으로 판정한다",
 `;
 
   assert.equal(hasExtractedFileText(markdown), true);
+  assert.equal(isMissingTextRawMarkdown(markdown), false);
 });
 
 test("본문 검색 텍스트는 파일 전문을 정리하고 지정 길이로 축약한다", () => {

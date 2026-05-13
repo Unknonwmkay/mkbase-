@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한전KDN", "확대"]
 related_cases: ["8f9c7f37df5bdf41", "97d4ae18ca75aadf", "4026264ae250253b", "379275945073ce2e", "80dd98c32a9dd0b7", "64489813cdc37393", "98b6df4d899778bc", "6b86241564862869", "b01b17185a3db343", "ac0f29c894a5eb07"]
 related_nodes: ["concept:확대"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 확대

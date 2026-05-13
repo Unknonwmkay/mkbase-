@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["개인정보 보호", "한전KDN"]
 related_cases: ["2fd7824f724e5f14", "f1748ad4fb6d7a0e", "a92c97e8cf96a5a9", "5b0fc53cf0a0ca0b", "ddbbf79cdd3bfd5d", "bb2d03ea2ed4605b", "a5a39ec9e23001dc", "da81b63bed07da38", "d8e95836e70a2b50", "c0227956e583201c", "436bdc556d399188", "e28844ba7e44b6f6", "0bed43568ff0b061", "e8d7a912f6e564b3", "258e8f8d93598faf", "eef63cfa0a691af2", "abb2390d21e623cd", "6dc2a74dd0f34a05", "b61d6b599cd1a21c", "30fabd7cffd03e71"]
 related_nodes: ["concept:개인정보_보호"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 개인정보 보호

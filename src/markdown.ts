@@ -167,6 +167,11 @@ function extractIssueTitle(markdown: string): string {
 }
 
 function extractSourceUrl(markdown: string): string {
+  const humanSource = extractBullet(markdown, "원출처 링크");
+  if (humanSource) {
+    return toHumanSourceUrl(humanSource);
+  }
+
   const detailApi = extractBullet(markdown, "상세 API");
   if (detailApi) {
     return toHumanSourceUrl(detailApi);

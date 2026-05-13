@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["대상", "한전KPS"]
 related_cases: ["e68604eb635afe8f", "46bc05d52576a2e6", "2de908e1593b4e19", "27ac66043eaefbd0", "d1fcbe762bc806c5", "946018540a2d5d56"]
 related_nodes: ["concept:대상"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 대상

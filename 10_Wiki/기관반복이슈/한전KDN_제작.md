@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["제작", "한전KDN"]
 related_cases: ["1434985e1612e2f1", "f8e6d462d0273512", "9c16904fd55053a1", "f99452359ea542c8", "b69e7130fbdd9366"]
 related_nodes: ["concept:제작"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 제작

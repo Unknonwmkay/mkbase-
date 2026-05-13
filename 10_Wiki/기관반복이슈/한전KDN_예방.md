@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["예방", "한전KDN"]
 related_cases: ["a7d699d4c0dc4f04", "9a27bbee091e1942", "3e058fe6f83b4858", "789af00a2cd7e28c", "afd0140a7c73a726", "4026264ae250253b", "620aec3e475889ae", "246219a7427bd9c8", "e7c74c9033fe7e37", "a4ba02791a51cb10", "acd017871e2aecab", "2bfa083aaa22445a", "2807ece31f823425", "acd50796ae3faa07", "2990c6b8d05c803f"]
 related_nodes: ["concept:예방"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 예방

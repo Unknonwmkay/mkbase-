@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["수행", "한전KPS"]
 related_cases: ["283a0ee5fe779912", "265a8ed2421e1a19", "83ed3c4aee193496", "cfeeb39f6d1c64ea", "159043cf8e82186f", "bcdc46d6116d8072", "1e609694ddc35283"]
 related_nodes: ["concept:수행"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 수행

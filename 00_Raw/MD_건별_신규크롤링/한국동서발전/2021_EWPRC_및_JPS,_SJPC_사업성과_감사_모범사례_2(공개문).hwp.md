@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2021-12-13
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/slqt1111-0310-tqgc-2958-hdr42996g3x7
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=slqt1111-0310-tqgc-2958-hdr42996g3x7
 ## 연결된 지적사항
 
 ### 1. 자메이카 190㎿ 가스복합 사업 1·2차 상업운전 달성

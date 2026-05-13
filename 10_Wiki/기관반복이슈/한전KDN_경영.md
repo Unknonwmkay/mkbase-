@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["경영", "한전KDN"]
 related_cases: ["c77e0ef9abaf042e", "0a037b7d90716df6", "67b1b83072dc6ed6", "2822e33da1c289eb", "25c2a9c7624795dc", "8ed08b052eb41460", "b307caabd6541e9f", "00a6efb6710dbc7e", "50aabde770fd00b6", "ee9da98030b6e282", "ad4a85a2bf06e534", "9a27bbee091e1942", "45b00b379f66d29e", "4104a296df86f449", "3f2b0fa398f73012", "0bbc62b77188a35e", "ff1ed10d8a3ead9b", "1285a09ec772ff3b", "417b81c1a0ef5c0b", "c26ed053dd282d44"]
 related_nodes: ["concept:경영"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 경영

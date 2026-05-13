@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["정보보안", "한전KPS"]
 related_cases: ["ce4a275b66962fb4", "7d53cdbd41124405", "5f34f4c19aa777b0", "8426a70a76c794c3", "e0727351fc2f08eb", "b52717bcce344a2a", "ce0da5a6bdb95473", "79c4962abd57a137", "84c8c24af2122c1c", "cc81851a891497e5", "4d6d673d28232dd4", "fd199f55934d7e38", "5deccbb0d89e836b", "7cf6af301571614d", "261ba5bedddb637b", "1eefa502c3aeaf2b", "aead45ac74382efd", "f92377d6ff1bde2f", "83f943ffd81375da", "e0e161a781f95848"]
 related_nodes: ["concept:정보보안"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 정보보안

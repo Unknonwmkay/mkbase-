@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["인천", "한전KDN"]
 related_cases: ["9d8a6b6c69323a8c", "99464a10651850e2", "7f52ec607b42b0f6", "3c63c0e5fe187f4d", "e1d6bad82a3d24b5", "fdf2f77089d529ff", "272e6ac178bce3fa", "8008be42537fc278", "49471ca773121206", "246219a7427bd9c8", "dc6119a71161f9f0", "81e1d99d6559b428", "dc6fcb8d6c664b67", "0f25257f47580c5e", "2e9cdbf85e846507", "8b9ace597b203f4a", "a214fec00ba290ec", "4793541868c9c8e2", "8bae5979be137b99", "f559596862ccb510"]
 related_nodes: ["concept:인천"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 인천

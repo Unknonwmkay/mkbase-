@@ -4,7 +4,7 @@ aliases: ["전산", "정보화", "IT"]
 search_terms: ["개인정보", "데이터", "전산", "정보보안", "정보시스템", "AI"]
 related_cases: ["babe01685fc0b9d4", "67cae755c51150d8", "117e32992a18cd7a", "dd5c28601ebc03a6", "385a2623dbb6d28d", "35a6876069c7bdfa", "a2e7eb32d400e677", "0259d40f29fb81e5", "819738c1231dade6", "6114d0f747d3f660", "b016ec5a5cbc4eb2", "6a1418bed0eac2a0", "1c789a18b8cadc2d", "f74b15e8bf41d1ae", "1877a78a8e38b128", "f29c9d056d9b197a", "a74ace22fe7207ca", "af6f8ccd5921a641", "a001108202ca91e3", "1e17d54a5db33887"]
 related_nodes: ["concept:전문", "concept:사업", "concept:추진", "concept:추진실태", "concept:개발", "concept:계획", "concept:체계", "concept:개인정보_보호", "concept:AI_시스템", "concept:데이터_품질", "concept:분야", "concept:정보시스템", "concept:재물조사", "concept:고객", "concept:정보보안", "concept:복무관리", "concept:적용", "concept:발생", "concept:마케팅", "concept:조직문화"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # IT 정보화

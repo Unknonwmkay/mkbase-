@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["수의계약", "한전KDN"]
 related_cases: ["5d6f3c43f15ae66d", "f53b5210b58cc48d", "a93040e5c458e5a9"]
 related_nodes: ["concept:수의계약"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 수의계약

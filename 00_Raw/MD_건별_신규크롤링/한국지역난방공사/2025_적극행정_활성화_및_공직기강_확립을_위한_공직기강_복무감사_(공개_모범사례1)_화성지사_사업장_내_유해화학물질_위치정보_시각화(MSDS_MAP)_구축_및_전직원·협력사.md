@@ -32,6 +32,7 @@ record_count: 1
 - 등록일: 2026-01-23
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11f0c9d7-4bca-d146-b154-c5da1248e463
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11f0c9d7-4bca-d146-b154-c5da1248e463
 ## 연결된 지적사항
 
 ### 1. 화성지사 사업장 내 유해화학물질 위치정보 시각화(MSDS MAP) 구축 및 전직원·협력사  공유

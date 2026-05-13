@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["사고", "한전KPS"]
 related_cases: ["d89ddb1c84795e33", "3a58fea5b75494a1", "e2da6888dc0e4d1a"]
 related_nodes: ["concept:사고"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 사고

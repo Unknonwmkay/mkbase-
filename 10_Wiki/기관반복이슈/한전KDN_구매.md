@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["구매", "한전KDN"]
 related_cases: ["e87b1602adf10c25", "72ad0448c2605f8d", "c1558edf07203a45", "ea550fe513d441b2", "00a6efb6710dbc7e", "8cf707afcd7e892c", "62843dca093fe95f", "71f39a2cfe65e35a", "3b65f8e59b336920", "a89ac86ce47cb302", "05171d8a6329ac78", "36300afbdf972f5d", "9c16904fd55053a1", "37ff861b92766843", "292c20ce256e342c", "d4e55baa410c7558"]
 related_nodes: ["concept:구매"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 구매

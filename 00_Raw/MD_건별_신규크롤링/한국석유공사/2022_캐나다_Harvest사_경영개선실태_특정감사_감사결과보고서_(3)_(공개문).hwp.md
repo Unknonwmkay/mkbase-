@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2022-12-30
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/0un31111-0308-17j9-5103-hwno2761oa1f
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=0un31111-0308-17j9-5103-hwno2761oa1f
 ## 연결된 지적사항
 
 ### 1. 생산설비사고 관련 보고 및 조사 미흡

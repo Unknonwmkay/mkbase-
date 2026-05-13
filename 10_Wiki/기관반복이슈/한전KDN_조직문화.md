@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["조직문화", "한전KDN"]
 related_cases: ["d5a6c5daf42c62f2", "8024bbcca07a684f", "ddd84f7c6d60a5a4", "f59e9f5d23c7ed9b", "98b05579335ec0d9", "8597743cafa2dcbb", "74d12494d8f5b8b6", "f57da0bf7e36814f"]
 related_nodes: ["concept:조직문화"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 조직문화

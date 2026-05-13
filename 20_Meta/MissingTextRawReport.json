@@ -1,0 +1,10 @@
+{
+  "checkedAt": "2026-05-13T12:40:31.208Z",
+  "scannedFiles": 37334,
+  "targetFiles": 0,
+  "deletedFiles": 0,
+  "dryRun": true,
+  "reportJsonPath": "20_Meta/MissingTextRawReport.json",
+  "reportMarkdownPath": "20_Meta/MissingTextRawReport.md",
+  "entries": []
+}

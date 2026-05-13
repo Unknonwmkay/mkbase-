@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2025-12-03
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11f06849-95e2-69ab-9087-754f16ee8cf3
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11f06849-95e2-69ab-9087-754f16ee8cf3
 ## 연결된 지적사항
 
 ### 1. 정보화사업 과업 내용과 범위 설정 부적정

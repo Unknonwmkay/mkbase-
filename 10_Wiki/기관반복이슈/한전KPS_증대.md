@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["증대", "한전KPS"]
 related_cases: ["cfeeb39f6d1c64ea", "522b038c69151015", "b4ddc2e1f1db9de5", "3efec43d59a53e78", "c915ddd17853a38f", "ed9ca8a40034c567", "e2b4f0c467e14e58", "e6ea403f7264f1e2", "8f9fef5bb8084297", "0c43386f28c54ba2", "4351dc79ca18942c", "fa2917472282c2eb"]
 related_nodes: ["concept:증대"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 증대

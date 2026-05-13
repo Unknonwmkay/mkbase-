@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["선정", "한전KDN"]
 related_cases: ["22157093e39ce857", "e06086650e3278f2", "a47b1d889847819a", "8d3933978d353975", "22a443e545cdd14e", "89e88d60cefcb5dc", "6b50a922359d68db", "6c0555fc9490c2cf"]
 related_nodes: ["concept:선정"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 선정

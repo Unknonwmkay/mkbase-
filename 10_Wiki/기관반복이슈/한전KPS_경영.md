@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["경영", "한전KPS"]
 related_cases: ["309ffccd62930a08", "fce0be0a0c151a9f", "d375c9891435760a", "67101e1dd6d87220", "7078e23d90f89423", "c8e1c607c45b2adf", "7fedd655dd0c0588", "1acb6b63a6388343"]
 related_nodes: ["concept:경영"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 경영

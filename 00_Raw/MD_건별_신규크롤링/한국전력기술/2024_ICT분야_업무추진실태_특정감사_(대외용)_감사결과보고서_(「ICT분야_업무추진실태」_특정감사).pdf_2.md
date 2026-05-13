@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2024-11-14
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11ef666f-0700-a33f-b429-a19c4e77d55a
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11ef666f-0700-a33f-b429-a19c4e77d55a
 ## 연결된 지적사항
 
 ### 1. 정보화 사업 발주 평가 기준 불명확

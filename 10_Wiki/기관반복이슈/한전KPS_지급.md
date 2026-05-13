@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["지급", "한전KPS"]
 related_cases: ["5bc8ea3330d4bb89", "33c580c7ed378144", "5c53da200174d451", "26832050be8368d6", "a5bad703d0daaf88", "98b723a1860fee37", "574b10750d6fc085", "ade1abdd3e29efc5", "1310d6fae4d7feaa", "9e7929d5e86c0d79", "c93d180cf98f54ec", "a09853043c208855", "c188e48fe708db5e", "cd471c75645c173c", "9bd92a9c0cc40ec4", "a68798c4b89de6fe", "dfed73bcffdb6869", "c81fccb634551f3f", "a4f89e8504d5011b", "73a1aca7fa2c9723"]
 related_nodes: ["concept:지급"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 지급

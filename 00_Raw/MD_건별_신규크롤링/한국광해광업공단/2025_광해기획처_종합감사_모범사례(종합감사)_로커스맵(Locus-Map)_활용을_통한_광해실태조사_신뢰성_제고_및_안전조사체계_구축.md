@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2025-07-04
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11f01c23-9c98-d4e0-98a4-033d81149707
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11f01c23-9c98-d4e0-98a4-033d81149707
 ## 연결된 지적사항
 
 ### 1. 로커스맵(Locus-Map) 활용을 통한 광해실태조사 신뢰성 제고 및 안전조사체계 구축

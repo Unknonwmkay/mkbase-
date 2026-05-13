@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2025-09-05
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11f045d7-7933-8593-8021-61ec89d03594
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11f045d7-7933-8593-8021-61ec89d03594
 ## 연결된 지적사항
 
 ### 1. 전자문서 보안시스템(DRM) 예외처리 통제 미흡

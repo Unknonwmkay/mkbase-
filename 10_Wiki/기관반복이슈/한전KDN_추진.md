@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["추진", "한전KDN"]
 related_cases: ["d45868149a23dd86", "c375e5c4eed3a5a8", "ad2d7a2a7089547e", "a196f8e7f87e7c43", "ab744e300d0434a7", "0a7f5527a4ddc6e7", "69ebfdc39e4297b1", "081771ec89b7687e", "cd2877f386d91d8a", "06a5db1d50014c9b", "75533abcc0803f9f", "fdf2f77089d529ff", "c852a832c2a383ac", "b34cf5d0442cab31", "73acafcb321112ad", "9ae4ad71c9149bed", "8c321d42bea9f299", "b5926fc98563d685", "552e3670487d7df8", "8933573ead09a85b"]
 related_nodes: ["concept:추진"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 추진

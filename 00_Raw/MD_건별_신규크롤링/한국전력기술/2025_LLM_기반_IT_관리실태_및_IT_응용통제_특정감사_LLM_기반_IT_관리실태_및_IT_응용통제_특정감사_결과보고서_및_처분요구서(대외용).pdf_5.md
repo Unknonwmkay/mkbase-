@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2025-12-03
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11f06849-95e2-69ab-9087-754f16ee8cf3
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11f06849-95e2-69ab-9087-754f16ee8cf3
 ## 연결된 지적사항
 
 ### 1. NSSS-EDB 시스템 신입 및 퇴직자 권한관리 부적정

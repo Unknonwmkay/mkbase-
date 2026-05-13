@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["입력", "한전KPS"]
 related_cases: ["9b10fabaa1ce1f11", "9c8678c8f33c40c2", "bd4cafad60e2b23d", "803c49a86cd133cf", "b6c774046607a49e", "8d7a6746e2c21edd", "19a49a94c4986612", "4c4876022dede688", "490b59b8045ab335", "ba36574be686517a", "e5c71eabeee82430", "318b1156bce07e38", "64e82791a1dbac59", "162874faf626b68a", "6785500e76d562fd", "58faf1d72c19556d", "4729c071f60d6bff", "0054716142749986", "c518ac22ed8ca335", "736e68ce641ec8d5"]
 related_nodes: ["concept:입력"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 입력

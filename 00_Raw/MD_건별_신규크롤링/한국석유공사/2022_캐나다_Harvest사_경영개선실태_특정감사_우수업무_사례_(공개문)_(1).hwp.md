@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2022-12-30
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/0un31111-0308-17j9-5103-hwno2761oa1f
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=0un31111-0308-17j9-5103-hwno2761oa1f
 ## 연결된 지적사항
 
 ### 1. 전통자산 매각방식 전환(기업매각)을 통한 입찰성공 가능성 제고 및 거래금액상향 달성

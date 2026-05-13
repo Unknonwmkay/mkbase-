@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["철저", "한전KDN"]
 related_cases: ["fc7c75a58d1eba61", "40942542963fc75d", "f1748ad4fb6d7a0e", "0b64281a2787e064", "bd28bb095a738891", "79557d8ab7a9b86a", "5796b27658dd71b0", "de1ed4816e0ed052", "75e2233bdf71bba6", "ce038187cc4ff448", "7c37623deb2bd3e0", "e89471f6fa1b6928"]
 related_nodes: ["concept:철저"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 철저

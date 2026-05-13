@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한국남부발전", "AI 시스템"]
 related_cases: ["3d6d4356d0b38e76", "cf1def51324062be", "f2026ede68542563"]
 related_nodes: ["concept:AI_시스템"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한국남부발전 AI 시스템

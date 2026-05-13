@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2024-12-26
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11ef9fcb-a05e-59d9-99ab-497bbc51a333
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11ef9fcb-a05e-59d9-99ab-497bbc51a333
 ## 연결된 지적사항
 
 ### 1. ITS 사업관리 업무기준 제정 필요

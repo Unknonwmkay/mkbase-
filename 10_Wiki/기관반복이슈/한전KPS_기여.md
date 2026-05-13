@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["기여", "한전KPS"]
 related_cases: ["48bf27a12955fc7a", "e179cc6c08aab2cd", "d375c9891435760a", "dbdb91a46786ccba", "949e7afa8b979bbd", "fccc315688fc236a", "567e5ada1c210db4", "333944ba99285b0c", "69f211e870098a7d"]
 related_nodes: ["concept:기여"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 기여

@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["인장관리", "한전KPS"]
 related_cases: ["0dfa50c7b94a7d41", "23510281561f7dd6", "9cbfec9dbb131bec", "6c40ae6ab604f993", "842471707b3d3842", "f32a8ea55c8f06da", "4cc05e21367ff76a", "23f5f33759708a1f", "34ac255a965f5e8f"]
 related_nodes: ["concept:인장관리"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 인장관리

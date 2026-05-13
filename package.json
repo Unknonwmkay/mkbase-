@@ -19,6 +19,8 @@
     "check:share": "node --experimental-strip-types src/cli.ts check:share",
     "llm:check": "node --experimental-strip-types src/cli.ts llm:check",
     "sanitize:paths": "node --experimental-strip-types src/cli.ts sanitize:paths",
+    "raw:source-links": "node --experimental-strip-types src/cli.ts raw:source-links",
+    "raw:missing-text": "node --experimental-strip-types src/cli.ts raw:missing-text",
     "typecheck": "tsc --noEmit",
     "test": "node --experimental-strip-types --test test/*.test.ts"
   },

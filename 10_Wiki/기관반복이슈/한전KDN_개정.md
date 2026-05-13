@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["개정", "한전KDN"]
 related_cases: ["da482ad920f009c4", "f9464018b49d60ad", "30fa9e3d20f795c8", "a92c97e8cf96a5a9", "db0b20672454756a", "e5fe730b865067cc", "836f3d088a9c63ff", "bfba63a1140c7c46", "497677389e4b48df", "3186ba30ac716591", "e17474f42ec8b706", "faa99846c3365f8a", "064b4a9f75c78fba", "0b1fe8078249694f", "1f889c674e380c38", "0dd42d315fbaf11a", "adac3cb6d2c13cf2", "47a6287896322a64", "6ceba250d3530227", "c82daec527fe1f99"]
 related_nodes: ["concept:개정"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 개정

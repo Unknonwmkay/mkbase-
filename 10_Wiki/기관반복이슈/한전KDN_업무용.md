@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["업무용", "한전KDN"]
 related_cases: ["25730b37105be346", "b6b5fc3dc8cd171b", "d42824e46ee78ee4", "7e2ddd2fc6fe6bd8", "aa9e0f68f7340e74", "ad4fe2d2cc189c42", "ecd9263a15484e11", "2914043f6b5cd343", "9ef09c1b9a9113dc", "4e864196290dca7b", "dd1ae9a9db0a8d8e", "9a06c13f8a36815c", "039eb85e916ad88e", "5c63e3584a056200", "08c305ec488c0d72", "e11aab960cc8c3f4", "8704f92d4013c47c", "4361ebb8fab4f503", "0ca6adc0847f1857", "06e8b8c2604fc539"]
 related_nodes: ["concept:업무용"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 업무용

@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["사택", "한전KPS"]
 related_cases: ["48c27ac8f264d284", "519dba45c417135f", "98b723a1860fee37", "8451759126ada44b", "166ef1f9bf90be63", "818a389e77e9d663", "c594c2374056b3da", "08e40628ea727720", "3f52b2a2392792c1", "b9b8ab9d91df9276", "de4e94405ba47274", "bb1d636cfae0a533", "a4c530eca1f6142c", "4e0f1837078b6d82", "e1811cfde79a3883", "753fa52a614d910c", "49a550e951788423", "e5ad3b165e30ba51", "21198d8049a3ea91", "0a99eadc9e158c16"]
 related_nodes: ["concept:사택"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 사택

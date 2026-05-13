@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["신고", "한전KDN"]
 related_cases: ["11c4c0eb64c09c0c", "cb93f0ac704cc024", "91561199de727827", "671ca954aaea7b85", "4dc84ccbb28322a7", "f0894be9b97af261", "45b00b379f66d29e", "b7bfbcc6d79d7dd7", "306a88ec758d475e", "9539b3e7173fa98e", "b5f55618be9327db", "26c6ed79853cb023", "ef934af77dd1bd02", "fdc929110a6f1aaa", "215d8b08a1ec33e3", "be215c768063220f", "cc066456e54f6810", "53d364ea2ca7130e", "0b5ddfbcff02a54b", "67168594bfc95dea"]
 related_nodes: ["concept:신고"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 신고

@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["변경", "한전KDN"]
 related_cases: ["fc7c75a58d1eba61", "c7660ca2c5989910", "5e2ebfa74faada03", "1b76410db2f0cebc", "b2d64c94832cbb98", "8e72d689f666e287", "906bdd57e007b2af", "b8204b275cf45ab7", "f8e89eb68bb27675", "8c29a987a375c23a", "e3943943be02aae1", "0405950689398240", "c11966015816db41", "46d9ad6a83d7d8dd", "7307dbdca0509242"]
 related_nodes: ["concept:변경"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 변경

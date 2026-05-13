@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["구매", "한전KPS"]
 related_cases: ["33e4cb19e2d206d3", "cd63d1088dd35d8c", "3594ce236407f337", "24faebf0ffef0c23", "a3e8f0cba2b5a088", "dee0ad50ad02f9e1", "9720561aba583dc5", "b4f8e528c08cca5c", "d375c9891435760a", "470e8ea880173204", "0745090950a64765", "c34390d55060f1f5", "e383ac8f2467ac7d", "2a81fa39613ce82a", "a65500e9bef539f3", "c0c96f4def67869a", "f635ada5ae1b0f4b", "54125d1c20fe91c0", "ebdfc80bc7ed8e00", "8be7b627c6c67885"]
 related_nodes: ["concept:구매"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 구매

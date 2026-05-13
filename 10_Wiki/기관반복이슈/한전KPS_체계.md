@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["체계", "한전KPS"]
 related_cases: ["23119faeac452c73", "33e4cb19e2d206d3", "63693254423126be", "07271bc2bc1d1674", "0a9447b8ee773212", "e9248260e808a0fb", "ad48b72ff1bcee5d", "522b038c69151015", "b2252d1228264f78", "32b39179ade50361", "59fb1c11d26ef061", "f0299075236d2058", "bf6930dadbc2ded3", "ed10e58d2d683c6e", "ba5b6b311b87d162", "01d0cba6294985ec"]
 related_nodes: ["concept:체계"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 체계

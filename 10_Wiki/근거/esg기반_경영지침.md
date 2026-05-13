@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["esg기반 경영지침"]
 related_cases: ["71de603d6c2106df", "fd4074f39d60212b", "260890549f72584b", "a4242e9451cb2e3d", "811ca5289082b0f6", "6c13697bb897145d", "60ac9911525c86be", "c3d310515782cf77", "b6b395f3a85c44e0", "86cdeb3c2bd27b4b", "0d53141a139dfa1d", "619f25795cb7461f"]
 related_nodes: ["concept:법인카드", "concept:강화", "concept:예방", "concept:모범", "concept:경영", "concept:이행", "concept:ESG", "concept:제도", "concept:사례", "concept:기반", "concept:법인", "concept:지역", "concept:강화를", "concept:철저", "concept:환경", "concept:분야", "concept:수의계약", "concept:사회적", "concept:보완", "concept:추진"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # esg기반 경영지침

@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["자재", "한전KDN"]
 related_cases: ["433ccca4d84e26aa", "cdb0de47aeb780ef", "89dc26f47d861340", "f02fe98914764635", "5fef669735eb2dbc", "dad718611cb7d3fb", "37efecff0b147da0", "24d68c46dfc1beb7", "c4fcdeff2c8d6618", "fa19aea3723f0968", "8bae5979be137b99", "a3d148c9290c73c6", "1e9b6d3f2400377e", "d9a32efe1518f7e9", "6a37ac5d6a2e564b"]
 related_nodes: ["concept:자재"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 자재

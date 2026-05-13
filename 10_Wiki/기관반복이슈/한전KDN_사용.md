@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["사용", "한전KDN"]
 related_cases: ["bb4796fea5509e21", "b51ff40ce45b20a1", "cdb0de47aeb780ef", "f6108809ca4d66e6", "30afba8ac323b92a", "6faa74894cdbabca", "d2c27dd4d29a4caf", "042463812c33b58a", "00a6efb6710dbc7e", "d55f5626ac4b4eba", "d9b4efe7568cb018", "b94f3b80746c5880", "bbdecf153a6d59e1", "a14f5a0ca1620555", "94a3e126d449bf8f", "dff7989fa70ac683", "12a7437f3178f941", "bc30291bbdf89161", "dad718611cb7d3fb", "fed5fd5f256fb65a"]
 related_nodes: ["concept:사용"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 사용

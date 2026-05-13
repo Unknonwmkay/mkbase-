@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2023-08-31
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/fpj01111-0308-pt6a-5190-x78d5246940w
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=fpj01111-0308-pt6a-5190-x78d5246940w
 ## 연결된 지적사항
 
 ### 1. 품위유지의무 위반 등

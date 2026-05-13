@@ -9,6 +9,8 @@ import { checkShareReadiness, formatShareCheckResult } from "./share-check.ts";
 import { compileWikiFromIndex, expandWikiFromIndex, formatWikiExpandResult, formatWikiLintResult, formatWikiQueryResult, lintWiki, wikiQuery } from "./wiki.ts";
 import { formatKeywordQuality, formatMetadataQuality, writeQualityReport } from "./quality.ts";
 import { checkLlmReadiness, formatLlmCheckResult } from "./llm-check.ts";
+import { enrichRawSourceLinks, formatEnrichRawSourceLinksSummary } from "./raw-source-links.ts";
+import { formatMissingTextRawSummary, removeMissingTextRawFiles } from "./missing-text-raw.ts";
 import type { CommandName } from "./types.ts";
 
 async function main(): Promise<void> {
@@ -55,6 +57,12 @@ async function main(): Promise<void> {
       return;
     case "sanitize:paths":
       await runSanitizePaths();
+      return;
+    case "raw:source-links":
+      await runRawSourceLinks(args);
+      return;
+    case "raw:missing-text":
+      await runRawMissingText(args);
       return;
     default:
       printHelp();
@@ -182,6 +190,34 @@ async function runSanitizePaths(): Promise<void> {
   console.log(`Raw Markdown 경로 정리 완료: ${summary.changedFiles}/${summary.scannedFiles}개 파일 변경`);
 }
 
+async function runRawSourceLinks(args: readonly string[]): Promise<void> {
+  const institutions = readStringOption(args, "--institutions")
+    .split(",")
+    .map((item) => item.trim())
+    .filter((item) => item.length > 0);
+  const summary = await enrichRawSourceLinks({
+    root: readStringOption(args, "--source-root") || sourceRoot(),
+    limit: readNumberOption(args, "--limit"),
+    institutions,
+    dryRun: args.includes("--dry-run"),
+  });
+  console.log(formatEnrichRawSourceLinksSummary(summary));
+}
+
+async function runRawMissingText(args: readonly string[]): Promise<void> {
+  const institutions = readStringOption(args, "--institutions")
+    .split(",")
+    .map((item) => item.trim())
+    .filter((item) => item.length > 0);
+  const summary = await removeMissingTextRawFiles({
+    root: readStringOption(args, "--source-root") || sourceRoot(),
+    limit: readNumberOption(args, "--limit"),
+    institutions,
+    dryRun: args.includes("--dry-run"),
+  });
+  console.log(formatMissingTextRawSummary(summary));
+}
+
 async function runMetadataQuality(): Promise<void> {
   const index = await readSearchIndex();
   const report = await writeQualityReport(index);
@@ -213,6 +249,8 @@ function printHelp(): void {
   npm run check:share
   npm run llm:check
   npm run sanitize:paths
+  npm run raw:source-links -- [--dry-run] [--limit 100] [--institutions 한국철도공사,한국수자원공사]
+  npm run raw:missing-text -- [--dry-run] [--limit 100] [--institutions 한국철도공사,한국수자원공사]
 `);
 }
 

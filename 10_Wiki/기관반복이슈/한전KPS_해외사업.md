@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한전KPS", "해외사업"]
 related_cases: ["13bc15d5d34ea608", "772583382e902706", "94ff2c50db435bdf", "366518d02f3a97e6", "e95ca2e24fcfbf4d", "ffeeb3dacfe1ea0c", "5c29a09fbf4d4def", "1dabb252f3740a4d", "71a0a787f736ef9a", "cb7f6b6cb3b668b4", "1e609694ddc35283", "f5cae4af684ee4bb", "a5fd4f87af1cecf7", "c265190b25651f34"]
 related_nodes: ["concept:해외사업"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 해외사업

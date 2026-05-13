@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한국수자원공사", "AI 시스템"]
 related_cases: ["a2a8fa0a4622124b", "33c7f1cd23afc669", "95d2dfb584d373b8", "2aa840f559581573", "01215c3cb48447f8", "ab1fe4e00bf125fc", "c7818ac9eb3a90f9", "5b2e5da113bb424c", "1975ad7bbace5987", "edc49fe6776b8dc1", "954e10a881e68d16", "3067be300c806955", "40a783581011afa3", "2d2a67d9ee265d97", "517b2539c32d1255", "e84849a4a3ba3723", "19ed17a0e89f88cb", "a961b50078dba9e3", "7f2fa57edc68e735", "4a28a17f19d67bdc"]
 related_nodes: ["concept:AI_시스템"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한국수자원공사 AI 시스템

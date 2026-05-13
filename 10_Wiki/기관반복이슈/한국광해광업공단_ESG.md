@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한국광해광업공단", "ESG"]
 related_cases: ["949a03ba2f5f7ed9", "c7f524775cec3652", "de380634dd8007c5", "67bbf1b320fb8bd1", "21cd670d5989d443", "7a75beb2c0c7ebb0", "5dd1fabb51a7227c", "d468f87aec3f9123", "3f224ae53246bbe8", "28d3ebb21065ca09", "e509b108fa87ede7", "52adb7fc69894efb", "75cc1fd0c0665025", "96898f5213a44831", "c32949fec07da340", "ada046c4c9259ba9", "33f9b77f5be426e1", "0ce80d74c239cbbf", "0e52f66f1eae4e38", "122502b393d67534"]
 related_nodes: ["concept:ESG"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한국광해광업공단 ESG

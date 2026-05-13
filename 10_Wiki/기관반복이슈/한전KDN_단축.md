@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["단축", "한전KDN"]
 related_cases: ["dc6fcb8d6c664b67", "0f25257f47580c5e", "16292112342f9606"]
 related_nodes: ["concept:단축"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 단축

@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["장기", "한전KDN"]
 related_cases: ["f1d5a657f6ead6a4", "9e594424cd944f23", "685c6bfb3ce666dc", "fc01f367d379bb01", "89ede35490614ee8", "6f026d4ca6e0d675", "f8c9d55c9661e2f2"]
 related_nodes: ["concept:장기"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 장기

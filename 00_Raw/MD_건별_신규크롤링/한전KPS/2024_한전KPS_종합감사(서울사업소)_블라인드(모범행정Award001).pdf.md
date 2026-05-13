@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2024-08-19
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11ef2c90-1ac9-7da9-85ef-ff7af463d7c5
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11ef2c90-1ac9-7da9-85ef-ff7af463d7c5
 ## 연결된 지적사항
 
 ### 1. 법인카드 사용 체크리스트 작성을 통한 사전점검 기능 강화

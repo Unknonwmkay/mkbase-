@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["제도", "한전KDN"]
 related_cases: ["182eace605904dc3", "acc0e1a86c402d9c", "014fecbb1c9fe229", "19c3fe01e4bc4502", "ff45664640df9a9f", "0468c29ef9b4e570", "5ee94d2489a343e2", "412b0fb3b5e9dbbf", "14fd884f1602f593", "b01b17185a3db343", "9ae4ad71c9149bed", "72aa3652842f2d5f"]
 related_nodes: ["concept:제도"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 제도

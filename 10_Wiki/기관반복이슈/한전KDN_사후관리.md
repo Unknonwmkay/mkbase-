@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["사후관리", "한전KDN"]
 related_cases: ["58402c1d764a00b1", "934a702ced0f2292", "60800dfc07a32afe", "5e02811f2863724c", "c196042f212ffc05"]
 related_nodes: ["concept:사후관리"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 사후관리

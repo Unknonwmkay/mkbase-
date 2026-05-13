@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["일상감사", "한전KPS"]
 related_cases: ["1acb6b63a6388343", "f2f63b10339be290", "1b7ccca4c53b0548", "e3e8469c6d6917e7", "a959ebd3eb6c1dac", "2883380d65b49293", "aeb7e80139dbdfc3", "58d8d4fbbefd8738", "27f29afd1c6c2b40", "e0cd605d27c70534"]
 related_nodes: ["concept:일상감사"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 일상감사

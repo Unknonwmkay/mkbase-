@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["기반", "한전KDN"]
 related_cases: ["f39feff590cdc889", "eaf79e8cf587c9d2", "0dd42d315fbaf11a", "4026264ae250253b", "13d155bfbfc3af63", "379275945073ce2e", "5ba6b23278b54f25", "22e52cda5513925f", "75533abcc0803f9f", "589466bc2b04b55a", "9ae4ad71c9149bed", "f8c9d55c9661e2f2", "ac0f29c894a5eb07"]
 related_nodes: ["concept:기반"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 기반

@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한전KDN", "환경"]
 related_cases: ["a230ba7c086cf39f", "46ebf2ea25447f20", "883ef4a3fea0549f", "75533abcc0803f9f", "092473e882681b22", "9d56356050030457", "150202be3b985288", "c35d1c3e90e48081"]
 related_nodes: ["concept:환경"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 환경

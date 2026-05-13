@@ -54,14 +54,6 @@
 - 2020 | 현지주의 | 2020년 발전보안사업처 종합감사 | https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=c0bp1111-0310-ibv0-3544-az8h0636kubq
 - 2020 | 주의ㆍ통보-일반 | 2020년 산업부사이버안전운영처 종합감사 | https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=gxav1111-0310-za9c-3540-9o4n201508o1
 - 2020 | 현지주의 | 2020년 산업부사이버안전운영처 종합감사 | https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=gxav1111-0310-za9c-3540-9o4n201508o1
-- 2020 | 현지주의 | 2020년 연시 공직기강 점검계획 | https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=w5a41111-0310-y9ry-3539-855301863ynd
-- 2020 | 현지주의 | 2020년 연시 공직기강 점검계획 | https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=w5a41111-0310-y9ry-3539-855301863ynd
-- 2020 | 현지주의 | 2020년 연시 공직기강 점검계획 | https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=w5a41111-0310-y9ry-3539-855301863ynd
-- 2020 | 현지주의 | 2020년 연시 공직기강 점검계획 | https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=w5a41111-0310-y9ry-3539-855301863ynd
-- 2020 | 현지주의 | 2020년 연시 공직기강 점검계획 | https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=w5a41111-0310-y9ry-3539-855301863ynd
-- 2020 | 현지주의 | 2020년 연시 공직기강 점검계획 | https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=w5a41111-0310-y9ry-3539-855301863ynd
-- 2020 | 현지주의 | 2020년 연시 공직기강 점검계획 | https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=w5a41111-0310-y9ry-3539-855301863ynd
-- 2020 | 현지주의 | 2020년 연시 공직기강 점검계획 | https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=w5a41111-0310-y9ry-3539-855301863ynd
 - 2020 | 권고 | 2020년 원전사업처 종합감사 | https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=ktw61111-0310-uyik-3539-ery29683w8i3
 - 2020 | 개선요구 | 2020년 원전사업처 종합감사 | https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=ktw61111-0310-uyik-3539-ery29683w8i3
 - 2020 | 주의 | 2020년 원전사업처 종합감사 | https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=ktw61111-0310-uyik-3539-ery29683w8i3
@@ -102,3 +94,11 @@
 - 2020 | 주의ㆍ통보-일반 | 2020년 전북지역사업처 종합감사 | https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=0b6v1111-0310-x3mb-3537-q92j2266rbqm
 - 2020 | 주의ㆍ통보-일반 | 2020년 전북지역사업처 종합감사 | https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=0b6v1111-0310-x3mb-3537-q92j2266rbqm
 - 2020 | 주의ㆍ통보-일반 | 2020년 전북지역사업처 종합감사 | https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=0b6v1111-0310-x3mb-3537-q92j2266rbqm
+- 2020 | 주의ㆍ통보-일반 | 2020년 전북지역사업처 종합감사 | https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=0b6v1111-0310-x3mb-3537-q92j2266rbqm
+- 2020 | 주의ㆍ통보-일반ㆍ시정(기타) | 2020년 전북지역사업처 종합감사 | https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=0b6v1111-0310-x3mb-3537-q92j2266rbqm
+- 2020 | 통보-일반 | 2020년 전북지역사업처 종합감사 | https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=0b6v1111-0310-x3mb-3537-q92j2266rbqm
+- 2020 | 인사자료ㆍ징계·문책요구 | 2020년 전북지역사업처 종합감사 | https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=0b6v1111-0310-x3mb-3537-q92j2266rbqm
+- 2020 | 현지주의 | 2020년 전북지역사업처 종합감사 | https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=0b6v1111-0310-x3mb-3537-q92j2266rbqm
+- 2020 | 현지주의 | 2020년 전북지역사업처 종합감사 | https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=0b6v1111-0310-x3mb-3537-q92j2266rbqm
+- 2020 | 현지주의 | 2020년 전북지역사업처 종합감사 | https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=0b6v1111-0310-x3mb-3537-q92j2266rbqm
+- 2020 | 현지시정 | 2020년 전북지역사업처 종합감사 | https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=0b6v1111-0310-x3mb-3537-q92j2266rbqm

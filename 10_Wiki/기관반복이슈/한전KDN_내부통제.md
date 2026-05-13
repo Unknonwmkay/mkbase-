@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["내부통제", "한전KDN"]
 related_cases: ["cedc19a3c74df235", "5f8b73758a7de8a0", "8cda34c07b19050f", "9af92a6bd9cb2adc", "d51d973ac3df347c", "5cf2f3bfeed04e5f", "c375562e57906f26", "56059fda22673e5b", "098bc669765358a0", "bf4d54e1afac067c", "0bc8cf8f7e793f37"]
 related_nodes: ["concept:내부통제"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 내부통제

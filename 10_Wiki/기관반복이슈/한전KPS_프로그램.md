@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["프로그램", "한전KPS"]
 related_cases: ["d3db4d4a2c215d90", "93f6bc4eefe7c7b9", "333944ba99285b0c", "fda5be6efaaa71e4"]
 related_nodes: ["concept:프로그램"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 프로그램

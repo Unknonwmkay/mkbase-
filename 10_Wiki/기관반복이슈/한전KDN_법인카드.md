@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["법인카드", "한전KDN"]
 related_cases: ["97e5818756493e58", "f09b1e1d430e996b", "6faa74894cdbabca", "70d7ac4b8ba0ed83", "8e3c3301ff983190", "bbdecf153a6d59e1", "a14f5a0ca1620555", "94a3e126d449bf8f", "dff7989fa70ac683", "12a7437f3178f941", "bc30291bbdf89161", "e85c1644d22b93c7", "1717bb6ba0266b97", "f3d3f79363bcbaef", "fe48b9eaec409efd", "2cf9208bc87f46bf", "f647a4ae5e14df33", "371f50ba25ea8ef0", "cd756148430ab3f3", "73d87bf5b693eef5"]
 related_nodes: ["concept:법인카드"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 법인카드

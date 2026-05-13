@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["업무용", "한전KPS"]
 related_cases: ["beb8077847b80036", "24e3ee57bc70eeb9", "86c092c74cba1469", "3c5499c2d4acfaf5", "b547f471f91bfc1d", "11b940dbb78a6a15", "09ea0ee7fe3b623e", "796f4d564014a48a", "23fbbc082e332872", "c67fbe53c79c4d87"]
 related_nodes: ["concept:업무용"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 업무용

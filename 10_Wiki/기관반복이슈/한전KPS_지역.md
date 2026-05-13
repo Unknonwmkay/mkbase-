@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["지역", "한전KPS"]
 related_cases: ["574b10750d6fc085", "3b9f3fd8c299b9ea", "c93d180cf98f54ec", "cd471c75645c173c", "d577415c6755650e", "46bc05d52576a2e6", "e586ccbf0e44f691", "427cc36bc512dd7e", "a4bf5908cba0acc2", "28bb121a85a26a24", "242519bc3e1e8a51", "626a66f4cf7a8f99", "26e9571dd3119fab", "cbae456d6d887695", "25c04838b841cd35", "981391e2196237f5", "99b123e663d1f1f7", "2a8c58cefe011493", "54e9a4cdc3e12ee6", "e3c587eb03a4feae"]
 related_nodes: ["concept:지역"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 지역

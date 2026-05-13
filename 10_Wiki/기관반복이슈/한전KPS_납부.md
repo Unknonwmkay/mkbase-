@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["납부", "한전KPS"]
 related_cases: ["cd63d1088dd35d8c", "199a9010e3ec705a", "4daa84bfbb4dcd63", "5504004fb96e620c", "c98dc0b830282b7c", "53f2c9dc5cf93b71", "9720561aba583dc5", "8e53bf17ed71f697", "ef52e11701a1a693", "63f042fe47003699", "0461c3ddbcde47ba", "a65500e9bef539f3", "43308ba20250339b", "96dff441404a0ebd", "2de908e1593b4e19", "a9a48ec731a9a947", "4ad36226fd4bfd5a", "5389638b3c33f139", "21b93edb1f030241", "27ac66043eaefbd0"]
 related_nodes: ["concept:납부"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 납부

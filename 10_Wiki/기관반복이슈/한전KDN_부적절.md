@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["부적절", "한전KDN"]
 related_cases: ["b51ff40ce45b20a1", "e87b1602adf10c25", "851eadb518befd6e", "c7660ca2c5989910", "72ad0448c2605f8d", "5e2ebfa74faada03", "d5eb6455ba4ce038", "312cc3b23565f061", "549dd42e09dec23e", "df4b3b9a4921964f", "825e3bd48e945316"]
 related_nodes: ["concept:부적절"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 부적절

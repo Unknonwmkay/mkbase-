@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["신고", "한전KPS"]
 related_cases: ["ee350cedb24d61a0", "40564e681aeafa4d", "8451759126ada44b", "4daa84bfbb4dcd63", "5504004fb96e620c", "022227cc979a6eae", "bb1d636cfae0a533", "42efd88b51d39e0b", "63f042fe47003699", "71d174203edbe854", "96dff441404a0ebd", "a9a48ec731a9a947", "4ad36226fd4bfd5a", "e5ad3b165e30ba51", "76e09dcd122145c1", "49fbd7582bac367a", "8b907a7ee2f02fc4", "21198d8049a3ea91", "8c429779a640b802", "15e06309b1650efc"]
 related_nodes: ["concept:신고"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 신고

@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["개발", "한전KDN"]
 related_cases: ["58402c1d764a00b1", "3e058fe6f83b4858", "3e165eaa4f3fdd86", "934a702ced0f2292", "98d3a1b63c186ab9", "2090b33dc9eb0bc2", "cd07d0b79d9032fa", "883ef4a3fea0549f", "5ba6b23278b54f25", "22e52cda5513925f", "e1f7fa9a6e830346", "a1083e74f1ba0a8e", "80dd98c32a9dd0b7", "d9f52f855377516f", "11a6d10e6bbb0d1f", "16292112342f9606", "14fd884f1602f593", "b01b17185a3db343"]
 related_nodes: ["concept:개발"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 개발

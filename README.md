@@ -54,6 +54,8 @@ npm run quality:metadata
 npm run quality:keywords
 npm run check:share
 npm run llm:check
+npm run raw:source-links -- --dry-run
+npm run raw:missing-text -- --dry-run
 ```
 
 ## 상세 설명
@@ -70,7 +72,7 @@ npm run llm:check
 - 내장 Wiki 색인을 활용한 동의어 검색과 관련 사례 랭킹 보강
 - ChatGPT, Claude, Codex, 로컬 LLM으로 원문 기반 심층 분석
 
-`[텍스트 추출 결과 없음]`만 들어 있는 Raw Markdown은 검색 결과에서 제외됩니다. 이런 파일은 원문 검색·분석 품질이 낮으므로, 운영자가 보수 스크립트로 본문을 복구한 뒤 `npm run ingest`를 다시 실행해야 검색 대상에 포함됩니다.
+`[텍스트 추출 결과 없음]`만 들어 있는 Raw Markdown은 검색 결과에서 제외됩니다. 이런 파일은 원문 검색·분석 품질이 낮으므로, 운영자가 보수 스크립트로 본문을 복구하거나 `npm run raw:missing-text`로 정리한 뒤 `npm run ingest`를 다시 실행해야 검색 대상과 실제 Raw 파일 목록이 일치합니다.
 
 운영자의 GitHub 업로드, 공유 전 점검, 증분 크롤링 운영 절차는 이 공유 README에 포함하지 않습니다.
 
@@ -134,6 +136,25 @@ npm run llm:check
 - 매칭 필드
 
 `원출처 링크`는 가능한 경우 공공감사포털의 웹 상세 화면처럼 사람이 브라우저에서 볼 수 있는 주소입니다. `원본 Markdown 폴더`와 `원본 Markdown 파일`은 이 저장소 안의 상대경로입니다.
+
+Raw Markdown에 사람용 원출처 링크를 직접 보강하려면 아래 명령을 사용합니다.
+
+```bash
+npm run raw:source-links -- --dry-run
+npm run raw:source-links
+```
+
+이 명령은 기존 `- 상세 API:` 줄을 지우지 않고, 바로 아래에 `- 원출처 링크:` 줄을 추가하거나 갱신합니다.
+
+텍스트 추출에 실패한 Raw Markdown을 보고서로 남긴 뒤 정리하려면 아래 명령을 사용합니다.
+
+```bash
+npm run raw:missing-text -- --dry-run
+npm run raw:missing-text
+npm run ingest
+```
+
+`--dry-run`은 삭제하지 않고 `20_Meta/MissingTextRawReport.json`과 `20_Meta/MissingTextRawReport.md`에 대상 목록만 남깁니다. 실제 삭제 후에는 `npm run ingest`로 `manifest`, 검색 인덱스, Wiki, Graph를 다시 만들어야 합니다.
 
 ### 4. 검색 방식
 

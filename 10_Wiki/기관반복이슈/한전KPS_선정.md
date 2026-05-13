@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["선정", "한전KPS"]
 related_cases: ["21a86b3b40cee9cf", "e3a2799abf7b0048", "36ed5c2d345524e0", "946018540a2d5d56"]
 related_nodes: ["concept:선정"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 선정

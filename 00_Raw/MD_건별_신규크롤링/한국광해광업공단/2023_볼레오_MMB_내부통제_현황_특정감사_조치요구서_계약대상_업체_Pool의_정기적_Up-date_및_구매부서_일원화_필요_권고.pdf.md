@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2023-10-26
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/lm0j1111-0308-p9tc-4110-zcx020277luv
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=lm0j1111-0308-p9tc-4110-zcx020277luv
 ## 연결된 지적사항
 
 ### 1. 계약대상 업체 Pool의 정기적 Up-date 및 구매부서 일원화 필요

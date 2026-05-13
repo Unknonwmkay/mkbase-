@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한전KDN", "AI 시스템"]
 related_cases: ["9624b4dc3aa2d527", "f25bf10d32a186b0", "092bd629585694bb", "4f151d0b21720ec8"]
 related_nodes: ["concept:AI_시스템"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN AI 시스템

@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2024-10-30
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11ef604c-52ab-3e6e-8373-fbaa4ec78442
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11ef604c-52ab-3e6e-8373-fbaa4ec78442
 ## 연결된 지적사항
 
 ### 1. 입찰참가자격 부적격 업체 선정 및 계약 이행관리 부적정

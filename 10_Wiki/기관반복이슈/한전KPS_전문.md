@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["전문", "한전KPS"]
 related_cases: ["0a9447b8ee773212", "efb8acb2dad4e051", "38d69df7f886423d", "1c721d2625664424", "3a58fea5b75494a1", "899b761cc0810ba5", "5722089bc5b84733", "f612d290610e59c9", "946018540a2d5d56", "262607c9ff1de266", "fda5be6efaaa71e4"]
 related_nodes: ["concept:전문"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 전문

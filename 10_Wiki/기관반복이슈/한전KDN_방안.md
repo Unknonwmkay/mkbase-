@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["방안", "한전KDN"]
 related_cases: ["426abf73c6e3f05f", "fd43359233ee8b0f", "1b76410db2f0cebc", "517a9e88fd34f8b8", "6a1413bfa90ff83b", "5eef1d460522be10", "8008be42537fc278", "b1043c6a7eef40ca", "daf754f5c8dc2227", "e9b6bb3b87cd6726", "7465681e24d5f00f"]
 related_nodes: ["concept:방안"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 방안

@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["강화를", "한전KPS"]
 related_cases: ["807346b5559b4f41", "21a86b3b40cee9cf", "cc97e989f51e3efa", "bf6930dadbc2ded3"]
 related_nodes: ["concept:강화를"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KPS 강화를

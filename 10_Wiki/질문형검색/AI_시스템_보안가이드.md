@@ -4,7 +4,7 @@ aliases: ["AI 보안"]
 search_terms: ["보안가이드", "인공지능", "정보보안", "AI"]
 related_cases: ["3d6d4356d0b38e76", "34aca29bd5cdf92e", "572ea74ea45b6673", "d9aaf67b4f88fbfa", "4a28a17f19d67bdc", "4dde4e20687a351a", "0b3bffea670bedf6", "b4d29e3df32f8e9b"]
 related_nodes: ["concept:정보보안", "concept:AI_시스템", "concept:지원", "concept:서비스", "concept:정보시스템", "concept:구축", "concept:체계", "concept:활용", "concept:마련", "concept:실시", "concept:임시첨부", "concept:사업", "concept:추진", "concept:추진실태", "concept:공감", "concept:수자원", "concept:조치요구", "concept:조치", "concept:요구서", "concept:모범"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # AI 시스템 보안가이드

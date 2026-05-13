@@ -34,6 +34,7 @@ record_count: 1
 - 등록일: 2024-12-17
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11ef8d12-6c0a-0bf2-b524-cfd745698b72
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11ef8d12-6c0a-0bf2-b524-cfd745698b72
 ## 연결된 지적사항
 
 ### 1. 안전 Patrol 운영 부적정 및 산업안전보건관리비 사용기준 미준수

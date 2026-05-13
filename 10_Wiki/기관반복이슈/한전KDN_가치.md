@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["가치", "한전KDN"]
 related_cases: ["793ebb47bb01b053", "18005f9e140179c7", "9ae4ad71c9149bed"]
 related_nodes: ["concept:가치"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 가치

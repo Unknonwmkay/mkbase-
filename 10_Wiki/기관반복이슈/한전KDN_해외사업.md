@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한전KDN", "해외사업"]
 related_cases: ["67b1b83072dc6ed6", "8933573ead09a85b", "f926912b4a0d0172", "6c9691cba7faaf22", "8aee554a628442e3", "bf4d54e1afac067c", "0bc8cf8f7e793f37"]
 related_nodes: ["concept:해외사업"]
-updated_at: 2026-05-12
+updated_at: 2026-05-13
 ---
 
 # 한전KDN 해외사업

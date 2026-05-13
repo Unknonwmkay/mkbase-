@@ -32,6 +32,7 @@ record_count: 1
 - 등록일: 2025-04-18
 - 상세 API: https://pap.go.kr/api/fdadPlanRslt/11ee940c-8642-ffaa-ba5f-1b0d0457da09
 
+- 원출처 링크: https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11ee940c-8642-ffaa-ba5f-1b0d0457da09
 ## 연결된 지적사항
 
 ### 1. 자금세탁방지 교육 제도 개선 및 전문성 강화
