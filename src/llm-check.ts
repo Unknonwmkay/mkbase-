@@ -37,7 +37,7 @@ export async function checkLlmReadiness(): Promise<LlmCheckResult> {
     if (!await pathExists(filePath)) {
       issues.push({
         filePath,
-        reason: "ChatGPT/Claude 연결 검색에 필요한 경로가 없습니다",
+        reason: "ChatGPT 연결 검색에 필요한 경로가 없습니다",
       });
     }
   }
@@ -46,7 +46,7 @@ export async function checkLlmReadiness(): Promise<LlmCheckResult> {
   for (const filePath of trackedPrivatePaths) {
     issues.push({
       filePath,
-      reason: "LLM 연결 공유 대상에서 제외해야 하는 개인/운영자 경로가 Git 추적 대상입니다",
+      reason: "ChatGPT 연결 공유 대상에서 제외해야 하는 개인/운영자 경로가 Git 추적 대상입니다",
     });
   }
 
@@ -60,7 +60,7 @@ export async function checkLlmReadiness(): Promise<LlmCheckResult> {
 export function formatLlmCheckResult(result: LlmCheckResult): string {
   if (result.issues.length === 0) {
     return [
-      "LLM 연결 점검 통과",
+      "ChatGPT 연결 점검 통과",
       `- 점검 시각: ${result.checkedAt}`,
       `- 필수 경로: ${result.requiredPathCount}개`,
       "- 발견 이슈: 0개",
@@ -68,7 +68,7 @@ export function formatLlmCheckResult(result: LlmCheckResult): string {
   }
 
   const lines = [
-    "LLM 연결 점검 실패",
+    "ChatGPT 연결 점검 실패",
     `- 점검 시각: ${result.checkedAt}`,
     `- 필수 경로: ${result.requiredPathCount}개`,
     `- 발견 이슈: ${result.issues.length}개`,
