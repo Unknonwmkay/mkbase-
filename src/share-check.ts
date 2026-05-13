@@ -21,6 +21,7 @@ const TEXT_EXTENSIONS = new Set([
 const PERSONAL_PATHS = ["10_Wiki/검색기록", "10_Wiki/주제", "20_Meta/CaptureLog.json"] as const;
 const PRIVATE_VOLUME_PATTERN = "/Volumes" + "/P31";
 const PERSONAL_GITHUB_PATTERN = "github.com/" + "yourmymu";
+const ALLOWED_SHARED_REPO_URL = "https://github.com/" + "yourmymu/audit-case-knowledge-base/blob/main/";
 
 const SHARED_AUTOMATION_PATTERNS = [
   "AUDIT_KB" + "_GITHUB_REMOTE",
@@ -55,7 +56,7 @@ export async function checkShareReadiness(): Promise<ShareCheckResult> {
 
     const content = await readFile(file, "utf8");
     issues.push(...findPatternIssues(file, content, PRIVATE_VOLUME_PATTERN, "공유 금지 로컬 절대경로"));
-    issues.push(...findPatternIssues(file, content, PERSONAL_GITHUB_PATTERN, "개인 GitHub 주소"));
+    issues.push(...findPersonalGithubIssues(file, content));
 
     if (!file.startsWith("00_Raw/")) {
       for (const pattern of SHARED_AUTOMATION_PATTERNS) {
@@ -148,6 +149,22 @@ function findPatternIssues(filePath: string, content: string, pattern: string, r
       issues.push({
         filePath,
         reason,
+        line: index + 1,
+      });
+    }
+  }
+  return issues;
+}
+
+function findPersonalGithubIssues(filePath: string, content: string): ShareCheckIssue[] {
+  const issues: ShareCheckIssue[] = [];
+  const lines = content.split("\n");
+  for (const [index, line] of lines.entries()) {
+    const lineForCheck = filePath === "README.md" ? line.replaceAll(ALLOWED_SHARED_REPO_URL, "") : line;
+    if (lineForCheck.includes(PERSONAL_GITHUB_PATTERN)) {
+      issues.push({
+        filePath,
+        reason: "개인 GitHub 주소",
         line: index + 1,
       });
     }
