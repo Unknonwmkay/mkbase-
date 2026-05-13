@@ -130,7 +130,7 @@ ChatGPT에서 GitHub 저장소를 연결한 뒤 아래 템플릿을 사용하면
 요구사항:
 - 관련 사례 5~10건을 표로 정리
 - 각 사례마다 기관, 연도, 처분, 지적사항, 핵심 키워드, 클릭 가능한 깃허브 MD 링크 포함
-- 깃허브 MD 링크는 `[원본 MD](https://github.com/yourmymu/audit-case-knowledge-base/blob/main/...)` 형식으로 출력
+- 깃허브 MD 링크는 Markdown 링크 문법으로 감싸지 말고, `깃허브 MD 링크: https://github.com/yourmymu/audit-case-knowledge-base/blob/main/...`처럼 URL citation 방식으로 실제 URL을 그대로 노출해 직접 클릭 가능하게 출력
 - 관련 Wiki 문서가 있으면 함께 표시
 - 저장소에서 확인되지 않는 사례는 만들지 말 것
 - 결과가 부족하면 추가 검색어를 제안
