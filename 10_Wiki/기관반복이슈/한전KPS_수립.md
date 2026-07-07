@@ -2,7 +2,7 @@
 type: institution_issue
 aliases: []
 search_terms: ["수립", "한전KPS"]
-related_cases: ["13bc15d5d34ea608", "81734604f28d025d", "c594c2374056b3da", "c28cd923fd64b4c0", "0d974af6e6a67aed", "f8472f6b6d32d0fd", "4c4dccec22f60eb2", "0e39b38c6fb50f7a", "fcfdd19dbb82a858", "1e609694ddc35283", "f578e72b8eb727b2"]
+related_cases: ["13bc15d5d34ea608", "81734604f28d025d", "c594c2374056b3da", "c28cd923fd64b4c0", "0d974af6e6a67aed", "f8472f6b6d32d0fd", "4c4dccec22f60eb2", "0e39b38c6fb50f7a", "fcfdd19dbb82a858", "1e609694ddc35283", "c2f8455a8153250d", "f578e72b8eb727b2"]
 related_nodes: ["concept:수립"]
 updated_at: 2026-07-07
 ---
@@ -11,7 +11,7 @@ updated_at: 2026-07-07
 
 ## 결론
 
-한전KPS 수립 관련 감사사례 11건을 연결한 검색 강화용 Wiki 문서입니다.
+한전KPS 수립 관련 감사사례 12건을 연결한 검색 강화용 Wiki 문서입니다.
 
 ## 대표 검색어
 

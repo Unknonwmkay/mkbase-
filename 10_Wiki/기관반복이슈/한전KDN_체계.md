@@ -2,7 +2,7 @@
 type: institution_issue
 aliases: []
 search_terms: ["체계", "한전KDN"]
-related_cases: ["882ff017eff1b090", "1285a09ec772ff3b", "077d3f5f77a7da9d", "0164edbaaa22a55b", "909edad183895794", "e1436e3022b388ea", "776c30d67cdddf4d", "6eb49d6217ed0bbb", "9a9d4e8012409050", "fc01f367d379bb01", "a13006e26cbab365", "c375562e57906f26", "6f026d4ca6e0d675", "f8c9d55c9661e2f2", "20b809a2d0264a18", "3d1ed5b6d397673e", "f926912b4a0d0172"]
+related_cases: ["882ff017eff1b090", "1285a09ec772ff3b", "077d3f5f77a7da9d", "0164edbaaa22a55b", "909edad183895794", "e1436e3022b388ea", "776c30d67cdddf4d", "6eb49d6217ed0bbb", "9a9d4e8012409050", "fc01f367d379bb01", "a13006e26cbab365", "c375562e57906f26", "6f026d4ca6e0d675", "f8c9d55c9661e2f2", "20b809a2d0264a18", "3d1ed5b6d397673e", "f926912b4a0d0172", "3db739d0a9a4a546", "337e9cddb4f8f36f"]
 related_nodes: ["concept:체계"]
 updated_at: 2026-07-07
 ---
@@ -11,7 +11,7 @@ updated_at: 2026-07-07
 
 ## 결론
 
-한전KDN 체계 관련 감사사례 17건을 연결한 검색 강화용 Wiki 문서입니다.
+한전KDN 체계 관련 감사사례 19건을 연결한 검색 강화용 Wiki 문서입니다.
 
 ## 대표 검색어
 

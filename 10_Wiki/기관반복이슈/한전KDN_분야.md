@@ -2,7 +2,7 @@
 type: institution_issue
 aliases: []
 search_terms: ["분야", "한전KDN"]
-related_cases: ["ddc4827e13f7ccd4", "fd43359233ee8b0f", "e260e698309d0d0b", "f685861fe1e6e778", "e967654f55a951fd", "32743abcda5e117e", "d9f52f855377516f", "b56f113c5d066d26", "7465681e24d5f00f", "d748ac93073a9b85", "19dd4a94b25d0f77"]
+related_cases: ["ddc4827e13f7ccd4", "fd43359233ee8b0f", "e260e698309d0d0b", "f685861fe1e6e778", "e967654f55a951fd", "32743abcda5e117e", "d9f52f855377516f", "b56f113c5d066d26", "7465681e24d5f00f", "d748ac93073a9b85", "19dd4a94b25d0f77", "f9be1205362b323d"]
 related_nodes: ["concept:분야"]
 updated_at: 2026-07-07
 ---
@@ -11,7 +11,7 @@ updated_at: 2026-07-07
 
 ## 결론
 
-한전KDN 분야 관련 감사사례 11건을 연결한 검색 강화용 Wiki 문서입니다.
+한전KDN 분야 관련 감사사례 12건을 연결한 검색 강화용 Wiki 문서입니다.
 
 ## 대표 검색어
 

@@ -2,7 +2,7 @@
 type: institution_issue
 aliases: []
 search_terms: ["기여", "한전KPS"]
-related_cases: ["48bf27a12955fc7a", "e179cc6c08aab2cd", "d375c9891435760a", "dbdb91a46786ccba", "949e7afa8b979bbd", "fccc315688fc236a", "567e5ada1c210db4", "333944ba99285b0c", "69f211e870098a7d"]
+related_cases: ["48bf27a12955fc7a", "e179cc6c08aab2cd", "d375c9891435760a", "dbdb91a46786ccba", "949e7afa8b979bbd", "fccc315688fc236a", "567e5ada1c210db4", "333944ba99285b0c", "69f211e870098a7d", "a59d1050aebc12d4", "b8d27419cdd4883b", "955383669ff0c41f"]
 related_nodes: ["concept:기여"]
 updated_at: 2026-07-07
 ---
@@ -11,7 +11,7 @@ updated_at: 2026-07-07
 
 ## 결론
 
-한전KPS 기여 관련 감사사례 9건을 연결한 검색 강화용 Wiki 문서입니다.
+한전KPS 기여 관련 감사사례 12건을 연결한 검색 강화용 Wiki 문서입니다.
 
 ## 대표 검색어
 
@@ -34,6 +34,7 @@ updated_at: 2026-07-07
 - 2025 | 한전KPS | 모범사례 | 산청양수 산불대응으로 전력 계통 안정화 기여 | https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11f0d193-ec17-ddb2-9773-a5d5e953001b | `00_Raw/MD_건별_신규크롤링/한전KPS/2025_한전KPS_종합감사(산청양수사업소)_(모범002)산청양수_산불대응으로_전력_계통_안정화_기여.pdf.md`
 - 2025 | 한전KPS | 모범사례 | 직원 참여형 갑질 예방 프로그램 운영으로 갑질 방지 기여 | https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11f00557-8634-182d-a57c-39f6c4091311 | `00_Raw/MD_건별_신규크롤링/한전KPS/2025_한전KPS_종합감사(원자력정비기술센터)_모범_004_직원_참여형_갑질_예방_프로그램_운영으로_갑질_방지_기여.pdf.md`
 - 2025 | 한전KPS | 모범사례 | 천연기념물 황새 보호 및 추적관리 기여 | https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11f035ff-f87c-8d21-a50d-db07a89bedc5 | `00_Raw/MD_건별_신규크롤링/한전KPS/2025_한전KPS_종합감사(충남전북전력)_(모범006)천연기념물_황새_보호_및_추적관리_기여.pdf.md`
+- 2026 | 한전KPS | - | Gas TBN 화재 위험 사태 예방 및 기여 | https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11f11917-f82a-2654-b8b6-97421db89fa7 | `00_Raw/MD_건별_신규크롤링/한전KPS/2026_한전KPS_종합감사(김포사업소)_모범사례-005-Gas_TBN_화재_위험_사태_예방_및_기여_블라인드.pdf.md`
 
 ## 관련 근거
 
@@ -54,3 +55,4 @@ updated_at: 2026-07-07
 - 한전KPS 2025: 산청양수 산불대응으로 전력 계통 안정화 기여 (`00_Raw/MD_건별_신규크롤링/한전KPS/2025_한전KPS_종합감사(산청양수사업소)_(모범002)산청양수_산불대응으로_전력_계통_안정화_기여.pdf.md`)
 - 한전KPS 2025: 직원 참여형 갑질 예방 프로그램 운영으로 갑질 방지 기여 (`00_Raw/MD_건별_신규크롤링/한전KPS/2025_한전KPS_종합감사(원자력정비기술센터)_모범_004_직원_참여형_갑질_예방_프로그램_운영으로_갑질_방지_기여.pdf.md`)
 - 한전KPS 2025: 천연기념물 황새 보호 및 추적관리 기여 (`00_Raw/MD_건별_신규크롤링/한전KPS/2025_한전KPS_종합감사(충남전북전력)_(모범006)천연기념물_황새_보호_및_추적관리_기여.pdf.md`)
+- 한전KPS 2026: Gas TBN 화재 위험 사태 예방 및 기여 (`00_Raw/MD_건별_신규크롤링/한전KPS/2026_한전KPS_종합감사(김포사업소)_모범사례-005-Gas_TBN_화재_위험_사태_예방_및_기여_블라인드.pdf.md`)

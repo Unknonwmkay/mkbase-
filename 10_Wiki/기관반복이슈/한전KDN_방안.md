@@ -2,7 +2,7 @@
 type: institution_issue
 aliases: []
 search_terms: ["방안", "한전KDN"]
-related_cases: ["426abf73c6e3f05f", "fd43359233ee8b0f", "1b76410db2f0cebc", "517a9e88fd34f8b8", "6a1413bfa90ff83b", "5eef1d460522be10", "8008be42537fc278", "b1043c6a7eef40ca", "daf754f5c8dc2227", "e9b6bb3b87cd6726", "7465681e24d5f00f"]
+related_cases: ["426abf73c6e3f05f", "fd43359233ee8b0f", "1b76410db2f0cebc", "517a9e88fd34f8b8", "6a1413bfa90ff83b", "5eef1d460522be10", "8008be42537fc278", "b1043c6a7eef40ca", "daf754f5c8dc2227", "e9b6bb3b87cd6726", "7465681e24d5f00f", "ef4c22cea3159e32"]
 related_nodes: ["concept:방안"]
 updated_at: 2026-07-07
 ---
@@ -11,7 +11,7 @@ updated_at: 2026-07-07
 
 ## 결론
 
-한전KDN 방안 관련 감사사례 11건을 연결한 검색 강화용 Wiki 문서입니다.
+한전KDN 방안 관련 감사사례 12건을 연결한 검색 강화용 Wiki 문서입니다.
 
 ## 대표 검색어
 

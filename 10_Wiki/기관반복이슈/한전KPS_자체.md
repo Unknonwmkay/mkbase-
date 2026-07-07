@@ -2,7 +2,7 @@
 type: institution_issue
 aliases: []
 search_terms: ["자체", "한전KPS"]
-related_cases: ["ed78413042a4f8d8", "bfe3981a3aff5202", "42efd88b51d39e0b", "c2b39e29d82f10dc", "162874faf626b68a", "2c836055954383d2", "0d974af6e6a67aed", "1acb6b63a6388343", "9a5fdf68a44002aa", "525becdc7b0e3d7b", "0471d419eb8b6326", "5c92c31e69ebac9e"]
+related_cases: ["ed78413042a4f8d8", "bfe3981a3aff5202", "42efd88b51d39e0b", "c2b39e29d82f10dc", "162874faf626b68a", "2c836055954383d2", "0d974af6e6a67aed", "1acb6b63a6388343", "9a5fdf68a44002aa", "525becdc7b0e3d7b", "0471d419eb8b6326", "c2f8455a8153250d", "5c92c31e69ebac9e"]
 related_nodes: ["concept:자체"]
 updated_at: 2026-07-07
 ---
@@ -11,7 +11,7 @@ updated_at: 2026-07-07
 
 ## 결론
 
-한전KPS 자체 관련 감사사례 12건을 연결한 검색 강화용 Wiki 문서입니다.
+한전KPS 자체 관련 감사사례 13건을 연결한 검색 강화용 Wiki 문서입니다.
 
 ## 대표 검색어
 
