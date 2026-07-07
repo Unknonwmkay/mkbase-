@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["내부통제", "한전KPS"]
 related_cases: ["c804c756248273b3", "94c0a661b78b21d2", "29406bc015d60c0d", "af2abc5095953a5e", "41aa79ec6fb1102b", "4ea1e0f7fb98306a", "2cd31e2970746dcb", "21a86b3b40cee9cf", "166ef1f9bf90be63", "4e1812b627fc28aa", "12782cf9548c6318", "426fc7c2c2ec57b4", "5ee98af25b32c8c7", "0a99eadc9e158c16", "45aeff40adb64e70", "4ec59d84825831c9", "b2252d1228264f78", "d1fcbe762bc806c5", "1acb6b63a6388343", "ed10e58d2d683c6e"]
 related_nodes: ["concept:내부통제"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 내부통제

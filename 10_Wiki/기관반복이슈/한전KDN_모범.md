@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["모범", "한전KDN"]
 related_cases: ["dfb9446c8cc7274e", "348ecbc8f8bd6ba3", "5f3f75def53b3ca4", "433ccca4d84e26aa", "009e9156cc56c8e4", "dddbbd0976f0c4cf", "3bf9a82481dc93f2", "c0e4e3376c569ecc", "f9c096164e4f0750", "6d075cb55666afaa", "882ff017eff1b090", "d45868149a23dd86", "9baa21aa8c4d67cd", "bf7577322fc41140", "ff1ed10d8a3ead9b", "1285a09ec772ff3b", "b4c0e58bfaab3093", "793ebb47bb01b053", "724f678d2ceb9617", "1e87ba9adc228649"]
 related_nodes: ["concept:모범"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 모범

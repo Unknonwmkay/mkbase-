@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["운영관리", "한전KDN"]
 related_cases: ["5248187d3463749c", "8816e2a014c2b186", "af205c2f400141a0", "c02ca3305236381a", "45b2adec75161e75", "cd07d0b79d9032fa", "8331be6f10f385be", "9ac8ca7ea10679f8", "6ceba250d3530227"]
 related_nodes: ["concept:운영관리"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 운영관리

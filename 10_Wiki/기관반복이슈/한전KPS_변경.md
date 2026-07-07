@@ -2,16 +2,16 @@
 type: institution_issue
 aliases: []
 search_terms: ["변경", "한전KPS"]
-related_cases: ["4337bdac8662cfd3", "16fc85299a3433b3", "d44b466097544098", "b6c774046607a49e", "d088b9e249240612", "d6776661ec0d9c86", "213f75363ea36ddc", "09a7788d08392991", "e6ea403f7264f1e2", "b1a75c4ce3255968", "fce5328294d4ba7b", "a772bae150b3bccb"]
+related_cases: ["4337bdac8662cfd3", "16fc85299a3433b3", "d44b466097544098", "b6c774046607a49e", "d088b9e249240612", "d6776661ec0d9c86", "213f75363ea36ddc", "09a7788d08392991", "e6ea403f7264f1e2", "b1a75c4ce3255968", "fce5328294d4ba7b", "a772bae150b3bccb", "9b8d28f0640d5153"]
 related_nodes: ["concept:변경"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 변경
 
 ## 결론
 
-한전KPS 변경 관련 감사사례 12건을 연결한 검색 강화용 Wiki 문서입니다.
+한전KPS 변경 관련 감사사례 13건을 연결한 검색 강화용 Wiki 문서입니다.
 
 ## 대표 검색어
 

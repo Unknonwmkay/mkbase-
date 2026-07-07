@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["코로나19", "한전KDN"]
 related_cases: ["1285a09ec772ff3b", "198436ab29af0b7c", "ef6eb6c8bb033b13", "81cb1a1fa132ddad", "45b270e9d24c17b5", "b58d7e4210807a1f", "6a1a352fe494f35a", "074685a4258edcdb", "6fcc6024e1663400", "a8b06be6a7a4bd99", "f6f2ac89d706d910", "862e782cf93f1bff", "3abed1b34d1c49ee"]
 related_nodes: ["concept:코로나19"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 코로나19

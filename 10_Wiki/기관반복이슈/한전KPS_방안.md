@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["방안", "한전KPS"]
 related_cases: ["bac87b7ed46ef58e", "ce4a275b66962fb4", "08786a7c6c191d60", "b933e6ade1a7c5b8", "83ed3c4aee193496", "21a86b3b40cee9cf", "8e53bf17ed71f697", "be10fce8e9dc0469", "76a2920efa9f4ce1", "1d93733b6a76b939", "bb0b48616adb9cd7", "23fbbc082e332872", "1e609694ddc35283", "f578e72b8eb727b2"]
 related_nodes: ["concept:방안"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 방안

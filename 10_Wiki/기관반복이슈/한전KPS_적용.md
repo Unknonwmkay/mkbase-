@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["적용", "한전KPS"]
 related_cases: ["1ad8d54a35484407", "89fdd634e2a53b5c", "5268e30af945a1ae", "8e63e9bb3928ff91", "1bbc4257fbbf2761", "1f7663b097a87210", "d69defe4b7e322ee", "ca30d7c9836ad938", "10c13ef396ac9f6d", "e1e12a2b5a1112f6", "e9a5d8bfa953c557", "0e39b38c6fb50f7a", "c93bc5a2333fcbcb", "b8d91d986ce43f19", "8c909d947df3112b"]
 related_nodes: ["concept:적용"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 적용

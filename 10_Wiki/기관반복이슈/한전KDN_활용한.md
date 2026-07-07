@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한전KDN", "활용한"]
 related_cases: ["bf7577322fc41140", "e2979bfac304e3cf", "ce32323ad3ddb838", "6cc1df8acdb3f501", "89a4bd491b43ad63", "06be69c7e915e224", "cf8efe7021cf1502", "4aaab61511ec80c3", "0e8ce7fb4cb58378"]
 related_nodes: ["concept:활용한"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 활용한

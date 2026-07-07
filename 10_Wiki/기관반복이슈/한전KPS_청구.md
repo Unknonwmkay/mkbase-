@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["청구", "한전KPS"]
 related_cases: ["52c14bb97ee36548", "aa0ca73ed372bc6b", "30023e05e4135177", "ae11530105a5b9fe", "4bef2779af68edc9"]
 related_nodes: ["concept:청구"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 청구

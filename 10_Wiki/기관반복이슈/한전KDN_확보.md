@@ -4,14 +4,14 @@ aliases: []
 search_terms: ["한전KDN", "확보"]
 related_cases: ["8145bdffdb3f6e01", "d68ea889806757c2", "48c430145ebc2b14", "e53efc043defae38", "9e594424cd944f23", "724f678d2ceb9617", "9b27c663eabb3ddc", "34b6e7597f0896e6", "46d3039798cd7c4f", "1364d54ea8f27f03", "6cc1df8acdb3f501", "f8e6d462d0273512", "f39feff590cdc889", "0dd42d315fbaf11a", "cd2877f386d91d8a", "883ef4a3fea0549f", "f685861fe1e6e778", "49471ca773121206", "c4fcf6588a0c31c8", "c875878f6db3536b"]
 related_nodes: ["concept:확보"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 확보
 
 ## 결론
 
-한전KDN 확보 관련 감사사례 25건을 연결한 검색 강화용 Wiki 문서입니다.
+한전KDN 확보 관련 감사사례 26건을 연결한 검색 강화용 Wiki 문서입니다.
 
 ## 대표 검색어
 

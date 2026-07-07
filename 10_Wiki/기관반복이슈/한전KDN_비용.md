@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["비용", "한전KDN"]
 related_cases: ["9539b3e7173fa98e", "e7bf70cd71872efd", "a230ba7c086cf39f", "129f2795c4ffed57", "dc6fcb8d6c664b67", "ceb34fc0c51da271"]
 related_nodes: ["concept:비용"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 비용

@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["적용", "한전KDN"]
 related_cases: ["9091c358fc1426fb", "d8f8aec0f45e6295", "c09f19f8f26ce3ae", "a1083e74f1ba0a8e", "81fb29a141d5cded", "f53b5210b58cc48d", "a4ba02791a51cb10"]
 related_nodes: ["concept:적용"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 적용

@@ -4,14 +4,14 @@ aliases: []
 search_terms: ["요구서", "한전KPS"]
 related_cases: ["d91b5c74e59d8890", "ac94ecc2eaed3ad4", "3d5107c8526744b3", "323f19d3728b2534", "f9966f19793ed2b9", "a39a0e0772633c30", "d1b0993bb99dcb11", "bac87b7ed46ef58e", "ce4a275b66962fb4", "08786a7c6c191d60", "47a5e87cc0c9e723", "bc4d00bb123e268f", "e0727351fc2f08eb", "09fcff3bd86d0394", "0069a1e04a766dbe", "77ca97b2ccc9fce4", "ee350cedb24d61a0", "40564e681aeafa4d", "79c4962abd57a137", "5892c485a09f4917"]
 related_nodes: ["concept:요구서"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 요구서
 
 ## 결론
 
-한전KPS 요구서 관련 감사사례 75건을 연결한 검색 강화용 Wiki 문서입니다.
+한전KPS 요구서 관련 감사사례 77건을 연결한 검색 강화용 Wiki 문서입니다.
 
 ## 대표 검색어
 

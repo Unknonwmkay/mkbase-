@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한전KDN", "해외"]
 related_cases: ["67b1b83072dc6ed6", "096b74bb16c5d6a1", "5cfc8b71c44436cd", "115b1f5cedcd62a3", "bf11127f533ce230", "891acddb94e4c31d", "79d8a2076770e2a2", "082d1abfcbbd5fa3", "a47f02cfe8188007", "363938956a686144", "2be7929b819c8b24", "c363a2f429e569bb", "fb0d5e8463b78951", "c555978b7e4a1507", "1424cda3c3c52009", "589466bc2b04b55a", "abe3898fa07b6609", "5d556f33cc174d12", "135bf472c3147f71", "6cf950ba1a0d02f0"]
 related_nodes: ["concept:해외"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 해외

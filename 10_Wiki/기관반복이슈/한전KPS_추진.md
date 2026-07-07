@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["추진", "한전KPS"]
 related_cases: ["c1878432a0390f48", "76b61f17d7ddaa21", "3b7cf7719a553b19", "93f6bc4eefe7c7b9", "e1209c1f2f637b6a", "89cccd23efb4fbf4", "575a2da693920e7a", "1e609694ddc35283", "bac6a4c189455e5b"]
 related_nodes: ["concept:추진"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 추진

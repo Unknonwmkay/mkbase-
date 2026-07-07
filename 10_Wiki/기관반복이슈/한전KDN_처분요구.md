@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["처분요구", "한전KDN"]
 related_cases: ["182eace605904dc3", "acc0e1a86c402d9c", "f1d5a657f6ead6a4", "da482ad920f009c4", "b51ff40ce45b20a1", "1885b1195ff1796e", "cdb0de47aeb780ef", "c8b029e886862d61", "58956bcd7d57c95f", "e87b1602adf10c25", "4a7df74001f8df19", "87adf954a6a210dc", "c548af1299144027", "ff5149f572cd52e5", "b6605a8469571df3", "a1160219b3d5626e", "851eadb518befd6e", "360c5a032d80e028", "9091c358fc1426fb", "5d6f3c43f15ae66d"]
 related_nodes: ["concept:처분요구"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 처분요구

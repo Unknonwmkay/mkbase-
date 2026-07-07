@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["기관", "한전KDN"]
 related_cases: ["30fa9e3d20f795c8", "1285a09ec772ff3b", "e1202e2516495cc1", "6c0555fc9490c2cf"]
 related_nodes: ["concept:기관"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 기관

@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["절감", "한전KDN"]
 related_cases: ["793ebb47bb01b053", "a230ba7c086cf39f", "129f2795c4ffed57", "dc6fcb8d6c664b67", "c4fcf6588a0c31c8", "ceb34fc0c51da271"]
 related_nodes: ["concept:절감"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 절감

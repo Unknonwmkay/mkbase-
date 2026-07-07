@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["신뢰도", "한전KPS"]
 related_cases: ["9ee11e8bc4733ab8", "74b5e46b481d1efc", "562cdfccea7a9c1d", "028add81b3eac7a2", "67101e1dd6d87220", "6b7acd9cae2e7a77", "159043cf8e82186f", "7bcaed3208e405c3", "87e4f478639809a2", "8d2dd480b23aac41", "5d5e786dd9e1439a", "e1209c1f2f637b6a", "d88eef4a84a53e8a", "969b028f5b309747", "2bede5c3e7d42ab5", "3770eabc7948ba91", "fafca50a7314d725", "61315f0ad6230178"]
 related_nodes: ["concept:신뢰도"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 신뢰도

@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["인한", "한전KPS"]
 related_cases: ["48bf27a12955fc7a", "c1fab04c9362a9d9", "59fb1c11d26ef061", "bd84c8b0e8c6005d"]
 related_nodes: ["concept:인한"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 인한

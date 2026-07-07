@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한국가스공사", "AI 시스템"]
 related_cases: ["6cc27235edfced9c", "a9be91f0f6dec5f1", "4f065a814918bdf9"]
 related_nodes: ["concept:AI_시스템"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한국가스공사 AI 시스템

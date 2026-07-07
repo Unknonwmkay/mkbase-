@@ -4,14 +4,14 @@ aliases: []
 search_terms: ["전사", "한전KDN"]
 related_cases: ["a7d699d4c0dc4f04", "9091c358fc1426fb", "5d6f3c43f15ae66d", "b69a8ec503b0fc30", "e3e08ada722b08ac", "7ad685346df43408", "c0e4e3376c569ecc", "d88b25bc4cf458d5", "7535b02eac8e4ed2", "2fd7824f724e5f14", "a4d7d20624848f5a", "490d834139c2de52", "9e594424cd944f23", "8f9c7f37df5bdf41", "7a7909c78837857f", "3e165eaa4f3fdd86", "e260e698309d0d0b", "517a9e88fd34f8b8", "af205c2f400141a0", "3466fdc90b87e8de"]
 related_nodes: ["concept:전사"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 전사
 
 ## 결론
 
-한전KDN 전사 관련 감사사례 133건을 연결한 검색 강화용 Wiki 문서입니다.
+한전KDN 전사 관련 감사사례 135건을 연결한 검색 강화용 Wiki 문서입니다.
 
 ## 대표 검색어
 

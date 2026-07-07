@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한국도로공사", "AI 시스템"]
 related_cases: ["6e1b6849ddfcf9c3", "a7bcc2a4c383fcc4", "f7d411ba2f05f5d4", "83731b5d28c3f580", "34aca29bd5cdf92e", "acae7394064f5101", "800f2bcc448b18ea"]
 related_nodes: ["concept:AI_시스템"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한국도로공사 AI 시스템

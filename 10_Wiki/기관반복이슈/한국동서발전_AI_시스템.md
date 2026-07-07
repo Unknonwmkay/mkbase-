@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한국동서발전", "AI 시스템"]
 related_cases: ["6c2b9ee68bc2609f", "8b36922f3d5899dd", "e5eb6b8a8071ce81"]
 related_nodes: ["concept:AI_시스템"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한국동서발전 AI 시스템

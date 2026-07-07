@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["수익", "한전KDN"]
 related_cases: ["98d142e93da08d38", "0dd42d315fbaf11a", "c555978b7e4a1507", "150202be3b985288"]
 related_nodes: ["concept:수익"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 수익

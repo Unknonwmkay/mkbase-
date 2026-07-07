@@ -4,14 +4,14 @@ aliases: []
 search_terms: ["우수", "한전KDN"]
 related_cases: ["009e9156cc56c8e4", "ff1ed10d8a3ead9b", "1285a09ec772ff3b", "b4c0e58bfaab3093", "793ebb47bb01b053", "724f678d2ceb9617", "1e87ba9adc228649", "aad698540031ad89", "6b5b7feb59d3cee4", "95b08a6606d92336", "3807c673636bb8d5", "9b27c663eabb3ddc", "3e058fe6f83b4858", "72be4bf7f8e95dc1", "2b097197847449a4", "99464a10651850e2", "e1202e2516495cc1", "d1eb607db25eb827", "1434985e1612e2f1", "573f43b617430bf4"]
 related_nodes: ["concept:우수"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 우수
 
 ## 결론
 
-한전KDN 우수 관련 감사사례 36건을 연결한 검색 강화용 Wiki 문서입니다.
+한전KDN 우수 관련 감사사례 38건을 연결한 검색 강화용 Wiki 문서입니다.
 
 ## 대표 검색어
 

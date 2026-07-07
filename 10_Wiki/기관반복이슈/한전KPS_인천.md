@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["인천", "한전KPS"]
 related_cases: ["d583f3d7dc8346db", "3c89666dfff5ea57", "03d331e6023bef75", "e9fd3ce9729c026b", "edb252ba458b1f5b", "2b8c3d54fe11bfc6", "6004d2bdaae4fdc7", "fa8fdaacdf9349bb", "367abeaa43647ca5", "b8823a5c0c8cd38e", "276b4b92c8d61529", "d3db4d4a2c215d90", "c8e1c607c45b2adf", "93f6bc4eefe7c7b9", "f3898ae5041d785b", "c28cd923fd64b4c0", "1e131e7bdd44a390", "7529698e571f789d", "f225295221d038aa", "a72e6fd5c1d1aee4"]
 related_nodes: ["concept:인천"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 인천

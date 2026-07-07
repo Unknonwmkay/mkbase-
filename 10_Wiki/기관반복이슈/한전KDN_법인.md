@@ -4,14 +4,14 @@ aliases: []
 search_terms: ["법인", "한전KDN"]
 related_cases: ["6faa74894cdbabca", "70d7ac4b8ba0ed83", "bbdecf153a6d59e1", "a14f5a0ca1620555", "94a3e126d449bf8f", "dff7989fa70ac683", "12a7437f3178f941", "bc30291bbdf89161", "fe48b9eaec409efd", "371f50ba25ea8ef0", "c3e584e2a57633ee", "03b720776ea27452", "fb5ef45df2f06760", "22a443e545cdd14e", "8c3b4bb074bc5604", "4fff2b64920bc156", "9af92a6bd9cb2adc", "97ea98a1c68eed12", "589466bc2b04b55a", "9b815780136a63cd"]
 related_nodes: ["concept:법인"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 법인
 
 ## 결론
 
-한전KDN 법인 관련 감사사례 22건을 연결한 검색 강화용 Wiki 문서입니다.
+한전KDN 법인 관련 감사사례 23건을 연결한 검색 강화용 Wiki 문서입니다.
 
 ## 대표 검색어
 

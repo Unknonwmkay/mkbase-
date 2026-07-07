@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한국수력원자력", "AI 시스템"]
 related_cases: ["122de875439511f2", "23c1895322945279", "991e21e662746667", "572ea74ea45b6673", "45a608175087a05e", "7aeb4b48412d1443", "1fe8960618aefe50", "d9aaf67b4f88fbfa", "922ba2b157476311", "661c040c9ca1db2c"]
 related_nodes: ["concept:AI_시스템"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한국수력원자력 AI 시스템

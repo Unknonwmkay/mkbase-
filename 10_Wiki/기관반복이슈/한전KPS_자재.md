@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["자재", "한전KPS"]
 related_cases: ["e057111fe6949699", "e2c5263433b04ab8", "350e1c6d8444011d", "88b5532ce5b6aa50", "a3e8f0cba2b5a088", "5268e30af945a1ae", "0745090950a64765", "a9456164113ced85", "022227cc979a6eae", "32e6b35e003e1d32", "3fe271caaa758587", "e383ac8f2467ac7d", "328624fadd697c39", "f8b2e55def885d75", "54125d1c20fe91c0", "ebdfc80bc7ed8e00", "922324c4cf8ce769", "09a7788d08392991", "52c14bb97ee36548", "8fdb25d007864f4b"]
 related_nodes: ["concept:자재"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 자재

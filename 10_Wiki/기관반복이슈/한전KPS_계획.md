@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["계획", "한전KPS"]
 related_cases: ["9ee11e8bc4733ab8", "c1878432a0390f48", "7d53cdbd41124405", "5f34f4c19aa777b0", "8426a70a76c794c3", "dacc66416846ed60", "47a5e87cc0c9e723", "090767f490660da8", "213f75363ea36ddc", "c28cd923fd64b4c0", "8c0efb35ec3584ca", "4c4dccec22f60eb2"]
 related_nodes: ["concept:계획"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 계획

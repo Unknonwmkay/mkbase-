@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["대응", "한전KDN"]
 related_cases: ["a7d699d4c0dc4f04", "3bf9a82481dc93f2", "9baa21aa8c4d67cd", "1285a09ec772ff3b", "55d61d18f87eaeb3", "98d3a1b63c186ab9", "97d4ae18ca75aadf", "0dd42d315fbaf11a", "c875878f6db3536b", "1424cda3c3c52009", "8a8e0eba1a7b3a35", "f8c9d55c9661e2f2", "20b809a2d0264a18", "e89471f6fa1b6928", "915b397403df0e3d", "bbd006cd6486bbe0", "552e3670487d7df8", "0173b5556bdb3118"]
 related_nodes: ["concept:대응"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 대응

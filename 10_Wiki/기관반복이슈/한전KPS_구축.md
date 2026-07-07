@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["구축", "한전KPS"]
 related_cases: ["0a9447b8ee773212", "9c4eaf422e6b1da8", "fce0be0a0c151a9f", "807346b5559b4f41", "ad48b72ff1bcee5d", "39277ce494c5784d", "522b038c69151015", "dbdb91a46786ccba", "367abeaa43647ca5", "ed10e58d2d683c6e", "6f7a56bd97776914", "54e9a4cdc3e12ee6"]
 related_nodes: ["concept:구축"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 구축

@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["구축", "한전KDN"]
 related_cases: ["433ccca4d84e26aa", "dddbbd0976f0c4cf", "bf7577322fc41140", "1285a09ec772ff3b", "5e6e56001edd115f", "a4fbc19e385fc46c", "63a8ee9b5559f389", "7f52ec607b42b0f6", "2a8cf11f9c4b31c2", "fa19aea3723f0968", "2eae0829bdc48b7a", "75533abcc0803f9f", "89a4bd491b43ad63", "80dd98c32a9dd0b7", "c852a832c2a383ac", "678b2fa4966bf4e1", "5b0b51bc8c6f52d4", "06be69c7e915e224", "d532b6b96ad5ccf2", "11a6d10e6bbb0d1f"]
 related_nodes: ["concept:구축"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 구축

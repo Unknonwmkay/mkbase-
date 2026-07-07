@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["마련", "한전KPS"]
 related_cases: ["bac87b7ed46ef58e", "ce4a275b66962fb4", "08786a7c6c191d60", "b933e6ade1a7c5b8", "4ea1e0f7fb98306a", "83ed3c4aee193496", "21a86b3b40cee9cf", "8e53bf17ed71f697", "be10fce8e9dc0469", "76a2920efa9f4ce1", "68608fd88e6483af", "1d93733b6a76b939", "ab50bc46933167d2"]
 related_nodes: ["concept:마련"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 마련

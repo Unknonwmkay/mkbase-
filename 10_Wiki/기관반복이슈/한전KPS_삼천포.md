@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["삼천포", "한전KPS"]
 related_cases: ["a61c9639c78095b3", "7b9b89abf1c06dc1", "328624fadd697c39", "16d5cd91c17417a7", "8e63e9bb3928ff91", "772b8dd476b939fa", "838ceba0ca50e5d0", "ef52e11701a1a693", "63f042fe47003699", "dfed73bcffdb6869", "0461c3ddbcde47ba", "cfeeb39f6d1c64ea", "78d4957b6f776dff", "12782cf9548c6318", "a3c61c358750fdf5", "669eb257925d97ad", "ed828e3a73fc13cf", "38d70636bcc99f2a", "fbf0ed67cf79d4c5", "751829f1f6312362"]
 related_nodes: ["concept:삼천포"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 삼천포

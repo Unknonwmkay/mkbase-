@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["선제적", "한전KPS"]
 related_cases: ["44a22d3b4b9e5679", "bcdad1f1a77f9e80", "03f2a68be3fe6f4a", "5b0df222f63a5975", "021ec19f0d64333c", "fce0be0a0c151a9f", "7d50a9e6ace58b35", "3efec43d59a53e78", "3a58fea5b75494a1", "7bb7928affb5c387", "3c5499c2d4acfaf5", "aa03b65a44414f38", "72f466852751b799", "fbd6029b33b40ad1", "5e90205c98afc666", "083fbd83af598e88", "ca4f0ae10d8e017c", "fad6f3ecff6ab517", "fbf14f94048d7356", "44abbd846ec2f477"]
 related_nodes: ["concept:선제적"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 선제적

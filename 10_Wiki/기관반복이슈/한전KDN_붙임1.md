@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["붙임1", "한전KDN"]
 related_cases: ["2aa4b099b1cd0dfd", "039eb85e916ad88e", "9904e05a6d310f08", "a8b04866a99cd0cb", "372c6c1043be3d94", "9b37305b8f415f06", "4db1deb7288393b0"]
 related_nodes: ["concept:붙임1"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 붙임1

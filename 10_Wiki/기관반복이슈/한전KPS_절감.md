@@ -2,16 +2,16 @@
 type: institution_issue
 aliases: []
 search_terms: ["절감", "한전KPS"]
-related_cases: ["67562089d5947b6f", "f8c4b32848eb2216", "438ee2bbfccc6bcf", "3efec43d59a53e78", "4289a863f9c16bb5", "8f9fef5bb8084297", "f84c4bd32bc6604e", "0c046c4d3a87ccbe", "89cccd23efb4fbf4", "11218d27dd5b4be5"]
+related_cases: ["67562089d5947b6f", "f8c4b32848eb2216", "438ee2bbfccc6bcf", "3efec43d59a53e78", "4289a863f9c16bb5", "8f9fef5bb8084297", "f84c4bd32bc6604e", "0c046c4d3a87ccbe", "89cccd23efb4fbf4", "11218d27dd5b4be5", "cb741c54a2aad4f6"]
 related_nodes: ["concept:절감"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 절감
 
 ## 결론
 
-한전KPS 절감 관련 감사사례 10건을 연결한 검색 강화용 Wiki 문서입니다.
+한전KPS 절감 관련 감사사례 11건을 연결한 검색 강화용 Wiki 문서입니다.
 
 ## 대표 검색어
 

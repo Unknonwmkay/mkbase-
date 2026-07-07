@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한국지역난방공사", "ESG"]
 related_cases: ["6fef13af72b655ad", "7c26160812559e66", "ffaf72fe7360226f", "f5b52097cc238f5f", "41fa896397f981fd", "2898f74f954da5ec", "cefc2c45a004dc61", "47adcbd3b74dbe1a", "207b3e9abaa63d0d", "15b059a42d0103d0", "96f7bcdf77ae0e72", "e78174c741b6cff0", "59449076300663a8", "536d91375d42d799", "670759771ea88c79", "964e3ba4a29682e8", "8a8f606166cfb9d8", "876494d79dbcc210", "d0ded8359e73085b", "2930c0b480e103d5"]
 related_nodes: ["concept:ESG"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한국지역난방공사 ESG

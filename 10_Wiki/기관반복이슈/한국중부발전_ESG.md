@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한국중부발전", "ESG"]
 related_cases: ["f00d28afb7e7cf5b", "8dba01085431c3d8", "94a44348600fea46", "52a06a5cee861964", "c453a88d473f6a8c", "322839c5a48335c0"]
 related_nodes: ["concept:ESG"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한국중부발전 ESG

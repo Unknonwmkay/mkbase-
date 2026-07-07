@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["고객", "한전KPS"]
 related_cases: ["9ee11e8bc4733ab8", "48bf27a12955fc7a", "85ae544787ea3d5b", "38d69df7f886423d", "cc97e989f51e3efa", "7d50a9e6ace58b35", "b3c3a6f61a5377f6", "3efec43d59a53e78", "949e7afa8b979bbd", "fccc315688fc236a", "47e5e9bd816b14ba", "c095900ac79f8208", "30023e05e4135177", "61315f0ad6230178", "b66467d517655831", "8d4e5dd8f92f10b2"]
 related_nodes: ["concept:고객"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 고객

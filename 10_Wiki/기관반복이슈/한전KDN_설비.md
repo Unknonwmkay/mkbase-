@@ -2,16 +2,16 @@
 type: institution_issue
 aliases: []
 search_terms: ["설비", "한전KDN"]
-related_cases: ["1227cf4be3139771", "3b157c126a70f6ce", "d45868149a23dd86", "a29d579bb0736c9e", "46ebf2ea25447f20", "03f9e4e7e881ff8c", "a4fbc19e385fc46c", "4026264ae250253b", "dc6fcb8d6c664b67", "a4ba02791a51cb10", "ab704da51e805939", "cf8efe7021cf1502", "2807ece31f823425", "0b6504432672a54a", "6aa1e7a7151a015a", "affa9000084f3e6f"]
+related_cases: ["1227cf4be3139771", "3b157c126a70f6ce", "d45868149a23dd86", "a29d579bb0736c9e", "46ebf2ea25447f20", "03f9e4e7e881ff8c", "a4fbc19e385fc46c", "4026264ae250253b", "dc6fcb8d6c664b67", "a4ba02791a51cb10", "ab704da51e805939", "cf8efe7021cf1502", "2807ece31f823425", "0b6504432672a54a", "6aa1e7a7151a015a", "affa9000084f3e6f", "09872b228c1592c7"]
 related_nodes: ["concept:설비"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 설비
 
 ## 결론
 
-한전KDN 설비 관련 감사사례 16건을 연결한 검색 강화용 Wiki 문서입니다.
+한전KDN 설비 관련 감사사례 17건을 연결한 검색 강화용 Wiki 문서입니다.
 
 ## 대표 검색어
 

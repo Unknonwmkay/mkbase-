@@ -4,14 +4,14 @@ aliases: []
 search_terms: ["안전관리", "한전KDN"]
 related_cases: ["3bf9a82481dc93f2", "ef6eb6c8bb033b13", "fd43359233ee8b0f", "62acc28c65df1544", "b4c0e58bfaab3093", "aad698540031ad89", "f7e45349be79964f", "d1eb607db25eb827", "49b43956a2fb369f", "c0227956e583201c", "ccf06b1eb1f57588", "2e606040902e2b06", "0ca80874bca5677b", "f82b254ba6bc3d45", "ad4fe2d2cc189c42", "7e1bfb0c7d5df175", "ba8b505226e8d052", "bfe56ed5c72e2627", "48fd211fcdb34508", "cf692f66fd3bac38"]
 related_nodes: ["concept:안전관리"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 안전관리
 
 ## 결론
 
-한전KDN 안전관리 관련 감사사례 55건을 연결한 검색 강화용 Wiki 문서입니다.
+한전KDN 안전관리 관련 감사사례 56건을 연결한 검색 강화용 Wiki 문서입니다.
 
 ## 대표 검색어
 

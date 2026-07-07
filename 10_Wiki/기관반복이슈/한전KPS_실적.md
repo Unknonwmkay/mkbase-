@@ -2,16 +2,16 @@
 type: institution_issue
 aliases: []
 search_terms: ["실적", "한전KPS"]
-related_cases: ["63c66f1ad8c57d29", "9b10fabaa1ce1f11", "1e20662585f0ebe2", "03d331e6023bef75", "52c14bb97ee36548", "0272a47e8b19e574", "c91e3b3029a7f749", "0054716142749986", "d4b125dfebd38eda", "b547f471f91bfc1d", "fac3fecceae3e92b", "5539647dd93e7f7e"]
+related_cases: ["63c66f1ad8c57d29", "9b10fabaa1ce1f11", "1e20662585f0ebe2", "03d331e6023bef75", "52c14bb97ee36548", "0272a47e8b19e574", "c91e3b3029a7f749", "0054716142749986", "d4b125dfebd38eda", "b547f471f91bfc1d", "fac3fecceae3e92b", "5539647dd93e7f7e", "5c92c31e69ebac9e", "817d34538ff8e17c"]
 related_nodes: ["concept:실적"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 실적
 
 ## 결론
 
-한전KPS 실적 관련 감사사례 12건을 연결한 검색 강화용 Wiki 문서입니다.
+한전KPS 실적 관련 감사사례 14건을 연결한 검색 강화용 Wiki 문서입니다.
 
 ## 대표 검색어
 

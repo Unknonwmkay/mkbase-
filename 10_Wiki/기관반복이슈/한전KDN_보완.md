@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["보완", "한전KDN"]
 related_cases: ["077d3f5f77a7da9d", "5f8b73758a7de8a0", "bf4d54e1afac067c", "0bc8cf8f7e793f37"]
 related_nodes: ["concept:보완"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 보완

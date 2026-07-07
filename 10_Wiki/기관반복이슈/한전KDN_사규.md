@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["사규", "한전KDN"]
 related_cases: ["50aabde770fd00b6", "ee9da98030b6e282", "0bbc62b77188a35e", "d10bf8cc41118d8b", "064b4a9f75c78fba", "0b1fe8078249694f", "3dc908c64f26e44a", "be215c768063220f", "acea7428bf80fefb", "2e454c0c3ebc3137", "67168594bfc95dea", "c82daec527fe1f99", "06af57f3653fc2ae"]
 related_nodes: ["concept:사규"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 사규

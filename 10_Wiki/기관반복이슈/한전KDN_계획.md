@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["계획", "한전KDN"]
 related_cases: ["acc0e1a86c402d9c", "bb4796fea5509e21", "f6108809ca4d66e6", "fc7c75a58d1eba61", "158bd59ddbd78409", "bb8b1e0b97b31700", "2c5b293025abc301", "62acc28c65df1544", "9e594424cd944f23", "793ebb47bb01b053", "b2caf237bc4a92a6", "b370db916dd42e94", "1433a764eb593d30", "06a5db1d50014c9b", "f8e89eb68bb27675", "a3fbcde59f8ba4a8", "63d0f96fdf41e356", "17adc405c53c940d", "a98e60807b3d5169", "0dca88114259b8af"]
 related_nodes: ["concept:계획"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 계획

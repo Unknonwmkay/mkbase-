@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["지원", "한전KDN"]
 related_cases: ["9baa21aa8c4d67cd", "ea8e8bef36d6aacd", "6a98d1b15a3a8582", "c908f79b17aeb0e6", "d9f52f855377516f", "0b5ddfbcff02a54b", "6eb49d6217ed0bbb", "0173b5556bdb3118"]
 related_nodes: ["concept:지원"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 지원

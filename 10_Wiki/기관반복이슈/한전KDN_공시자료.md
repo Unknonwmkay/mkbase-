@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["공시자료", "한전KDN"]
 related_cases: ["ed34059bac253953", "ccd9d8ea080f1342", "f0894be9b97af261"]
 related_nodes: ["concept:공시자료"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 공시자료

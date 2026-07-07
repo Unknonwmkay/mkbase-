@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["강원랜드", "ESG경영"]
 related_cases: ["62902a4e96fd0ff1", "248da14107968ffd", "d003374675f424b4", "fab6599133a11349", "c9d1557b518805fd", "6da059057cd7657c"]
 related_nodes: ["concept:ESG경영"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 강원랜드 ESG경영

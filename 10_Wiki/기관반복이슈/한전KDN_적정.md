@@ -4,14 +4,14 @@ aliases: []
 search_terms: ["적정", "한전KDN"]
 related_cases: ["d68ea889806757c2", "b6605a8469571df3", "48c430145ebc2b14", "ea550fe513d441b2", "535ee7c608a78442", "c7ba6fc7d8b910cc", "e53efc043defae38", "52c4fe5b7b1c2874", "c77e0ef9abaf042e", "13a5e29fbda8ba50", "83a44f7e1f7ed34c", "ce46fa1d70b28ef2", "55e547dcd5509fa7", "20f1c7c15c7237c7", "e7bf70cd71872efd", "34b6e7597f0896e6", "2b70ace5abd6ddc5", "1717bb6ba0266b97", "8803dc8c1d436c34", "fc593bf22edf4f6a"]
 related_nodes: ["concept:적정"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 적정
 
 ## 결론
 
-한전KDN 적정 관련 감사사례 97건을 연결한 검색 강화용 Wiki 문서입니다.
+한전KDN 적정 관련 감사사례 104건을 연결한 검색 강화용 Wiki 문서입니다.
 
 ## 대표 검색어
 

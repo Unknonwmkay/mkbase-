@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["재물조사", "한전KPS"]
 related_cases: ["851117a427d7a51d", "ac99f31b18bd01ea", "bd57e69f9643c4c6", "0cbfef32fd234c75", "748fa52e07663738", "c28cd923fd64b4c0", "4fca08d391f04c22", "23de884f885334ee", "20fc7bbf28f0ff95", "c8e164dc3a65e47b", "e3c380173b06a0e2", "e0a8573e350e3246"]
 related_nodes: ["concept:재물조사"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 재물조사

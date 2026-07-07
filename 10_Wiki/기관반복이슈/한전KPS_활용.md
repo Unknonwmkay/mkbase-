@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한전KPS", "활용"]
 related_cases: ["78d4957b6f776dff", "438ee2bbfccc6bcf", "427cc36bc512dd7e", "c9fc2b3b81fcbf8b", "161587ede7abc75f", "6f7a56bd97776914"]
 related_nodes: ["concept:활용"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 활용

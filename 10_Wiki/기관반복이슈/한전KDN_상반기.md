@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["상반기", "한전KDN"]
 related_cases: ["e911575852de9866", "5a800e9122e34bbd", "e7091b547d3cd090", "9d27593973b812e7", "fc9dcd3d6d8ba584"]
 related_nodes: ["concept:상반기"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 상반기

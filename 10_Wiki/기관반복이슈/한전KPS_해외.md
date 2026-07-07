@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한전KPS", "해외"]
 related_cases: ["13bc15d5d34ea608", "cf599a677f4bac25", "0ecbd1271564a4cc", "76a2920efa9f4ce1", "0a99eadc9e158c16", "ff2d413eca6efa4f", "772583382e902706", "ed78dae18b7cc6a2", "a10eb4ae48610a3f", "784b4302d56c0340", "9fa91fae4dbc11f1", "8a9f64dce2ca6ec8", "cf290858d801a94a", "bd53006e3bfc67c8", "1c118364cb3aebc8", "213f75363ea36ddc", "94ff2c50db435bdf", "53d14b40e4c86d7a", "be70e5b1aaa48a64", "7157a39b82684a5f"]
 related_nodes: ["concept:해외"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 해외

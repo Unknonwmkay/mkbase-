@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["노력", "한전KDN"]
 related_cases: ["3f2b0fa398f73012", "d1eb607db25eb827", "ceb34fc0c51da271", "676c936add092631"]
 related_nodes: ["concept:노력"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 노력

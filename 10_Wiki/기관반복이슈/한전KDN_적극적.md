@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["적극적", "한전KDN"]
 related_cases: ["0dd42d315fbaf11a", "c875878f6db3536b", "915b397403df0e3d"]
 related_nodes: ["concept:적극적"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 적극적

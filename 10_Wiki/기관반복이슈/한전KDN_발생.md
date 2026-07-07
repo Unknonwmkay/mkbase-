@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["발생", "한전KDN"]
 related_cases: ["e260e698309d0d0b", "246219a7427bd9c8", "ba0035563bbb3059"]
 related_nodes: ["concept:발생"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 발생

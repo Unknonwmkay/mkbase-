@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["보완", "한전KPS"]
 related_cases: ["bac87b7ed46ef58e", "9740878006379ea0", "f0299075236d2058"]
 related_nodes: ["concept:보완"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 보완

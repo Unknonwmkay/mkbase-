@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["일상감사", "한전KDN"]
 related_cases: ["1885b1195ff1796e", "c548af1299144027", "b69a8ec503b0fc30", "544db649e97b7498", "ecd9646e9e5ca4af", "4f95e57e5a216aff", "991ef0aeb8dd4f5f", "c5334ced2ea0bb84", "e2f12c15ed2e647a", "2aa4b099b1cd0dfd", "3008524dae966cd0", "c651bb91d3db26bf", "8960acfc1c637c55", "e559125f0210a044", "ab5cdd586799b3b0", "af502e6c51601e20", "60800dfc07a32afe", "5e02811f2863724c", "677445348e05df0a", "f8fb5b7bd954720a"]
 related_nodes: ["concept:일상감사"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 일상감사

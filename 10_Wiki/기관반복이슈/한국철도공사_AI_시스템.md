@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한국철도공사", "AI 시스템"]
 related_cases: ["78bfd85e85469ac8", "b960955b88d35a8e", "6658991913d9176f", "c12e14ddd89dab7e", "1c04259dd07dfb15", "aca5524782d9b01b", "700923222b856cce", "fdb5e271585d4d66", "5e2d94ee8f089be3", "99a844bd8892c69b", "4809560834c006b5", "0c955e25e2c7b5a9", "89d9b8894d240479", "a97c642a52a6eea8", "6885a033acdc94c7", "b91d48cedc124607", "72032f8ee1862eab", "f682218ec29ecd04", "d2d39ad6ed1a4d54", "48e0794c12cf4719"]
 related_nodes: ["concept:AI_시스템"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한국철도공사 AI 시스템

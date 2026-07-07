@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["운영관리", "한전KPS"]
 related_cases: ["beb8077847b80036", "21a86b3b40cee9cf", "1910f8ca0995b753", "751829f1f6312362", "e5db065c70b6f951", "1a5dc89e2ed90c63", "beb23a7ae7e347b4", "508af5f1f33b0941", "30d6b94641d529de", "106df182e3cb0a26", "dba1f80504c8a1f1", "f8009abb1620384d", "d4d9b771792bd772", "18a186ac1835ac59", "5cbe2bcdadace0e9", "3a3400cf2724eddb", "0849f0be9ad2c463", "09ea0ee7fe3b623e", "0450f8af9e73a87d", "e02ea4295466c7c9"]
 related_nodes: ["concept:운영관리"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 운영관리

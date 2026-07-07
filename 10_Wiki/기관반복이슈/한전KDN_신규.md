@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["신규", "한전KDN"]
 related_cases: ["7cc50a27f23a3171", "d45868149a23dd86", "9b27c663eabb3ddc", "c09f19f8f26ce3ae", "676c936add092631"]
 related_nodes: ["concept:신규"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 신규

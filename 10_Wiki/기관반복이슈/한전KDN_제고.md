@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["제고", "한전KDN"]
 related_cases: ["9a27bbee091e1942", "724f678d2ceb9617", "8d47344bea4d7502", "18005f9e140179c7", "064b4a9f75c78fba", "ee288e48dae09370", "46ebf2ea25447f20", "89a4bd491b43ad63", "85bc014df944c4ba", "678b2fa4966bf4e1", "ef64dda3d7f79383", "6b86241564862869", "9a9d4e8012409050", "56059fda22673e5b", "6f026d4ca6e0d675", "bbd006cd6486bbe0", "f49e7d4cd6ec9aaa", "0a04e9d3053ee711"]
 related_nodes: ["concept:제고"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 제고

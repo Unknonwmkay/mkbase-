@@ -4,14 +4,14 @@ aliases: []
 search_terms: ["안전관리", "한전KPS"]
 related_cases: ["309ffccd62930a08", "9ee11e8bc4733ab8", "f4288b2af518587d", "07271bc2bc1d1674", "0a9447b8ee773212", "02c2be6bea81580f", "e9248260e808a0fb", "d116361d9a9b069e", "4ea1e0f7fb98306a", "bd77f00c9fd0d8d3", "501af005ea29c26d", "51f932ed1788657e", "535db1d4d4b774b5", "ad48b72ff1bcee5d", "0afae1b1d9b9b31c", "1348d86fcf92dab7", "46d2e38c5323f43c", "edf4f684c39196a7", "30d221ef2e81f1c6", "8e63e9bb3928ff91"]
 related_nodes: ["concept:안전관리"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 안전관리
 
 ## 결론
 
-한전KPS 안전관리 관련 감사사례 63건을 연결한 검색 강화용 Wiki 문서입니다.
+한전KPS 안전관리 관련 감사사례 64건을 연결한 검색 강화용 Wiki 문서입니다.
 
 ## 대표 검색어
 

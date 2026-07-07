@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["법인", "한전KPS"]
 related_cases: ["6452f827da90794c", "2e61408b9fed55f9", "7253b67a021854a4", "e24e63bba8e3576b", "814300045a5e0648", "e0e1dda008c13d37", "9c000be93396be13", "8bd4387bf7315586", "0ae2e350f9db3091", "86c2e19b8f2106c9", "dd63fff741b419ef", "49fbd7582bac367a", "fea2a2e843cbc5bd", "fd7f9b1186d379cd", "6d563cd18a63dca9", "c69ea346c71d1302", "12822a23115a95a7", "6eda140807636160", "48d934cc5e0d3c85", "955ff442140a1115"]
 related_nodes: ["concept:법인"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 법인

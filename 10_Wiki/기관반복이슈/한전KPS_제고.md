@@ -4,14 +4,14 @@ aliases: []
 search_terms: ["제고", "한전KPS"]
 related_cases: ["74b5e46b481d1efc", "562cdfccea7a9c1d", "cc97e989f51e3efa", "402a31948a2c3044", "0295a8abc508f86b", "e586ccbf0e44f691", "6b7acd9cae2e7a77", "92d8a6d242a6f027", "1c721d2625664424", "159043cf8e82186f", "7bcaed3208e405c3", "b4aacc8584e037f6", "87e4f478639809a2", "8d2dd480b23aac41", "5d5e786dd9e1439a", "e1209c1f2f637b6a", "d88eef4a84a53e8a", "969b028f5b309747", "2bede5c3e7d42ab5", "3770eabc7948ba91"]
 related_nodes: ["concept:제고"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 제고
 
 ## 결론
 
-한전KPS 제고 관련 감사사례 25건을 연결한 검색 강화용 Wiki 문서입니다.
+한전KPS 제고 관련 감사사례 26건을 연결한 검색 강화용 Wiki 문서입니다.
 
 ## 대표 검색어
 

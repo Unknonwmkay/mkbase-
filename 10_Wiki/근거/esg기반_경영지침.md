@@ -3,8 +3,8 @@ type: basis
 aliases: []
 search_terms: ["esg기반 경영지침"]
 related_cases: ["71de603d6c2106df", "fd4074f39d60212b", "260890549f72584b", "a4242e9451cb2e3d", "811ca5289082b0f6", "6c13697bb897145d", "60ac9911525c86be", "c3d310515782cf77", "b6b395f3a85c44e0", "86cdeb3c2bd27b4b", "0d53141a139dfa1d", "619f25795cb7461f"]
-related_nodes: ["concept:법인카드", "concept:강화", "concept:예방", "concept:모범", "concept:경영", "concept:이행", "concept:ESG", "concept:제도", "concept:사례", "concept:기반", "concept:법인", "concept:지역", "concept:강화를", "concept:철저", "concept:환경", "concept:분야", "concept:수의계약", "concept:사회적", "concept:보완", "concept:추진"]
-updated_at: 2026-05-13
+related_nodes: ["concept:법인카드", "concept:강화", "concept:예방", "concept:모범", "concept:경영", "concept:이행", "concept:제도", "concept:ESG", "concept:사례", "concept:기반", "concept:법인", "concept:강화를", "concept:지역", "concept:철저", "concept:환경", "concept:분야", "concept:수의계약", "concept:사회적", "concept:보완", "concept:추진"]
+updated_at: 2026-07-07
 ---
 
 # esg기반 경영지침
@@ -46,12 +46,12 @@ esg기반 경영지침 관련 감사사례 12건을 연결한 검색 강화용 W
 - [모범](10_Wiki/개념/모범.md)
 - [경영](10_Wiki/개념/경영.md)
 - [이행](10_Wiki/개념/이행.md)
-- [ESG](10_Wiki/개념/ESG.md)
 - [제도](10_Wiki/개념/제도.md)
+- [ESG](10_Wiki/개념/ESG.md)
 - [사례](10_Wiki/개념/사례.md)
 - [기반](10_Wiki/개념/기반.md)
 - [법인](10_Wiki/개념/법인.md)
-- [지역](10_Wiki/개념/지역.md)
+- [강화를](10_Wiki/개념/강화를.md)
 
 ## 원문 근거
 

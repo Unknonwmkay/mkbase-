@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["인한", "한전KDN"]
 related_cases: ["e59b246650a21ff9", "f0894be9b97af261", "039eb85e916ad88e", "ba0035563bbb3059"]
 related_nodes: ["concept:인한"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 인한

@@ -4,14 +4,14 @@ aliases: []
 search_terms: ["사업", "한전KPS"]
 related_cases: ["3d5107c8526744b3", "323f19d3728b2534", "f9966f19793ed2b9", "a39a0e0772633c30", "d1b0993bb99dcb11", "bac87b7ed46ef58e", "ce4a275b66962fb4", "08786a7c6c191d60", "1e51a448c058f905", "ee350cedb24d61a0", "40564e681aeafa4d", "75026cba2a446c88", "d01c6d92b9c152d3", "45e6489cb7fff2c8", "a61c9639c78095b3", "83fde14c1fb78472", "ee4fa91a70434a8b", "738c717cc6c24dec", "db51687f8b1f0456", "d116361d9a9b069e"]
 related_nodes: ["concept:사업"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 사업
 
 ## 결론
 
-한전KPS 사업 관련 감사사례 661건을 연결한 검색 강화용 Wiki 문서입니다.
+한전KPS 사업 관련 감사사례 687건을 연결한 검색 강화용 Wiki 문서입니다.
 
 ## 대표 검색어
 

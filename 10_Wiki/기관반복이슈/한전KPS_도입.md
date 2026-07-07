@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["도입", "한전KPS"]
 related_cases: ["23119faeac452c73", "9bc981d3fc7440c0", "39277ce494c5784d", "161587ede7abc75f", "fda5be6efaaa71e4"]
 related_nodes: ["concept:도입"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 도입

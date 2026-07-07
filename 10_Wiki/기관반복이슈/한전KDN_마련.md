@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["마련", "한전KDN"]
 related_cases: ["426abf73c6e3f05f", "d9b4efe7568cb018", "bf7dec5e03bcdaf0", "f39feff590cdc889", "1b31bc85323b0bc4", "f685861fe1e6e778", "22e52cda5513925f", "2be7929b819c8b24", "fb0d5e8463b78951", "589466bc2b04b55a", "7465681e24d5f00f", "0bc8cf8f7e793f37"]
 related_nodes: ["concept:마련"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 마련

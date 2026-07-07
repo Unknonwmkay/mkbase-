@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["수행", "한전KDN"]
 related_cases: ["426abf73c6e3f05f", "4e39fc5c1528a842", "5e6e56001edd115f", "8d47344bea4d7502", "014a4b79c2644123", "542fec81acbd12f4", "219372c6488cd270", "e581aa7f022fb781", "2d717764c61779c1", "eeebd8e8ed3355f0", "c4fcf6588a0c31c8", "20600a64ee758719", "4aaab61511ec80c3", "89ede35490614ee8", "ba8c16945ddfbe1a", "098bc669765358a0", "4b2c31d805055ebd"]
 related_nodes: ["concept:수행"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 수행

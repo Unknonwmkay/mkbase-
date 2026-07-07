@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["장기", "한전KPS"]
 related_cases: ["8ec76ca549d259df", "c93d180cf98f54ec", "0ecbd1271564a4cc", "bd53006e3bfc67c8", "139f639c11772504", "226d6b92b46afe17"]
 related_nodes: ["concept:장기"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 장기

@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["관리체계", "한전KPS"]
 related_cases: ["0a9447b8ee773212", "e9248260e808a0fb", "32b39179ade50361", "59fb1c11d26ef061", "ed10e58d2d683c6e"]
 related_nodes: ["concept:관리체계"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 관리체계

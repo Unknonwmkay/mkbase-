@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한국철도공사", "ESG경영"]
 related_cases: ["d7cb29d7f8e34c46", "3d7ada1e53e32f61", "91e243d1cc56dfbf", "c0d0decda9098e59", "2d60995f1ebc96e1", "322368dc4b00ae94", "ae53a006670e5d3c", "44b727162be90fb5", "9ae612c8d18296dd", "726b1d7b39d2e9bf", "b9277c05214cc2f4", "1797d17af072108c"]
 related_nodes: ["concept:ESG경영"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한국철도공사 ESG경영

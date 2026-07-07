@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["도입", "한전KDN"]
 related_cases: ["bf5952a0aee0dfad", "d2a5c037d9596a7c", "129f2795c4ffed57", "054d23968c2952bc"]
 related_nodes: ["concept:도입"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 도입

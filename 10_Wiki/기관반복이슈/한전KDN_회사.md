@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한전KDN", "회사"]
 related_cases: ["31020bc08dac35e8", "1da2aacb86dead71", "faa99846c3365f8a", "d10bf8cc41118d8b", "064b4a9f75c78fba", "0b1fe8078249694f", "bad1be9be0b2b69a", "2b70ace5abd6ddc5", "cb37bb2000e6f728", "b8987d2a05dcbb82", "f672ef72f1ba4c2f", "ce66acdf9a87a3db", "ebf6a2a436a8f75b", "49088b12150742f4", "ef64dda3d7f79383", "deb0e2e6ecc7bea6", "d387fcc265417482"]
 related_nodes: ["concept:회사"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 회사

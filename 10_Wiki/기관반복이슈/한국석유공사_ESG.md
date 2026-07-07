@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한국석유공사", "ESG"]
 related_cases: ["a5cb2a5c62b9dee9", "c26935fe969afa9c", "f1c4eadc7c9bce6c", "a70a29d229195daf", "9932ccda71651343", "f4ab4f79839f57f6", "59a0692935d85fcf", "30b5686b5b18134a"]
 related_nodes: ["concept:ESG"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한국석유공사 ESG

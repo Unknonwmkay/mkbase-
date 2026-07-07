@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["적극", "한전KPS"]
 related_cases: ["309ffccd62930a08", "807346b5559b4f41", "028add81b3eac7a2", "ad48b72ff1bcee5d", "76b61f17d7ddaa21", "d4ff5712bfa991aa", "402a31948a2c3044", "ff4808a9bdb98d02", "67562089d5947b6f", "6b7acd9cae2e7a77", "f8c4b32848eb2216", "438ee2bbfccc6bcf", "57f56be87278ce84", "b4ddc2e1f1db9de5", "3b7cf7719a553b19", "e2b4f0c467e14e58", "589bed3eb3babcbb", "949e7afa8b979bbd", "4289a863f9c16bb5", "fccc315688fc236a"]
 related_nodes: ["concept:적극"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 적극

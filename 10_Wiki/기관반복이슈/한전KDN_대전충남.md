@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["대전충남", "한전KDN"]
 related_cases: ["2aa4b099b1cd0dfd", "039eb85e916ad88e", "9904e05a6d310f08", "8105a3ac4d0c559f", "9cefbb703c3aae9f", "b61d6b599cd1a21c", "77705b93a4cf2ea1", "d651853b561f22a8", "184f28e227052465", "042a8402a35ca11c", "f960dd3f90008f82", "cbd647d5c4397a56", "7be3d4d169934d74", "4aa7fbac76e41c68", "d880fc61d27e712a"]
 related_nodes: ["concept:대전충남"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 대전충남

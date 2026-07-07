@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["적정성", "한전KDN"]
 related_cases: ["d68ea889806757c2", "48c430145ebc2b14", "e53efc043defae38", "34b6e7597f0896e6", "c00d7b458525029f", "d51d973ac3df347c", "5cf2f3bfeed04e5f", "c375562e57906f26", "56059fda22673e5b", "082d1abfcbbd5fa3"]
 related_nodes: ["concept:적정성"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 적정성

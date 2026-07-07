@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["사업소", "한전KDN"]
 related_cases: ["670e445c0a897c8b", "67b1b83072dc6ed6", "45b00b379f66d29e", "724f678d2ceb9617", "7a7909c78837857f", "077d3f5f77a7da9d", "f1fae806d199777a", "acd017871e2aecab", "18e90492e9bcebbe", "bf4d54e1afac067c", "0bc8cf8f7e793f37"]
 related_nodes: ["concept:사업소"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 사업소

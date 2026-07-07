@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["한전KPS", "확대"]
 related_cases: ["562cdfccea7a9c1d", "d375c9891435760a", "ed10e58d2d683c6e", "fccc315688fc236a"]
 related_nodes: ["concept:확대"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 확대

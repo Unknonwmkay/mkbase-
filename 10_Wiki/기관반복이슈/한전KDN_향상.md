@@ -2,16 +2,16 @@
 type: institution_issue
 aliases: []
 search_terms: ["한전KDN", "향상"]
-related_cases: ["3c96aeb4d886a0da", "6b341ca61cf75f48", "d1eb607db25eb827", "46ebf2ea25447f20", "a1083e74f1ba0a8e", "6616538d55e8fc17", "73acafcb321112ad", "11a6d10e6bbb0d1f", "68a6c6d9ecf55e80", "0b6504432672a54a"]
+related_cases: ["3c96aeb4d886a0da", "6b341ca61cf75f48", "d1eb607db25eb827", "46ebf2ea25447f20", "a1083e74f1ba0a8e", "6616538d55e8fc17", "73acafcb321112ad", "11a6d10e6bbb0d1f", "68a6c6d9ecf55e80", "0b6504432672a54a", "d4df01a844076fda"]
 related_nodes: ["concept:향상"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 향상
 
 ## 결론
 
-한전KDN 향상 관련 감사사례 10건을 연결한 검색 강화용 Wiki 문서입니다.
+한전KDN 향상 관련 감사사례 11건을 연결한 검색 강화용 Wiki 문서입니다.
 
 ## 대표 검색어
 

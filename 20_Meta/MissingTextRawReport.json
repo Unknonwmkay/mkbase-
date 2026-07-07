@@ -1,10 +1,81 @@
 {
-  "checkedAt": "2026-05-13T12:40:31.208Z",
-  "scannedFiles": 37334,
-  "targetFiles": 0,
-  "deletedFiles": 0,
-  "dryRun": true,
+  "checkedAt": "2026-07-07T02:00:05.873Z",
+  "scannedFiles": 37930,
+  "targetFiles": 7,
+  "deletedFiles": 7,
+  "dryRun": false,
   "reportJsonPath": "20_Meta/MissingTextRawReport.json",
   "reportMarkdownPath": "20_Meta/MissingTextRawReport.md",
-  "entries": []
+  "entries": [
+    {
+      "id": "32e80fc8c42ea2ef",
+      "title": "출자회사(코엔서비스) 운영 적정성 성과감사",
+      "institution": "한국남동발전",
+      "year": "2026",
+      "disposition": "-",
+      "auditType": "성과감사",
+      "sourceUrl": "https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11f137a8-f0fb-99a6-b5c8-353de639e142",
+      "markdownPath": "00_Raw/MD_건별_신규크롤링/한국남동발전/2026_출자회사(코엔서비스)_운영_적정성_성과감사_2026년도_출자회사(코엔서비스)_운영_적정성_성과감사_조치요구서_공시자료.pdf.md"
+    },
+    {
+      "id": "e1629181ebdf1950",
+      "title": "출자회사(코엔서비스) 운영 적정성 성과감사",
+      "institution": "한국남동발전",
+      "year": "2026",
+      "disposition": "-",
+      "auditType": "성과감사",
+      "sourceUrl": "https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11f137a8-f0fb-99a6-b5c8-353de639e142",
+      "markdownPath": "00_Raw/MD_건별_신규크롤링/한국남동발전/2026_출자회사(코엔서비스)_운영_적정성_성과감사_2026년도_출자회사(코엔서비스)_운영_적정성_성과감사_조치요구서_공시자료.pdf_2.md"
+    },
+    {
+      "id": "1f845159ec6f8abf",
+      "title": "출자회사(코엔서비스) 운영 적정성 성과감사",
+      "institution": "한국남동발전",
+      "year": "2026",
+      "disposition": "-",
+      "auditType": "성과감사",
+      "sourceUrl": "https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11f137a8-f0fb-99a6-b5c8-353de639e142",
+      "markdownPath": "00_Raw/MD_건별_신규크롤링/한국남동발전/2026_출자회사(코엔서비스)_운영_적정성_성과감사_2026년도_출자회사(코엔서비스)_운영_적정성_성과감사_조치요구서_공시자료.pdf_3.md"
+    },
+    {
+      "id": "6ff663cd37476627",
+      "title": "출자회사(코엔서비스) 운영 적정성 성과감사",
+      "institution": "한국남동발전",
+      "year": "2026",
+      "disposition": "-",
+      "auditType": "성과감사",
+      "sourceUrl": "https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11f137a8-f0fb-99a6-b5c8-353de639e142",
+      "markdownPath": "00_Raw/MD_건별_신규크롤링/한국남동발전/2026_출자회사(코엔서비스)_운영_적정성_성과감사_2026년도_출자회사(코엔서비스)_운영_적정성_성과감사_조치요구서_공시자료.pdf_4.md"
+    },
+    {
+      "id": "999707b3bb9da912",
+      "title": "출자회사(코엔서비스) 운영 적정성 성과감사",
+      "institution": "한국남동발전",
+      "year": "2026",
+      "disposition": "-",
+      "auditType": "성과감사",
+      "sourceUrl": "https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11f137a8-f0fb-99a6-b5c8-353de639e142",
+      "markdownPath": "00_Raw/MD_건별_신규크롤링/한국남동발전/2026_출자회사(코엔서비스)_운영_적정성_성과감사_2026년도_출자회사(코엔서비스)_운영_적정성_성과감사_조치요구서_공시자료.pdf_5.md"
+    },
+    {
+      "id": "25b4655b4de0c92b",
+      "title": "출자회사(코엔서비스) 운영 적정성 성과감사",
+      "institution": "한국남동발전",
+      "year": "2026",
+      "disposition": "-",
+      "auditType": "성과감사",
+      "sourceUrl": "https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11f137a8-f0fb-99a6-b5c8-353de639e142",
+      "markdownPath": "00_Raw/MD_건별_신규크롤링/한국남동발전/2026_출자회사(코엔서비스)_운영_적정성_성과감사_2026년도_출자회사(코엔서비스)_운영_적정성_성과감사_조치요구서_공시자료.pdf_6.md"
+    },
+    {
+      "id": "faa5a2e7e8975126",
+      "title": "출자회사(코엔서비스) 운영 적정성 성과감사",
+      "institution": "한국남동발전",
+      "year": "2026",
+      "disposition": "-",
+      "auditType": "성과감사",
+      "sourceUrl": "https://www.pap.go.kr/selfAudit/resultPublicDetail/?fdadPlanUuid=11f137a8-f0fb-99a6-b5c8-353de639e142",
+      "markdownPath": "00_Raw/MD_건별_신규크롤링/한국남동발전/2026_출자회사(코엔서비스)_운영_적정성_성과감사_2026년도_출자회사(코엔서비스)_운영_적정성_성과감사_조치요구서_공시자료.pdf_7.md"
+    }
+  ]
 }

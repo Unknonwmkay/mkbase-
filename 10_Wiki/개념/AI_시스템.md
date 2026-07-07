@@ -3,15 +3,15 @@ type: concept
 aliases: ["생성형 AI", "인공지능", "AI"]
 search_terms: ["디지털트윈", "생성형", "알고리즘", "인공지능", "AI", "AI시스템"]
 related_cases: ["8800f6946a2bbdad", "db4c9bd634dc26a0", "117e32992a18cd7a", "607c1c766e9c7669", "2faafb9ce4c0b9db", "d94669926af3cacc", "6976d81d831c52db", "6a23375757d12a79", "1ebad3452a8c4d97", "e4a3b90ee3035b72", "6cc27235edfced9c", "a9be91f0f6dec5f1", "4f065a814918bdf9", "1edbf4a1a621de96", "3f5e2bcbeabedc25", "ab2b5a78d89cba82", "9311181b81e51dad", "f4b84905389e8e86", "b088a9b0b312272a", "ad6ce90e41812b0a"]
-related_nodes: ["institution_issue:감사원_AI_시스템", "trend:2025_AI_시스템", "domain:IT_정보화", "domain:내부통제", "domain:인건비", "domain:자회사", "domain:일상감사", "domain:출자회사", "domain:건설공사", "domain:기술연구원", "domain:철도연구원", "domain:공사비", "control:보고", "control:집행", "control:교육", "control:평가", "control:유지관리", "institution_issue:에스알_AI_시스템", "trend:2023_AI_시스템", "domain:인사_복무"]
-updated_at: 2026-05-13
+related_nodes: ["institution_issue:감사원_AI_시스템", "trend:2025_AI_시스템", "trend:2026_AI_시스템", "domain:IT_정보화", "domain:내부통제", "domain:인건비", "domain:자회사", "domain:일상감사", "domain:출자회사", "domain:건설공사", "domain:기술연구원", "domain:철도연구원", "domain:공사비", "control:보고", "control:집행", "control:교육", "control:평가", "control:유지관리", "institution_issue:에스알_AI_시스템", "trend:2023_AI_시스템"]
+updated_at: 2026-07-07
 ---
 
 # AI 시스템
 
 ## 결론
 
-AI 시스템 관련 감사사례 148건을 연결한 검색 강화용 Wiki 문서입니다.
+AI 시스템 관련 감사사례 151건을 연결한 검색 강화용 Wiki 문서입니다.
 
 ## 대표 검색어
 
@@ -49,6 +49,7 @@ AI 시스템 관련 감사사례 148건을 연결한 검색 강화용 Wiki 문�
 
 - [감사원 AI 시스템](10_Wiki/기관반복이슈/감사원_AI_시스템.md)
 - [2025 AI 시스템](10_Wiki/연도트렌드/2025_AI_시스템.md)
+- [2026 AI 시스템](10_Wiki/연도트렌드/2026_AI_시스템.md)
 - [IT 정보화](10_Wiki/업무영역/IT_정보화.md)
 - [내부통제](10_Wiki/업무영역/내부통제.md)
 - [인건비](10_Wiki/업무영역/인건비.md)
@@ -58,7 +59,6 @@ AI 시스템 관련 감사사례 148건을 연결한 검색 강화용 Wiki 문�
 - [건설공사](10_Wiki/업무영역/건설공사.md)
 - [기술연구원](10_Wiki/업무영역/기술연구원.md)
 - [철도연구원](10_Wiki/업무영역/철도연구원.md)
-- [공사비](10_Wiki/업무영역/공사비.md)
 
 ## 원문 근거
 

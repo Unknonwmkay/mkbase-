@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["설계", "한전KDN"]
 related_cases: ["d9b4efe7568cb018", "a3d148c9290c73c6", "776c30d67cdddf4d"]
 related_nodes: ["concept:설계"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 설계

@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["복무관리", "한전KDN"]
 related_cases: ["c7caa24ee2d758f0", "ebfd00d46908a863", "ea8e8bef36d6aacd", "9da03dd8ab610636", "81118b925c37c17f", "db0b20672454756a", "e5fe730b865067cc", "bdd6faab2ebd5002", "29712386e6a7ec6f", "383ae8bbbfd8dd99", "d70e2f94fb373506", "d55f5626ac4b4eba", "b32d6980adf4bdc6", "21dce24ac78646a3", "bca1f043ceaa37f4", "02c73af815f0ed2c", "61838a532efc22cb", "5f29e639866e54c7", "bbad2cfa7ceaa6bb", "65262b6416217f4c"]
 related_nodes: ["concept:복무관리"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 복무관리

@@ -4,14 +4,14 @@ aliases: []
 search_terms: ["사고", "한전KDN"]
 related_cases: ["25730b37105be346", "a7d699d4c0dc4f04", "f0894be9b97af261", "d42824e46ee78ee4", "aa9e0f68f7340e74", "039eb85e916ad88e", "789af00a2cd7e28c", "e11aab960cc8c3f4", "afd0140a7c73a726", "772757ed5a7a6b80", "b8987d2a05dcbb82", "f672ef72f1ba4c2f", "f1fae806d199777a", "0ca6adc0847f1857", "ba0035563bbb3059", "2853fbe055a3c3f2", "2bfa083aaa22445a", "89b4c6855f1a18ab", "741005ee68abd66c", "deb0e2e6ecc7bea6"]
 related_nodes: ["concept:사고"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 사고
 
 ## 결론
 
-한전KDN 사고 관련 감사사례 23건을 연결한 검색 강화용 Wiki 문서입니다.
+한전KDN 사고 관련 감사사례 25건을 연결한 검색 강화용 Wiki 문서입니다.
 
 ## 대표 검색어
 

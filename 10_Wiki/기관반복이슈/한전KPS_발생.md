@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["발생", "한전KPS"]
 related_cases: ["08e40628ea727720", "589bed3eb3babcbb", "37f58ab9d7e5d25c", "969b028f5b309747", "2bede5c3e7d42ab5"]
 related_nodes: ["concept:발생"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 발생

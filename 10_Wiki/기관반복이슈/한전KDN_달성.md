@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["달성", "한전KDN"]
 related_cases: ["c4fcf6588a0c31c8", "ceb34fc0c51da271", "ef64dda3d7f79383"]
 related_nodes: ["concept:달성"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 달성

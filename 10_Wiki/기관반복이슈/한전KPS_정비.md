@@ -4,14 +4,14 @@ aliases: []
 search_terms: ["정비", "한전KPS"]
 related_cases: ["9ee11e8bc4733ab8", "26832050be8368d6", "e3e0a7fce57b387c", "562cdfccea7a9c1d", "090767f490660da8", "81734604f28d025d", "529b7efd1035218d", "27375b1645405bcd", "67101e1dd6d87220", "c1fab04c9362a9d9", "16d5cd91c17417a7", "fbf0ed67cf79d4c5", "3efec43d59a53e78", "440dbd050f4691ad", "b8823a5c0c8cd38e", "52c14bb97ee36548", "dba1f80504c8a1f1", "3bdbb362a88fe544", "32b39179ade50361", "ef38fc7b3406acbe"]
 related_nodes: ["concept:정비"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 정비
 
 ## 결론
 
-한전KPS 정비 관련 감사사례 81건을 연결한 검색 강화용 Wiki 문서입니다.
+한전KPS 정비 관련 감사사례 82건을 연결한 검색 강화용 Wiki 문서입니다.
 
 ## 대표 검색어
 

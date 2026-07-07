@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["방만경영", "한전KDN"]
 related_cases: ["c77e0ef9abaf042e", "0a037b7d90716df6", "67b1b83072dc6ed6", "2822e33da1c289eb", "25c2a9c7624795dc", "8ed08b052eb41460", "b307caabd6541e9f", "00a6efb6710dbc7e", "50aabde770fd00b6", "ee9da98030b6e282"]
 related_nodes: ["concept:방만경영"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 방만경영

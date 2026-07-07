@@ -4,14 +4,14 @@ aliases: []
 search_terms: ["설계", "한전KPS"]
 related_cases: ["c804c756248273b3", "94c0a661b78b21d2", "40564e681aeafa4d", "632f9f2be853cba9", "6b357705deef1d5d", "276b75435fa58bdd", "9beb00357bfd8a8f", "7b9b89abf1c06dc1", "f3607bd5ff7aa2a2", "f8c4b32848eb2216", "d6776661ec0d9c86", "3fda8be2bdfa95cc", "f53f20ed276b6cb3", "e0a7bd633104196e", "760fe8bdcc0720ac", "508af5f1f33b0941", "e4bb625818d9aebc", "f86430020a62df0b", "8e5ca765d92a9eb2", "d41667beda3d706e"]
 related_nodes: ["concept:설계"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 설계
 
 ## 결론
 
-한전KPS 설계 관련 감사사례 37건을 연결한 검색 강화용 Wiki 문서입니다.
+한전KPS 설계 관련 감사사례 39건을 연결한 검색 강화용 Wiki 문서입니다.
 
 ## 대표 검색어
 

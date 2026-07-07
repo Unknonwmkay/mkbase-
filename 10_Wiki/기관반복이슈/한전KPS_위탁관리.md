@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["위탁관리", "한전KPS"]
 related_cases: ["decb4502952f3ec7", "a5fa723b5189b045", "4898eb51ff2315d2"]
 related_nodes: ["concept:위탁관리"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 위탁관리

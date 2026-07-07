@@ -4,14 +4,14 @@ aliases: []
 search_terms: ["사례", "한전KPS"]
 related_cases: ["309ffccd62930a08", "9ee11e8bc4733ab8", "48bf27a12955fc7a", "c1878432a0390f48", "9c4eaf422e6b1da8", "fe3038067bad2970", "021ec19f0d64333c", "74b5e46b481d1efc", "d0edea6279eb04b3", "562cdfccea7a9c1d", "fce0be0a0c151a9f", "807346b5559b4f41", "85ae544787ea3d5b", "38d69df7f886423d", "028add81b3eac7a2", "48bdc5a7ce61646d", "ad48b72ff1bcee5d", "d44b466097544098", "e179cc6c08aab2cd", "e0e1dda008c13d37"]
 related_nodes: ["concept:사례"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 사례
 
 ## 결론
 
-한전KPS 사례 관련 감사사례 168건을 연결한 검색 강화용 Wiki 문서입니다.
+한전KPS 사례 관련 감사사례 176건을 연결한 검색 강화용 Wiki 문서입니다.
 
 ## 대표 검색어
 

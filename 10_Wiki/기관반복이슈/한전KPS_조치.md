@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["조치", "한전KPS"]
 related_cases: ["cc81851a891497e5", "75026cba2a446c88", "7253b67a021854a4", "97ca1cf23eb3dea6", "739fb458e2b9c6d8", "49158b446842a8d1", "fd199f55934d7e38", "5deccbb0d89e836b", "9fd350cca19a112b", "7cf6af301571614d", "1eefa502c3aeaf2b", "aead45ac74382efd", "f92377d6ff1bde2f", "83f943ffd81375da", "e0e161a781f95848", "6c0f3e6c7e0c8389", "aec27ee2f41ac3d7", "4337bdac8662cfd3", "0dfa50c7b94a7d41", "d806ddb2e675e7de"]
 related_nodes: ["concept:조치"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 조치

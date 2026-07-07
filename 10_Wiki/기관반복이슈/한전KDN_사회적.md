@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["사회적", "한전KDN"]
 related_cases: ["793ebb47bb01b053", "d6e14d6a006aeacf", "82308efca27ecafb", "ce2665a7225bd699", "e1b22ccc60ccfad7", "685c6bfb3ce666dc", "fb5f5d4c3ceec609", "d60698abf39983f2", "ff0501f55233079a", "ead62fba7842b93a", "df7010e7acd8d0aa", "8cf707afcd7e892c", "0164edbaaa22a55b", "909edad183895794"]
 related_nodes: ["concept:사회적"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 사회적

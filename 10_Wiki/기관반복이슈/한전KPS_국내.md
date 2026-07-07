@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["국내", "한전KPS"]
 related_cases: ["a09853043c208855", "dfed73bcffdb6869", "a4f89e8504d5011b", "af56cd486ab98dad", "46fe7f3eb6bfe932", "d4c77a6078564435", "e1d171f182f7b37b"]
 related_nodes: ["concept:국내"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 국내

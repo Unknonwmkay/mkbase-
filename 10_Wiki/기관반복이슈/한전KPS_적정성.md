@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["적정성", "한전KPS"]
 related_cases: ["1e51a448c058f905", "ad79f4078efa9d84", "1e13d0ec812b1a72", "1e0bfb8c01791c53", "605552814ad11a4c", "9e8eca2992428f60"]
 related_nodes: ["concept:적정성"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 적정성

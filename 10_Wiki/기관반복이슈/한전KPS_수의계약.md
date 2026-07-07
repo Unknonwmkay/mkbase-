@@ -4,14 +4,14 @@ aliases: []
 search_terms: ["수의계약", "한전KPS"]
 related_cases: ["1e51a448c058f905", "63693254423126be", "ee350cedb24d61a0", "40564e681aeafa4d", "e24e63bba8e3576b", "fc02e90ba264b82b", "dee0ad50ad02f9e1", "836b98519f17e639", "721b5f53c015b2c9", "7a20a0ac50bc53f6", "89fdd634e2a53b5c", "772b8dd476b939fa", "838ceba0ca50e5d0", "12782cf9548c6318", "a3c61c358750fdf5", "cfc75d7727dc74cc", "63b23536aa5a5f63", "58ba4f1142ab4813", "510930784055d704", "cd82f40cc352e2a0"]
 related_nodes: ["concept:수의계약"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 수의계약
 
 ## 결론
 
-한전KPS 수의계약 관련 감사사례 43건을 연결한 검색 강화용 Wiki 문서입니다.
+한전KPS 수의계약 관련 감사사례 44건을 연결한 검색 강화용 Wiki 문서입니다.
 
 ## 대표 검색어
 

@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["서비스", "한전KDN"]
 related_cases: ["d45868149a23dd86", "9baa21aa8c4d67cd", "6a98d1b15a3a8582", "9b27c663eabb3ddc", "f39feff590cdc889", "46ebf2ea25447f20", "379275945073ce2e", "2eae0829bdc48b7a", "ef64dda3d7f79383", "6616538d55e8fc17", "73acafcb321112ad", "f9f86064452c53ba", "19dd4a94b25d0f77"]
 related_nodes: ["concept:서비스"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 서비스

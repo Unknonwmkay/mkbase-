@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["자체", "한전KDN"]
 related_cases: ["426abf73c6e3f05f", "72be4bf7f8e95dc1", "8d47344bea4d7502", "8105a3ac4d0c559f", "98d3a1b63c186ab9", "883ef4a3fea0549f", "8b9ace597b203f4a", "11a6d10e6bbb0d1f", "135bf472c3147f71", "d4e55baa410c7558", "676c936add092631"]
 related_nodes: ["concept:자체"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 자체

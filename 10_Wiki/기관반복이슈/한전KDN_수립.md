@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["수립", "한전KDN"]
 related_cases: ["acc0e1a86c402d9c", "fd43359233ee8b0f", "62acc28c65df1544", "793ebb47bb01b053", "72be4bf7f8e95dc1", "517a9e88fd34f8b8", "8105a3ac4d0c559f", "82308efca27ecafb", "685c6bfb3ce666dc", "a47e6e3787ae7548", "1433a764eb593d30", "082d1abfcbbd5fa3", "2807ece31f823425", "39992ce293bdfa84", "8f00c081037b399d", "6b8402603c6fa062", "f926912b4a0d0172"]
 related_nodes: ["concept:수립"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 수립

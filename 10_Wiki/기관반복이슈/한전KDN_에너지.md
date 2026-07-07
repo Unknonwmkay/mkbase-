@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["에너지", "한전KDN"]
 related_cases: ["064795bf355e2d78", "8b5e617144ada0ad", "f1fae806d199777a", "47a6287896322a64", "6ceba250d3530227", "06be69c7e915e224", "59be5a5311ff2b40", "ef64dda3d7f79383", "9d56356050030457", "6616538d55e8fc17", "cf8efe7021cf1502", "e6f5cf7429fe6f3a", "c00d7b458525029f", "b0e780a7716533b3", "daf12c16f6bd4131", "716dea3b826b76b8", "eeba4819f67a16d4", "0ca6adc0847f1857", "ca0a1c6301d51c79", "faeb541a36ac5a9f"]
 related_nodes: ["concept:에너지"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KDN 에너지

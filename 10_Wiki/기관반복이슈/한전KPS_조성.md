@@ -4,7 +4,7 @@ aliases: []
 search_terms: ["조성", "한전KPS"]
 related_cases: ["d4ff5712bfa991aa", "57f56be87278ce84", "93f6bc4eefe7c7b9"]
 related_nodes: ["concept:조성"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 조성

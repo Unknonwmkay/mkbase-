@@ -4,14 +4,14 @@ aliases: []
 search_terms: ["법인카드", "한전KPS"]
 related_cases: ["ae4f1274fa794b33", "517c674184cb5624", "c45644b1e5b9ad5a", "8a1792d6d1655927", "cf2e4c357f6bc366", "7253b67a021854a4", "739fb458e2b9c6d8", "1ed7bc80a132426a", "facda2abf641ad12", "d9c8c3c959d489a2", "aec27ee2f41ac3d7", "294f0c4537c23737", "26f9cf2317e94d3f", "63b0aa19b68567bc", "b47db3c0a64edcc2", "28739c561a2e195d", "c4deace529dfa73d", "814300045a5e0648", "7c4e49052ddd60db", "9c000be93396be13"]
 related_nodes: ["concept:법인카드"]
-updated_at: 2026-05-13
+updated_at: 2026-07-07
 ---
 
 # 한전KPS 법인카드
 
 ## 결론
 
-한전KPS 법인카드 관련 감사사례 70건을 연결한 검색 강화용 Wiki 문서입니다.
+한전KPS 법인카드 관련 감사사례 76건을 연결한 검색 강화용 Wiki 문서입니다.
 
 ## 대표 검색어
 
